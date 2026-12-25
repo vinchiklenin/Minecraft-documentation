@@ -1,227 +1,90 @@
-@import url('');
-@import url('https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;1,100;1,200;1,300;1,400;1,500;1,600;1,700&display=swap');
-@import url('');
-
-body {
-    font-family: 'NT Sakharov', sans-serif !important;
-    font-feature-settings: "ss01" 1, "ss02" 1, "ss03" 1, "ss04" 1, "kern" 1 !important;
-}
-
-p {
-    font-family: 'NT Sakharov', sans-serif !important;
-    font-feature-settings: "ss01" 1, "ss02" 1, "ss03" 1, "ss04" 1, "kern" 1 !important;
-}
-
-code {
-    font-family: 'NT Sakharov', sans-serif !important;
-    font-feature-settings: "ss01" 1, "ss02" 1, "ss03" 1, "ss04" 1, "kern" 1 !important;
-}
-
-h1 {
-    font-family: 'NT Sakharov', sans-serif !important;
-    font-feature-settings: "ss01" 1, "ss02" 1, "ss03" 1, "ss04" 1, "kern" 1 !important;
-}
-
-h2 {
-    font-family: 'NT Sakharov', sans-serif !important;
-    font-feature-settings: "ss01" 1, "ss02" 1, "ss03" 1, "ss04" 1, "kern" 1 !important;
-}
-
-h3 {
-    font-family: 'NT Sakharov', sans-serif !important;
-    font-feature-settings: "ss01" 1, "ss02" 1, "ss03" 1, "ss04" 1, "kern" 1 !important;
-}
-
-h4 {
-    font-family: 'NT Sakharov', sans-serif !important;
-    font-feature-settings: "ss01" 1, "ss02" 1, "ss03" 1, "ss04" 1, "kern" 1 !important;
-}
-
-h5 {
-    font-family: 'NT Sakharov', sans-serif !important;
-    font-feature-settings: "ss01" 1, "ss02" 1, "ss03" 1, "ss04" 1, "kern" 1 !important;
-}
-
-h6 {
-    font-family: 'NT Sakharov', sans-serif !important;
-    font-feature-settings: "ss01" 1, "ss02" 1, "ss03" 1, "ss04" 1, "kern" 1 !important;
-}
-
-th {
-    font-family: 'NT Sakharov', sans-serif !important;
-    font-feature-settings: "ss01" 1, "ss02" 1, "ss03" 1, "ss04" 1, "kern" 1 !important;
-}
-
-thead {
-    font-family: 'NT Sakharov', sans-serif !important;
-    font-feature-settings: "ss01" 1, "ss02" 1, "ss03" 1, "ss04" 1, "kern" 1 !important;
-}
-
 @font-face {
-    font-family: 'NT Sakharov';
-    src: url('https://vinchiklenin.ru/fonts/NTSakharov-ExtraLight.ttf') format('truetype'); /* Safari, Android, iOS */
-             font-style: normal;
-    font-weight: 200;
-    text-rendering: optimizeLegibility
+  font-family: "NT Sakharov";
+  src: url("../fonts/NTSakharov-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-display: swap;
 }
-
 @font-face {
-    font-family: 'NT Sakharov';
-    src: url('_assets/fonts/NTSakharov-Light.ttf') format('truetype'); /* Safari, Android, iOS */
-             font-style: normal;
-    font-weight: 300;
-    text-rendering: optimizeLegibility
+  font-family: "NT Sakharov";
+  src: url("../fonts/NTSakharov-Medium.ttf") format("truetype");
+  font-weight: 500 600;
+  font-display: swap;
 }
-
 @font-face {
-    font-family: 'NT Sakharov';
-    src: url('https://vinchiklenin.ru/fonts/NTSakharov-Regular.ttf') format('truetype'); /* Safari, Android, iOS */
-             font-style: normal;
-    font-weight: 400;
-    text-rendering: optimizeLegibility;
+  font-family: "NT Sakharov";
+  src: url("../fonts/NTSakharov-Bold.ttf") format("truetype");
+  font-weight: 700 900;
+  font-display: swap;
 }
-
-@font-face {
-    font-family: 'NT Sakharov';
-    src: url('https://vinchiklenin.ru/fonts/NTSakharov-Medium.ttf') format('truetype'); /* Safari, Android, iOS */
-             font-style: normal;
-    font-weight: 500;
-    text-rendering: optimizeLegibility;
-}
-
-@font-face {
-    font-family: 'NT Sakharov';
-    src: url('https://vinchiklenin.ru/fonts/NTSakharov-Medium.ttf') format('truetype'); /* Safari, Android, iOS */
-             font-style: normal;
-    font-weight: 600;
-    text-rendering: optimizeLegibility;
-}
-
-@font-face {
-    font-family: 'NT Sakharov';
-    src: url('https://vinchiklenin.ru/fonts/NTSakharov-Bold.ttf') format('truetype'); /* Safari, Android, iOS */
-             font-style: normal;
-    font-weight: 700;
-    text-rendering: optimizeLegibility;
-}
-
-
+body,
+.g-root,
+.g-root_theme_dark,
 .g-root_theme_light {
-    --g-border-radius-xs: 0px;
-    --g-border-radius-s: 0px;
-    --g-border-radius-m: 0px;
-    --g-border-radius-l: 0px;
-    --g-border-radius-xl: 0px;
-    
-    font-family: 'NT Sakharov', sans-serif !important;
-    font-feature-settings: "ss01" 1, "ss02" 1, "ss03" 1, "ss04" 1, "kern" 1 !important;
-    --g-font-family-sans: 'NT Sakarov', 'Arial', 'Roboto', sans-serif;
-
-    --g-font-family-monospace: 'IBM Plex Mono', 'Menlo', 'Monaco', 'Consolas', 'Ubuntu Mono', 'Liberation Mono', 'DejaVu Sans Mono', 'Courier New', 'Courier', monospace;
-    --g-font-family-дополнительный-шрифт-1: '';
-    
-    --g-color-private-brand-50: #0c0c0c;
-        --g-color-private-brand-100: rgba(69,181,112,0.15);
-        --g-color-private-brand-150: rgba(69,181,112,0.2);
-        --g-color-private-brand-200: rgba(69,181,112,0.3);
-        --g-color-private-brand-250: rgba(69,181,112,0.4);
-        --g-color-private-brand-300: rgba(69,181,112,0.5);
-        --g-color-private-brand-350: rgba(69,181,112,0.6);
-        --g-color-private-brand-400: rgba(69,181,112,0.7);
-        --g-color-private-brand-450: rgba(69,181,112,0.8);
-        --g-color-private-brand-500: rgba(69,181,112,0.9);
-        --g-color-private-brand-550-solid: rgb(69,181,112);
-        --g-color-private-brand-1000-solid: rgb(39,52,46);
-        --g-color-private-brand-950-solid: rgb(41,59,50);
-        --g-color-private-brand-900-solid: rgb(45,75,57);
-        --g-color-private-brand-850-solid: rgb(48,90,65);
-        --g-color-private-brand-800-solid: rgb(52,105,73);
-        --g-color-private-brand-750-solid: rgb(55,120,81);
-        --g-color-private-brand-700-solid: rgb(59,135,89);
-        --g-color-private-brand-650-solid: rgb(62,151,96);
-        --g-color-private-brand-600-solid: rgb(66,166,104);
-        --g-color-private-brand-500-solid: rgb(88,188,126);
-        --g-color-private-brand-450-solid: rgb(106,196,141);
-        --g-color-private-brand-400-solid: rgb(125,203,155);
-        --g-color-private-brand-350-solid: rgb(143,211,169);
-        --g-color-private-brand-300-solid: rgb(162,218,184);
-        --g-color-private-brand-250-solid: rgb(181,225,198);
-        --g-color-private-brand-200-solid: rgb(199,233,212);
-        --g-color-private-brand-150-solid: rgb(218,240,226);
-        --g-color-private-brand-100-solid: rgb(227,244,234);
-        --g-color-private-brand-50-solid: rgb(236,248,241);
-        
-        
-        --g-color-base-brand: #45B570;
-        --g-color-base-background: rgb(255,255,255);
-        --g-color-base-brand-hover: var(--g-color-private-brand-600-solid);
-        --g-color-base-selection: var(--g-color-private-brand-200);
-        --g-color-base-selection-hover: var(--g-color-private-brand-300);
-        --g-color-line-brand: var(--g-color-private-brand-600-solid);
-        --g-color-text-brand: var(--g-color-private-brand-700-solid);
-        --g-color-text-brand-heavy: var(--g-color-private-brand-700-solid);
-        --g-color-text-brand-contrast: rgba(0, 0, 0, 0.85);
-        --g-color-text-link: var(--g-color-private-brand-600-solid);
-        --g-color-text-link-hover: var(--g-color-private-brand-800-solid);
-        --g-color-text-link-visited: var(--g-color-private-purple-550-solid);
-        --g-color-text-link-visited-hover: var(--g-color-private-purple-800-solid);
+  --g-font-family-sans: "NT Sakharov", Arial, sans-serif;
+  --g-font-family-monospace: Consolas, "Courier New", monospace;
+  --g-border-radius-xs: 0px;
+  --g-border-radius-s: 0px;
+  --g-border-radius-m: 0px;
+  --g-border-radius-l: 0px;
+  --g-border-radius-xl: 0px;
+  font-family: "NT Sakharov", Arial, sans-serif;
+  font-feature-settings:
+    "ss01" 1,
+    "ss02" 1,
+    "kern" 1;
 }
-
 .g-root_theme_dark {
-    --g-border-radius-xs: 0px;
-    --g-border-radius-s: 0px;
-    --g-border-radius-m: 0px;
-    --g-border-radius-l: 0px;
-    --g-border-radius-xl: 0px;
-    
-    font-family: 'NT Sakharov', sans-serif !important;
-    font-feature-settings: "ss01" 1, "ss02" 1, "ss03" 1, "ss04" 1, "kern" 1 !important;
-    --g-font-family-sans: 'NT Sakarov', sans-serif;
-    --g-font-family-monospace: 'NT Sakarov', 'IBM Plex Mono', 'Menlo', 'Monaco', 'Consolas', 'Ubuntu Mono', 'Liberation Mono', 'DejaVu Sans Mono', 'Courier New', 'Courier', monospace;
-    
-    --g-color-private-brand-50: rgba(50,230,130,0.1);
-        --g-color-private-brand-100: rgba(50,230,130,0.15);
-        --g-color-private-brand-150: rgba(50,230,130,0.2);
-        --g-color-private-brand-200: rgba(50,230,130,0.3);
-        --g-color-private-brand-250: rgba(50,230,130,0.4);
-        --g-color-private-brand-300: rgba(50,230,130,0.5);
-        --g-color-private-brand-350: rgba(50,230,130,0.6);
-        --g-color-private-brand-400: rgba(50,230,130,0.7);
-        --g-color-private-brand-450: rgba(50,230,130,0.8);
-        --g-color-private-brand-500: rgba(50,230,130,0.9);
-        --g-color-private-brand-550-solid: rgb(49,78,60);
-        --g-color-private-brand-1000-solid: rgb(224,228,226);
-        --g-color-private-brand-950-solid: rgb(214,220,216);
-        --g-color-private-brand-900-solid: rgb(193,202,197);
-        --g-color-private-brand-850-solid: rgb(173,184,177);
-        --g-color-private-brand-800-solid: rgb(152,167,158);
-        --g-color-private-brand-750-solid: rgb(131,149,138);
-        --g-color-private-brand-700-solid: rgb(111,131,119);
-        --g-color-private-brand-650-solid: rgb(90,113,99);
-        --g-color-private-brand-600-solid: rgb(70,96,80);
-        --g-color-private-brand-500-solid: rgb(48,73,57);
-        --g-color-private-brand-450-solid: rgb(46,68,55);
-        --g-color-private-brand-400-solid: rgb(45,63,52);
-        --g-color-private-brand-350-solid: rgb(43,58,50);
-        --g-color-private-brand-300-solid: rgb(42,54,47);
-        --g-color-private-brand-250-solid: rgb(40,49,44);
-        --g-color-private-brand-200-solid: rgb(39,44,42);
-        --g-color-private-brand-150-solid: rgb(37,39,39);
-        --g-color-private-brand-100-solid: #0c0c0c;
-        --g-color-private-brand-50-solid: #0c0c0c;
-        
-        
-        --g-color-base-brand: #2AE881;
-        --g-color-base-background: #0c0c0c;
-        --g-color-base-brand-hover: var(--g-color-private-brand-650-solid);
-        --g-color-base-selection: var(--g-color-private-brand-150);
-        --g-color-base-selection-hover: var(--g-color-private-brand-200);
-        --g-color-line-brand: var(--g-color-private-brand-600-solid);
-        --g-color-text-brand: var(--g-color-private-brand-600-solid);
-        --g-color-text-brand-heavy: var(--g-color-private-brand-700-solid);
-        --g-color-text-brand-contrast: rgb(255, 255, 255);
-        --g-color-text-link: var(--g-color-private-brand-550-solid);
-        --g-color-text-link-hover: var(--g-color-private-brand-700-solid);
-        --g-color-text-link-visited: var(--g-color-private-purple-700-solid);
-        --g-color-text-link-visited-hover: var(--g-color-private-purple-850-solid);
+  --g-color-base-background: #111510;
+  --g-color-base-brand: #afd28f;
+  --g-color-base-brand-hover: #c2e3a5;
+  --g-color-text-brand: #afd28f;
+  --g-color-text-brand-heavy: #c2e3a5;
+  --g-color-text-brand-contrast: #15210e;
+  --g-color-text-link: #afd28f;
+  --g-color-text-link-hover: #d0e5bc;
+  --g-color-text-link-visited: #b4bfce;
+  --g-color-line-brand: #7c9b61;
+  --g-color-base-selection: #afd28f22;
+}
+.yfm h1,
+.yfm h2,
+.yfm h3 {
+  letter-spacing: -0.025em;
+}
+.dc-toc__top-header::before {
+  content: "";
+  display: block;
+  width: 210px;
+  max-width: 100%;
+  height: 46px;
+  background: url("../brand/logo.svg") left center / contain no-repeat;
+}
+.dc-toc__top-header > span {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+.g-root_theme_light .dc-toc__top-header::before {
+  background-color: #111510;
+  border-radius: 3px;
+}
+.yfm h1 {
+  line-height: 1.15;
+}
+.yfm p,
+.yfm li {
+  line-height: 1.75;
+}
+.yfm img {
+  max-width: 100%;
+  height: auto;
+}
+a:focus-visible,
+button:focus-visible {
+  outline: 2px solid #afd28f;
+  outline-offset: 4px;
 }

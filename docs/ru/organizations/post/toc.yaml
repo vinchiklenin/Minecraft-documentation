@@ -1,5 +1,7 @@
 title: Почта
-href: index.yaml
+href: index.md
 items:
-- name: Об организации
-  href: post.md
+  - name: Обзор раздела
+    href: index.md
+  - name: Об организации
+    href: post.md

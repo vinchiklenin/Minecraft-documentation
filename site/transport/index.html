@@ -1,0 +1,279 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#111510" />
+    <meta
+      name="description"
+      content="Транспортная карта сервера «Утюг весны»: железные дороги, метро, трамвай и расчёт маршрута с пересадками."
+    />
+    <title>Транспортная карта — Утюг весны</title>
+    <link rel="icon" href="../_assets/favicon.svg?v=2" type="image/svg+xml" />
+    <link rel="icon" href="../_assets/favicon-32.png?v=2" type="image/png" sizes="32x32" />
+    <link rel="apple-touch-icon" href="../_assets/apple-touch-icon.png?v=2" />
+    <link rel="stylesheet" href="../_assets/style/landing.css" />
+    <link rel="stylesheet" href="../_assets/transport/transport.css" />
+    <script src="../_assets/transport/router.js" defer></script>
+    <script src="../_assets/transport/transport.js" defer></script>
+  </head>
+  <body class="transport-page">
+    <a class="skip-link" href="#route-form">Перейти к выбору станций</a>
+    <header class="transport-header">
+      <a class="transport-brand" href="index.html"
+        ><img class="brand-logo" src="../_assets/brand/logo.svg" width="4214" height="906" alt="Утюг весны — главная" /><span>/ ТРАНСПОРТ</span></a
+      >
+      <nav aria-label="Навигация сайта">
+        <a href="index.html">Главная</a><a href="guide.html">Справочник</a
+        ><a
+          href="http://minecraft.vinchiklenin.ru/"
+          target="_blank"
+          rel="noopener noreferrer"
+          >Карта мира ↗</a
+        >
+      </nav>
+    </header>
+    <main class="transport-app">
+      <aside class="route-panel" aria-label="Построение маршрута">
+        <div class="panel-heading">
+          <h1>Транспортная карта</h1>
+          <p>Железные дороги, метро и трамвай</p>
+        </div>
+        <details class="lines-key">
+          <summary>Линии на схеме</summary>
+          <ul id="line-key"></ul>
+        </details>
+        <form id="route-form" autocomplete="off">
+          <div class="station-field" data-field="from">
+            <label for="from-station"
+              ><span class="endpoint-dot">А</span>Откуда</label
+            >
+            <input
+              id="from-station"
+              type="text"
+              placeholder="Название станции"
+              role="combobox"
+              aria-autocomplete="list"
+              aria-expanded="false"
+              aria-controls="from-options"
+              spellcheck="false"
+              disabled
+            />
+            <div
+              id="from-options"
+              class="station-options"
+              role="listbox"
+              aria-label="Станция отправления"
+              hidden
+            ></div>
+          </div>
+          <div class="field-actions">
+            <button
+              id="swap-stations"
+              type="button"
+              aria-label="Поменять станции местами"
+              disabled
+            >
+              ↕ Поменять</button
+            ><button id="clear-route" type="button">Очистить</button>
+          </div>
+          <div class="station-field" data-field="to">
+            <label for="to-station"
+              ><span class="endpoint-dot endpoint-b">Б</span>Куда</label
+            >
+            <input
+              id="to-station"
+              type="text"
+              placeholder="Название станции"
+              role="combobox"
+              aria-autocomplete="list"
+              aria-expanded="false"
+              aria-controls="to-options"
+              spellcheck="false"
+              disabled
+            />
+            <div
+              id="to-options"
+              class="station-options"
+              role="listbox"
+              aria-label="Станция назначения"
+              hidden
+            ></div>
+          </div>
+          <fieldset class="transport-modes">
+            <legend>Виды транспорта</legend>
+            <label
+              ><input type="checkbox" name="mode" value="rail" checked /><span
+                >ЖД</span
+              ></label
+            ><label
+              ><input type="checkbox" name="mode" value="metro" checked /><span
+                >Метро</span
+              ></label
+            ><label
+              ><input type="checkbox" name="mode" value="tram" checked /><span
+                >Трамвай</span
+              ></label
+            >
+          </fieldset>
+          <button id="build-route" class="route-submit" type="submit" disabled>
+            Построить маршрут <span aria-hidden="true">→</span>
+          </button>
+        </form>
+        <div
+          id="route-result"
+          class="route-result"
+          role="status"
+          aria-live="polite"
+        >
+          <p class="route-hint">Загружаю данные схемы…</p>
+        </div>
+        <div class="panel-bottom">
+          <button id="open-times" class="times-button" type="button" disabled>
+            Таблица времени <span aria-hidden="true">↗</span>
+          </button>
+          <p>Время приблизительное, без ожидания транспорта.</p>
+          <a
+            class="source-link"
+            href="https://www.figma.com/design/GHRDtdmEhmxiXNSTAM26gx/?node-id=485-271"
+            target="_blank"
+            rel="noopener noreferrer"
+            >Исходная схема · 22.10.2026 · v2.1 ↗</a
+          >
+        </div>
+        <noscript
+          ><p>
+            Для расчёта маршрута включи JavaScript.
+            <a href="transport.html">Описание транспорта</a> доступно без него.
+          </p></noscript
+        >
+      </aside>
+      <section class="map-panel" aria-label="Схема линий">
+        <div class="map-topbar">
+          <p id="map-instruction">Станции можно выбирать на схеме</p>
+          <span class="map-version">Схема 2.1</span>
+        </div>
+        <div class="map-viewport" id="map-viewport"><!-- TRANSPORT_MAP --></div>
+        <div class="map-zoom" role="group" aria-label="Масштаб карты">
+          <button id="zoom-in" aria-label="Приблизить карту">+</button
+          ><output id="zoom-value" aria-label="Масштаб">100%</output
+          ><button id="zoom-out" aria-label="Отдалить карту">−</button
+          ><button id="fit-map" aria-label="Показать всю карту">⤢</button>
+        </div>
+        <div class="map-legend" aria-label="Легенда">
+          <span><i class="legend-line rail"></i>ЖД</span
+          ><span><i class="legend-line metro"></i>Метро</span
+          ><span><i class="legend-line tram"></i>Трамвай</span
+          ><span
+            ><i class="legend-line planned"></i>Проект — без маршрутов</span
+          >
+        </div>
+        <div
+          class="station-tooltip"
+          id="station-tooltip"
+          role="tooltip"
+          hidden
+        ></div>
+      </section>
+    </main>
+
+    <dialog id="times-dialog" aria-labelledby="times-title">
+      <div class="dialog-header">
+        <div>
+          <h2 id="times-title">Время перегонов и пересадок</h2>
+          <p id="times-count"></p>
+        </div>
+        <button id="close-times" type="button" aria-label="Закрыть таблицу">
+          ✕
+        </button>
+      </div>
+      <form id="times-form">
+        <div class="time-presets">
+          <label
+            >ЖД, с<input
+              type="number"
+              id="base-rail"
+              min="1"
+              max="3600"
+              step="1"
+              value="60"
+              required /></label
+          ><label
+            >Метро, с<input
+              type="number"
+              id="base-metro"
+              min="1"
+              max="3600"
+              step="1"
+              value="20"
+              required /></label
+          ><label
+            >Трамвай, с<input
+              type="number"
+              id="base-tram"
+              min="1"
+              max="3600"
+              step="1"
+              value="60"
+              required /></label
+          ><label
+            >Пересадка, с<input
+              type="number"
+              id="base-transfer"
+              min="0"
+              max="3600"
+              step="1"
+              value="30"
+              required /></label
+          ><button type="button" id="apply-presets">
+            Заполнить всю таблицу
+          </button>
+        </div>
+        <p class="table-note">
+          Для трамвая пока принято время ЖД — 60 с. Каждый перегон можно
+          изменить отдельно. Значения действуют в обе стороны.
+        </p>
+        <label class="table-filter"
+          >Найти станцию или линию<input
+            id="times-filter"
+            type="search"
+            placeholder="Например, Карьерная"
+        /></label>
+        <div class="times-scroll">
+          <table class="times-table">
+            <caption>
+              Базовые значения: ЖД 60 с, метро 20 с, трамвай 60 с, пересадка 30
+              с
+            </caption>
+            <thead>
+              <tr>
+                <th scope="col">Откуда</th>
+                <th scope="col">Куда</th>
+                <th scope="col">Тип / линия</th>
+                <th scope="col">Секунды</th>
+              </tr>
+            </thead>
+            <tbody id="times-body"></tbody>
+          </table>
+        </div>
+        <p id="times-message" role="status"></p>
+        <div class="dialog-actions">
+          <button type="button" id="reset-times">
+            Сбросить к исходной таблице</button
+          ><button type="button" id="export-times">Скачать CSV</button
+          ><button class="route-submit" type="submit">
+            Сохранить и пересчитать
+          </button>
+        </div>
+        <p class="table-note">
+          Изменения сохраняются в этом браузере. Исходная таблица проекта
+          доступна в <a href="../_assets/transport/times.csv" download>CSV</a>.
+        </p>
+        <details class="network-notes">
+          <summary>Что учитывает расчёт</summary>
+          <ul id="network-notes"></ul>
+        </details>
+      </form>
+    </dialog>
+  </body>
+</html>

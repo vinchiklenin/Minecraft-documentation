@@ -1,5 +1,7 @@
 title: Фонд Резервации Фермерства
-href: index.yaml
+href: index.md
 items:
-- name: Об организации
-  href: frf.md
+  - name: Обзор раздела
+    href: index.md
+  - name: Об организации
+    href: frf.md

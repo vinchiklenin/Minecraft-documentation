@@ -1,7 +1,15 @@
 title: Архив проектов
-href: index.yaml
-items: 
-  - name: Vermeer Buidlding
+href: index.md
+items:
+  - name: Обзор раздела
+    href: index.md
+  - name: Vermeer Building
     href: vermeer.md
 
 
+  - name: Поселения
+    href: villages.md
+  - name: Модернизация
+    href: modern.md
+  - name: Исеть
+    href: iset.md

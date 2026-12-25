@@ -1,5 +1,7 @@
 title: Vins Systems
-href: index.yaml
+href: index.md
 items:
-- name: Об организации
-  href: vinx.md
+  - name: Обзор раздела
+    href: index.md
+  - name: Об организации
+    href: vinx.md

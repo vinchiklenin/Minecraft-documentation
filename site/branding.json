@@ -1,0 +1,33 @@
+{
+  "sources": [
+    {
+      "url": "https://www.figma.com/design/4fnmiDPtR7I5JIJuN0NADp/Eucomis?node-id=904-193",
+      "asset": "docs/_assets/brand/logo.svg",
+      "size": [
+        4214,
+        906
+      ]
+    },
+    {
+      "url": "https://www.figma.com/design/4fnmiDPtR7I5JIJuN0NADp/Eucomis?node-id=1194-32",
+      "asset": "docs/_assets/brand/mark.svg",
+      "size": [
+        1200,
+        900
+      ]
+    }
+  ],
+  "changes": "Original SVG geometry retained; fills recolored to the site palette. Favicon adds a dark square and padding.",
+  "palette": {
+    "#335C43": "#7c9b61",
+    "#658974": "#c2e3a5",
+    "#4E7B60": "#afd28f",
+    "#496646": "#9bbb7d",
+    "#334E3E": "#6b8756",
+    "white": "#f0f0e7",
+    "#F84C00": "#afd28f",
+    "#C23101": "#7c9b61",
+    "#F64B00": "#9bbb7d",
+    "#F46628": "#c2e3a5"
+  }
+}

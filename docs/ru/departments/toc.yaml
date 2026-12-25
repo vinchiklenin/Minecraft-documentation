@@ -1,23 +1,25 @@
 title: Департаменты и ведомства
-href: index.yaml
+href: index.md
 items:
-- name: Гражданский департамент
-  include:
-    path: cdit/toc.yaml
-    mode: link
-- name: Ресурсный департамент
-  include:
-    path: rdrt/toc.yaml
-    mode: link
-- name: Финансовый департамент
-  include:
-    path: fdrt/toc.yaml
-    mode: link
-- name: Строительный департамент
-  include:
-    path: ddit/toc.yaml
-    mode: link
-- name: Транспортный департамент
-  include:
-    path: tdit/toc.yaml
-    mode: link
+  - name: Обзор раздела
+    href: index.md
+  - name: Гражданский департамент
+    include:
+      path: cdit/toc.yaml
+      mode: link
+  - name: Ресурсный департамент
+    include:
+      path: rdrt/toc.yaml
+      mode: link
+  - name: Финансовый департамент
+    include:
+      path: fdrt/toc.yaml
+      mode: link
+  - name: Строительный департамент
+    include:
+      path: ddit/toc.yaml
+      mode: link
+  - name: Транспортный департамент
+    include:
+      path: tdit/toc.yaml
+      mode: link

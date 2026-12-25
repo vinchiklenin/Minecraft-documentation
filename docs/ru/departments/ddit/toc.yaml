@@ -1,5 +1,7 @@
 title: Строительный департамент
-href: index.yaml
+href: index.md
 items:
-- name: О департаменте
-  href: ddit.md
+  - name: Обзор раздела
+    href: index.md
+  - name: О департаменте
+    href: ddit.md

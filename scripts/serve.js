@@ -21,7 +21,7 @@ class Server {
     const {
       autoOpen = false,
 
-      watchPattern = 'docs/**/*',
+      watchPattern = ['docs/**/*', 'site/**/*'],
 
       port = 8000,
 

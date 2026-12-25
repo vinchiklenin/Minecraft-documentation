@@ -1,35 +1,37 @@
 title: Организации
-href: index.yaml
+href: index.md
 items:
-- name: Vins Systems B. V.
-  include:
-    path: vinx/toc.yaml
-    mode: link
-- name: ITTC
-  include:
-    path: ittc/toc.yaml
-    mode: link
-- name: Центр Обслуживания Высотных Зданий
-  include:
-    path: covzd/toc.yaml
-    mode: link
-- name: Фонд резервации Фермерства
-  include:
-    path: frf/toc.yaml
-    mode: link
-- name: Экскурсионное бюро
-  include:
-    path: excursion/toc.yaml
-    mode: link
-- name: Выставочный центр
-  include:
-    path: expo/toc.yaml
-    mode: link
-- name: Гостиница Исеть
-  include:
-    path: iset/toc.yaml
-    mode: link
-- name: Почта
-  include:
-    path: post/toc.yaml
-    mode: link
+  - name: Обзор раздела
+    href: index.md
+  - name: Vins Systems B. V.
+    include:
+      path: vinx/toc.yaml
+      mode: link
+  - name: ITTC
+    include:
+      path: ittc/toc.yaml
+      mode: link
+  - name: Центр Обслуживания Высотных Зданий
+    include:
+      path: covzd/toc.yaml
+      mode: link
+  - name: Фонд резервации Фермерства
+    include:
+      path: frf/toc.yaml
+      mode: link
+  - name: Экскурсионное бюро
+    include:
+      path: excursion/toc.yaml
+      mode: link
+  - name: Выставочный центр
+    include:
+      path: expo/toc.yaml
+      mode: link
+  - name: Гостиница Исеть
+    include:
+      path: iset/toc.yaml
+      mode: link
+  - name: Почта
+    include:
+      path: post/toc.yaml
+      mode: link

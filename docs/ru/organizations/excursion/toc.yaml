@@ -1,5 +1,7 @@
 title: Excursion
-href: index.yaml
+href: index.md
 items:
-- name: Об организации
-  href: excursion.md
+  - name: Обзор раздела
+    href: index.md
+  - name: Об организации
+    href: excursion.md

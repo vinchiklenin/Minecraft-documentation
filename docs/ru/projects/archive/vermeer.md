@@ -1,2 +1,3 @@
-## О вермеере
-https://info.minecraft.vinchiklenin.ru/ru/home/about
+# Vermeer Building
+
+[Описание базы и помещений](../../home/about.md).

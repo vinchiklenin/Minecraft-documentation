@@ -1,7 +1,11 @@
 title: База Vermeer Building
-href: index.yaml
-items: 
+href: index.md
+items:
+  - name: Обзор раздела
+    href: index.md
   - name: О базе
     href: about.md
   - name: Склады
     href: storages.md
+  - name: Правила базы
+    href: rulesv.md

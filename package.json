@@ -1,21 +1,8 @@
 {
-  "name": "@diplodoc/documentation-template",
+  "name": "utyug-vesny-server",
   "version": "0.0.0",
-  "description": "template for your diplodoc documentation with hot reload development server",
-  "homepage": "https://github.com/diplodoc-platform/documentation-template",
-  "repository": {
-    "type": "git",
-    "url": "git@github.com:diplodoc-platform/documentation-template.git"
-  },
-  "bugs": {
-    "url": "https://github.com/diplodoc-platform/documentation-template/issues",
-    "email": "morozov.kirill.moki@gmail.com"
-  },
-  "author": {
-    "name": "moki",
-    "email": "morozov.kirill.moki@gmail.com",
-    "url": "github.com/moki"
-  },
+  "description": "Сайт и документация Minecraft-сервера «Утюг весны»",
+  "private": true,
   "keywords": [
     "diplodoc",
     "markdown-it",
@@ -31,8 +18,10 @@
   "license": "MIT",
   "main": "scripts/serve.js",
   "scripts": {
-    "start": "npm run build:docs && node scripts/serve.js",
-    "build:docs": "yfm --input docs --output docs-html"
+    "start": "node scripts/serve.js",
+    "build:docs": "node scripts/clean-output.js && yfm --input docs --output docs-html && node scripts/build-site.js",
+    "check": "node scripts/check-site.js",
+    "test": "node --test tests/transport.test.js tests/chronology.test.js"
   },
   "dependencies": {
     "@diplodoc/cli": "^4.55.1",

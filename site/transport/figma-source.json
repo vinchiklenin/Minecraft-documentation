@@ -1,0 +1,7141 @@
+{
+  "source": "https://www.figma.com/design/GHRDtdmEhmxiXNSTAM26gx/?node-id=485-271",
+  "width": 2720,
+  "height": 3029,
+  "viewBox": [
+    0,
+    420,
+    2720,
+    2020
+  ],
+  "nodes": [
+    {
+      "id": "485:272",
+      "name": "Vector 79",
+      "type": "VECTOR",
+      "x": 1386.5,
+      "y": 1628.5,
+      "width": 729.5,
+      "height": 337.5,
+      "bounds": {
+        "x": 1382,
+        "y": 1624,
+        "width": 738.5,
+        "height": 346.5
+      },
+      "transform": [
+        [
+          1,
+          0,
+          1386.5
+        ],
+        [
+          0,
+          1,
+          1628.5
+        ]
+      ],
+      "fill": [],
+      "stroke": [
+        "#fd8851"
+      ],
+      "strokeWeight": 9,
+      "cornerRadius": 0,
+      "paths": [
+        {
+          "windingRule": "NONE",
+          "data": "M 0 0 L 170 0 L 170 337.5 L 729.5 337.5"
+        }
+      ]
+    },
+    {
+      "id": "485:273",
+      "name": "Vector 80",
+      "type": "VECTOR",
+      "x": 1386.5,
+      "y": 1628.5,
+      "width": 729.5,
+      "height": 337.5,
+      "bounds": {
+        "x": 1383.5,
+        "y": 1625.5,
+        "width": 735.5,
+        "height": 343.5
+      },
+      "transform": [
+        [
+          1,
+          0,
+          1386.5
+        ],
+        [
+          0,
+          1,
+          1628.5
+        ]
+      ],
+      "fill": [],
+      "stroke": [
+        "#0c0c0c"
+      ],
+      "strokeWeight": 6,
+      "cornerRadius": 0,
+      "paths": [
+        {
+          "windingRule": "NONE",
+          "data": "M 0 0 L 170 0 L 170 337.5 L 729.5 337.5"
+        }
+      ]
+    },
+    {
+      "id": "485:274",
+      "name": "Line 22",
+      "type": "VECTOR",
+      "x": 1825,
+      "y": 1966,
+      "width": 82,
+      "height": 0,
+      "bounds": {
+        "x": 1822,
+        "y": 1884,
+        "width": 6,
+        "height": 82
+      },
+      "transform": [
+        [
+          4.371138118131057e-08,
+          1,
+          1825
+        ],
+        [
+          -1,
+          4.371138118131057e-08,
+          1966
+        ]
+      ],
+      "fill": [],
+      "stroke": [
+        "#2d2d2d"
+      ],
+      "strokeWeight": 6,
+      "cornerRadius": 0,
+      "paths": [
+        {
+          "windingRule": "NONE",
+          "data": "M 0 0 L 82 0"
+        }
+      ]
+    },
+    {
+      "id": "485:275",
+      "name": "Rectangle 251",
+      "type": "RECTANGLE",
+      "x": 1814,
+      "y": 1954,
+      "width": 23,
+      "height": 23,
+      "bounds": {
+        "x": 1814,
+        "y": 1954,
+        "width": 23,
+        "height": 23
+      },
+      "transform": [
+        [
+          1,
+          0,
+          1814
+        ],
+        [
+          0,
+          1,
+          1954
+        ]
+      ],
+      "fill": [
+        "#0c0c0c"
+      ],
+      "stroke": [
+        "#fd8851"
+      ],
+      "strokeWeight": 2,
+      "cornerRadius": 26.5
+    },
+    {
+      "id": "485:276",
+      "name": "Line 23",
+      "type": "VECTOR",
+      "x": 1666,
+      "y": 1966,
+      "width": 82,
+      "height": 0,
+      "bounds": {
+        "x": 1663,
+        "y": 1884,
+        "width": 6,
+        "height": 82
+      },
+      "transform": [
+        [
+          4.371138118131057e-08,
+          1,
+          1666
+        ],
+        [
+          -1,
+          4.371138118131057e-08,
+          1966
+        ]
+      ],
+      "fill": [],
+      "stroke": [
+        "#2d2d2d"
+      ],
+      "strokeWeight": 6,
+      "cornerRadius": 0,
+      "paths": [
+        {
+          "windingRule": "NONE",
+          "data": "M 0 0 L 82 0"
+        }
+      ]
+    },
+    {
+      "id": "485:277",
+      "name": "Line 24",
+      "type": "VECTOR",
+      "x": 1557,
+      "y": 1820,
+      "width": 54,
+      "height": 0,
+      "bounds": {
+        "x": 1503,
+        "y": 1817,
+        "width": 54,
+        "height": 6
+      },
+      "transform": [
+        [
+          -1,
+          -2.36872882419803e-10,
+          1557
+        ],
+        [
+          2.3687285466422736e-10,
+          -1,
+          1820
+        ]
+      ],
+      "fill": [],
+      "stroke": [
+        "#2d2d2d"
+      ],
+      "strokeWeight": 6,
+      "cornerRadius": 0,
+      "paths": [
+        {
+          "windingRule": "NONE",
+          "data": "M 0 0 L 54 0"
+        }
+      ]
+    },
+    {
+      "id": "485:278",
+      "name": "Rectangle 252",
+      "type": "RECTANGLE",
+      "x": 1655,
+      "y": 1954,
+      "width": 23,
+      "height": 23,
+      "bounds": {
+        "x": 1655,
+        "y": 1954,
+        "width": 23,
+        "height": 23
+      },
+      "transform": [
+        [
+          1,
+          0,
+          1655
+        ],
+        [
+          0,
+          1,
+          1954
+        ]
+      ],
+      "fill": [
+        "#0c0c0c"
+      ],
+      "stroke": [
+        "#fd8851"
+      ],
+      "strokeWeight": 2,
+      "cornerRadius": 26.5
+    },
+    {
+      "id": "485:279",
+      "name": "Rectangle 241",
+      "type": "VECTOR",
+      "x": -41,
+      "y": 159,
+      "width": 2174.5,
+      "height": 2421,
+      "bounds": {
+        "x": 0,
+        "y": 164.10848999023438,
+        "width": 2125.2546424865723,
+        "height": 2415.8916015625
+      },
+      "transform": [
+        [
+          1,
+          0,
+          -41
+        ],
+        [
+          0,
+          1,
+          159
+        ]
+      ],
+      "fill": [
+        "#091021"
+      ],
+      "stroke": [],
+      "strokeWeight": 1,
+      "cornerRadius": 101,
+      "paths": [
+        {
+          "windingRule": "NONZERO",
+          "data": "M 1066.00048828125 739 L 1233 656 L 1603 690 L 1670 632.5 L 1670 386 L 1595.5 170.5 L 1827.5 0 L 2174.5 52.5 L 2143.5 391.5 L 2174.5 446 L 2047.5 508.5 L 2001 603.5 L 2001 991 L 1713 1007.5 L 1439.00048828125 1044 L 1325.5362548828125 1438 L 1106.5 1438 L 1106.5 1618.5 L 1191.5 1716 L 1439.00048828125 1786.5 L 1561 2100 L 1572 2266 L 1301.5 2421 L 830.5 2421 L 576.5 2199 L 576.5 1813.5 L 718 1656 L 718 1540 L 678.3828125 1461 L 456.5 1461 L 388 1411 L 456.5 1324 L 456.5 1137.5 L 413.5 1036.5 L 413.5 974 L 490 861.5 L 596 766.5 L 413.5 702 L 39 784.5 L 24.5 540.5 L 0 258.5 L 207.5 272.5 L 322 373.5 L 445 533 L 534.5 670.5 L 639.5 739 L 1066.00048828125 739 Z"
+        }
+      ]
+    },
+    {
+      "id": "485:280",
+      "name": "Rectangle 243",
+      "type": "VECTOR",
+      "x": 722.5,
+      "y": 1499,
+      "width": 288.5,
+      "height": 258,
+      "bounds": {
+        "x": 732.4110107421875,
+        "y": 1499,
+        "width": 277.03173828125,
+        "height": 258
+      },
+      "transform": [
+        [
+          1,
+          0,
+          722.5
+        ],
+        [
+          0,
+          1,
+          1499
+        ]
+      ],
+      "fill": [
+        "#092117"
+      ],
+      "stroke": [],
+      "strokeWeight": 1,
+      "cornerRadius": 101,
+      "paths": [
+        {
+          "windingRule": "NONZERO",
+          "data": "M 38.5 0 L 108.5 0 L 187 0 L 249.5 22 L 288.5 95.5 L 278.5 258 L 87.5 258 L 46 187.5 L 0 111.5 L 38.5 0 Z"
+        }
+      ]
+    },
+    {
+      "id": "485:281",
+      "name": "Rectangle 244",
+      "type": "VECTOR",
+      "x": 690.5,
+      "y": 1311.5,
+      "width": 241,
+      "height": 153,
+      "bounds": {
+        "x": 692.0287475585938,
+        "y": 1312.0806884765625,
+        "width": 238.8594970703125,
+        "height": 152.4193115234375
+      },
+      "transform": [
+        [
+          1,
+          0,
+          690.5
+        ],
+        [
+          0,
+          1,
+          1311.5
+        ]
+      ],
+      "fill": [
+        "#092117"
+      ],
+      "stroke": [],
+      "strokeWeight": 1,
+      "cornerRadius": 101,
+      "paths": [
+        {
+          "windingRule": "NONZERO",
+          "data": "M 5 2 L 68.5 0 L 104.5 31 L 149.5 31 L 179 5.5 L 226.5 5.5 L 241 42 L 238.5 76 L 231 115 L 221 134.5 L 201 153 L 39.5 153 L 31.5 99.5 L 0 67 L 5 2 Z"
+        }
+      ]
+    },
+    {
+      "id": "485:282",
+      "name": "Rectangle 245",
+      "type": "VECTOR",
+      "x": 611.5,
+      "y": 1433.5,
+      "width": 123.5,
+      "height": 109.5,
+      "bounds": {
+        "x": 615.9029541015625,
+        "y": 1435.3895263671875,
+        "width": 109.73529052734375,
+        "height": 101.263671875
+      },
+      "transform": [
+        [
+          1,
+          0,
+          611.5
+        ],
+        [
+          0,
+          1,
+          1433.5
+        ]
+      ],
+      "fill": [
+        "#092117"
+      ],
+      "stroke": [],
+      "strokeWeight": 1,
+      "cornerRadius": 101,
+      "paths": [
+        {
+          "windingRule": "NONZERO",
+          "data": "M 0 4.5 L 66 0 L 78.5 47.5 L 123.5 63.5 L 102 109.5 L 34.5 85 L 7.5 63.5 L 0 4.5 Z"
+        }
+      ]
+    },
+    {
+      "id": "485:283",
+      "name": "Rectangle 246",
+      "type": "VECTOR",
+      "x": 535,
+      "y": 1096,
+      "width": 123.5,
+      "height": 109.5,
+      "bounds": {
+        "x": 540.2889404296875,
+        "y": 1097.364990234375,
+        "width": 110.68115234375,
+        "height": 107.1475830078125
+      },
+      "transform": [
+        [
+          1,
+          0,
+          535
+        ],
+        [
+          0,
+          1,
+          1096
+        ]
+      ],
+      "fill": [
+        "#092117"
+      ],
+      "stroke": [],
+      "strokeWeight": 1,
+      "cornerRadius": 101,
+      "paths": [
+        {
+          "windingRule": "NONZERO",
+          "data": "M 0 4.5 L 66 0 L 96 36 L 123.5 63.5 L 102 109.5 L 5 105.5 L 7.5 63.5 L 0 4.5 Z"
+        }
+      ]
+    },
+    {
+      "id": "485:284",
+      "name": "Rectangle 247",
+      "type": "VECTOR",
+      "x": 1719,
+      "y": 595,
+      "width": 123,
+      "height": 152,
+      "bounds": {
+        "x": 1723.3323974609375,
+        "y": 600.1190185546875,
+        "width": 110.6324462890625,
+        "height": 136.96868896484375
+      },
+      "transform": [
+        [
+          1,
+          0,
+          1719
+        ],
+        [
+          0,
+          1,
+          595
+        ]
+      ],
+      "fill": [
+        "#0c0c0c"
+      ],
+      "stroke": [],
+      "strokeWeight": 1,
+      "cornerRadius": 101,
+      "paths": [
+        {
+          "windingRule": "NONZERO",
+          "data": "M 0 33.23076923076923 L 61.19095477386935 0 L 123 25.230769230769234 L 108.16582914572865 77.53846153846155 L 123 132.92307692307693 L 85.91457286432161 138.46153846153848 L 40.79396984924623 152 L 8.035175879396984 102.15384615384616 L 0 33.23076923076923 Z"
+        }
+      ]
+    },
+    {
+      "id": "485:285",
+      "name": "Rectangle 242",
+      "type": "VECTOR",
+      "x": 744.5,
+      "y": 1859,
+      "width": 516,
+      "height": 564,
+      "bounds": {
+        "x": 765.2574462890625,
+        "y": 1859,
+        "width": 476.8953857421875,
+        "height": 564
+      },
+      "transform": [
+        [
+          1,
+          0,
+          744.5
+        ],
+        [
+          0,
+          1,
+          1859
+        ]
+      ],
+      "fill": [
+        "#0c0c0c"
+      ],
+      "stroke": [],
+      "strokeWeight": 1,
+      "cornerRadius": 100,
+      "paths": [
+        {
+          "windingRule": "NONZERO",
+          "data": "M 0 123 L 53 0 L 303 0 L 414.5 179 L 516 270.5 L 401 564 L 313.5 564 L 225.5 537 L 97 407.5 L 141 259 L 107 208.5 L 0 123 Z"
+        }
+      ]
+    },
+    {
+      "id": "485:287",
+      "name": "Vector 32",
+      "type": "VECTOR",
+      "x": 858,
+      "y": 1648.5,
+      "width": 76,
+      "height": 229.5,
+      "bounds": {
+        "x": 853.5,
+        "y": 1644,
+        "width": 85,
+        "height": 238.5
+      },
+      "transform": [
+        [
+          1,
+          0,
+          858
+        ],
+        [
+          0,
+          1,
+          1648.5
+        ]
+      ],
+      "fill": [],
+      "stroke": [
+        "#43b4ff"
+      ],
+      "strokeWeight": 9,
+      "cornerRadius": 0,
+      "paths": [
+        {
+          "windingRule": "NONE",
+          "data": "M 0 0 L 76 0 L 76 229.5"
+        }
+      ]
+    },
+    {
+      "id": "485:288",
+      "name": "Vector 33",
+      "type": "VECTOR",
+      "x": 858,
+      "y": 1648.5,
+      "width": 76,
+      "height": 229.5,
+      "bounds": {
+        "x": 855,
+        "y": 1645.5,
+        "width": 82,
+        "height": 235.5
+      },
+      "transform": [
+        [
+          1,
+          0,
+          858
+        ],
+        [
+          0,
+          1,
+          1648.5
+        ]
+      ],
+      "fill": [],
+      "stroke": [
+        "#0c0c0c"
+      ],
+      "strokeWeight": 6,
+      "cornerRadius": 0,
+      "paths": [
+        {
+          "windingRule": "NONE",
+          "data": "M 0 0 L 76 0 L 76 229.5"
+        }
+      ]
+    },
+    {
+      "id": "485:289",
+      "name": "Vector 35",
+      "type": "VECTOR",
+      "x": 858,
+      "y": 1648.5,
+      "width": 76,
+      "height": 229.5,
+      "bounds": {
+        "x": 855,
+        "y": 1645.5,
+        "width": 82,
+        "height": 235.5
+      },
+      "transform": [
+        [
+          1,
+          0,
+          858
+        ],
+        [
+          0,
+          1,
+          1648.5
+        ]
+      ],
+      "fill": [],
+      "stroke": [
+        "#0c0c0c"
+      ],
+      "strokeWeight": 6,
+      "cornerRadius": 0,
+      "paths": [
+        {
+          "windingRule": "NONE",
+          "data": "M 0 0 L 76 0 L 76 229.5"
+        }
+      ]
+    },
+    {
+      "id": "485:290",
+      "name": "Vector 44",
+      "type": "VECTOR",
+      "x": 858,
+      "y": 1648.5,
+      "width": 76,
+      "height": 229.5,
+      "bounds": {
+        "x": 855,
+        "y": 1645.5,
+        "width": 82,
+        "height": 235.5
+      },
+      "transform": [
+        [
+          1,
+          0,
+          858
+        ],
+        [
+          0,
+          1,
+          1648.5
+        ]
+      ],
+      "fill": [],
+      "stroke": [
+        "#0c0c0c"
+      ],
+      "strokeWeight": 6,
+      "cornerRadius": 0,
+      "paths": [
+        {
+          "windingRule": "NONE",
+          "data": "M 0 0 L 76 0 L 76 229.5"
+        }
+      ]
+    },
+    {
+      "id": "485:291",
+      "name": "Vector 45",
+      "type": "VECTOR",
+      "x": 858.5,
+      "y": 1648.5,
+      "width": 75.49921417236328,
+      "height": 229.5,
+      "bounds": {
+        "x": 855.5,
+        "y": 1645.5,
+        "width": 81.49920654296875,
+        "height": 235.5
+      },
+      "transform": [
+        [
+          1,
+          0,
+          858.5
+        ],
+        [
+          0,
+          1,
+          1648.5
+        ]
+      ],
+      "fill": [],
+      "stroke": [
+        "#0c0c0c"
+      ],
+      "strokeWeight": 6,
+      "cornerRadius": 0,
+      "paths": [
+        {
+          "windingRule": "NONE",
+          "data": "M 0 0 L 75.49921417236328 0 L 75.49921417236328 229.5"
+        }
+      ]
+    },
+    {
+      "id": "485:292",
+      "name": "Vector 46",
+      "type": "VECTOR",
+      "x": 863.5,
+      "y": 1648.5,
+      "width": 70.5,
+      "height": 449.5,
+      "bounds": {
+        "x": 859,
+        "y": 1644,
+        "width": 79.5,
+        "height": 458.5
+      },
+      "transform": [
+        [
+          1,
+          0,
+          863.5
+        ],
+        [
+          0,
+          1,
+          1648.5
+        ]
+      ],
+      "fill": [],
+      "stroke": [
+        "#43b4ff"
+      ],
+      "strokeWeight": 9,
+      "cornerRadius": 0,
+      "paths": [
+        {
+          "windingRule": "NONE",
+          "data": "M 0 0 L 70.5 0 L 70.5 449.5"
+        }
+      ]
+    },
+    {
+      "id": "485:293",
+      "name": "Vector 49",
+      "type": "VECTOR",
+      "x": 929.4921875,
+      "y": 1631.12109375,
+      "width": 444.6221618652344,
+      "height": 111.5496826171875,
+      "bounds": {
+        "x": 860.5,
+        "y": 1645.369140625,
+        "width": 76.50042724609375,
+        "height": 447.131591796875
+      },
+      "transform": [
+        [
+          0.2528694272041321,
+          -0.9675003886222839,
+          929.4921875
+        ],
+        [
+          0.9675003886222839,
+          0.2528694272041321,
+          1631.12109375
+        ]
+      ],
+      "fill": [],
+      "stroke": [
+        "#0c0c0c"
+      ],
+      "strokeWeight": 6,
+      "cornerRadius": 0,
+      "paths": [
+        {
+          "windingRule": "NONE",
+          "data": "M 0.00007593884220113978 68.20896911621094 L 9.357327461242676 32.41070556640625 L 17.828310012817383 0 L 444.6221618652344 111.5496826171875"
+        }
+      ]
+    },
+    {
+      "id": "485:294",
+      "name": "Line 5",
+      "type": "LINE",
+      "x": 936,
+      "y": 2100,
+      "width": 49,
+      "height": 0,
+      "bounds": {
+        "x": 936,
+        "y": 2094,
+        "width": 49,
+        "height": 6
+      },
+      "transform": [
+        [
+          1,
+          0,
+          936
+        ],
+        [
+          0,
+          1,
+          2100
+        ]
+      ],
+      "fill": [],
+      "stroke": [
+        "#2d2d2d"
+      ],
+      "strokeWeight": 6,
+      "cornerRadius": null
+    },
+    {
+      "id": "485:295",
+      "name": "Line 3",
+      "type": "VECTOR",
+      "x": 1382,
+      "y": 1708,
+      "width": 82,
+      "height": 0,
+      "bounds": {
+        "x": 1379,
+        "y": 1626,
+        "width": 6,
+        "height": 82
+      },
+      "transform": [
+        [
+          4.371138118131057e-08,
+          1,
+          1382
+        ],
+        [
+          -1,
+          4.371138118131057e-08,
+          1708
+        ]
+      ],
+      "fill": [],
+      "stroke": [
+        "#2d2d2d"
+      ],
+      "strokeWeight": 6,
+      "cornerRadius": 0,
+      "paths": [
+        {
+          "windingRule": "NONE",
+          "data": "M 0 0 L 82 0"
+        }
+      ]
+    },
+    {
+      "id": "485:296",
+      "name": "Line 6",
+      "type": "VECTOR",
+      "x": 621,
+      "y": 1727,
+      "width": 82,
+      "height": 0,
+      "bounds": {
+        "x": 618,
+        "y": 1645,
+        "width": 6,
+        "height": 82
+      },
+      "transform": [
+        [
+          4.371138118131057e-08,
+          1,
+          621
+        ],
+        [
+          -1,
+          4.371138118131057e-08,
+          1727
+        ]
+      ],
+      "fill": [],
+      "stroke": [
+        "#2d2d2d"
+      ],
+      "strokeWeight": 6,
+      "cornerRadius": 0,
+      "paths": [
+        {
+          "windingRule": "NONE",
+          "data": "M 0 0 L 82 0"
+        }
+      ]
+    },
+    {
+      "id": "485:297",
+      "name": "Line 21",
+      "type": "VECTOR",
+      "x": 2109,
+      "y": 1966,
+      "width": 82,
+      "height": 0,
+      "bounds": {
+        "x": 2106,
+        "y": 1884,
+        "width": 6,
+        "height": 82
+      },
+      "transform": [
+        [
+          4.371138118131057e-08,
+          1,
+          2109
+        ],
+        [
+          -1,
+          4.371138118131057e-08,
+          1966
+        ]
+      ],
+      "fill": [],
+      "stroke": [
+        "#2d2d2d"
+      ],
+      "strokeWeight": 6,
+      "cornerRadius": 0,
+      "paths": [
+        {
+          "windingRule": "NONE",
+          "data": "M 0 0 L 82 0"
+        }
+      ]
+    },
+    {
+      "id": "485:298",
+      "name": "Line 7",
+      "type": "VECTOR",
+      "x": 467,
+      "y": 1727,
+      "width": 82,
+      "height": 0,
+      "bounds": {
+        "x": 464,
+        "y": 1645,
+        "width": 6,
+        "height": 82
+      },
+      "transform": [
+        [
+          4.371138118131057e-08,
+          1,
+          467
+        ],
+        [
+          -1,
+          4.371138118131057e-08,
+          1727
+        ]
+      ],
+      "fill": [],
+      "stroke": [
+        "#2d2d2d"
+      ],
+      "strokeWeight": 6,
+      "cornerRadius": 0,
+      "paths": [
+        {
+          "windingRule": "NONE",
+          "data": "M 0 0 L 82 0"
+        }
+      ]
+    },
+    {
+      "id": "485:299",
+      "name": "Line 8",
+      "type": "VECTOR",
+      "x": 323,
+      "y": 1727,
+      "width": 82,
+      "height": 0,
+      "bounds": {
+        "x": 320,
+        "y": 1645,
+        "width": 6,
+        "height": 82
+      },
+      "transform": [
+        [
+          4.371138118131057e-08,
+          1,
+          323
+        ],
+        [
+          -1,
+          4.371138118131057e-08,
+          1727
+        ]
+      ],
+      "fill": [],
+      "stroke": [
+        "#2d2d2d"
+      ],
+      "strokeWeight": 6,
+      "cornerRadius": 0,
+      "paths": [
+        {
+          "windingRule": "NONE",
+          "data": "M 0 0 L 82 0"
+        }
+      ]
+    },
+    {
+      "id": "485:300",
+      "name": "Line 9",
+      "type": "VECTOR",
+      "x": 162,
+      "y": 1727,
+      "width": 82,
+      "height": 0,
+      "bounds": {
+        "x": 159,
+        "y": 1645,
+        "width": 6,
+        "height": 82
+      },
+      "transform": [
+        [
+          4.371138118131057e-08,
+          1,
+          162
+        ],
+        [
+          -1,
+          4.371138118131057e-08,
+          1727
+        ]
+      ],
+      "fill": [],
+      "stroke": [
+        "#2d2d2d"
+      ],
+      "strokeWeight": 6,
+      "cornerRadius": 0,
+      "paths": [
+        {
+          "windingRule": "NONE",
+          "data": "M 0 0 L 82 0"
+        }
+      ]
+    },
+    {
+      "id": "485:301",
+      "name": "Line 1",
+      "type": "LINE",
+      "x": 875,
+      "y": 1900,
+      "width": 49,
+      "height": 0,
+      "bounds": {
+        "x": 875,
+        "y": 1894,
+        "width": 49,
+        "height": 6
+      },
+      "transform": [
+        [
+          1,
+          0,
+          875
+        ],
+        [
+          0,
+          1,
+          1900
+        ]
+      ],
+      "fill": [],
+      "stroke": [
+        "#2d2d2d"
+      ],
+      "strokeWeight": 6,
+      "cornerRadius": null
+    },
+    {
+      "id": "485:302",
+      "name": "Line 11",
+      "type": "VECTOR",
+      "x": 735,
+      "y": 1338,
+      "width": 59,
+      "height": 0,
+      "bounds": {
+        "x": 735,
+        "y": 1335,
+        "width": 59,
+        "height": 6
+      },
+      "transform": [
+        [
+          1,
+          0,
+          735
+        ],
+        [
+          0,
+          1,
+          1338
+        ]
+      ],
+      "fill": [],
+      "stroke": [
+        "#2d2d2d"
+      ],
+      "strokeWeight": 6,
+      "cornerRadius": 0,
+      "paths": [
+        {
+          "windingRule": "NONE",
+          "data": "M 0 0 L 59 0"
+        }
+      ]
+    },
+    {
+      "id": "485:303",
+      "name": "Line 12",
+      "type": "VECTOR",
+      "x": 735,
+      "y": 1151,
+      "width": 59,
+      "height": 0,
+      "bounds": {
+        "x": 735,
+        "y": 1148,
+        "width": 59,
+        "height": 6
+      },
+      "transform": [
+        [
+          1,
+          0,
+          735
+        ],
+        [
+          0,
+          1,
+          1151
+        ]
+      ],
+      "fill": [],
+      "stroke": [
+        "#2d2d2d"
+      ],
+      "strokeWeight": 6,
+      "cornerRadius": 0,
+      "paths": [
+        {
+          "windingRule": "NONE",
+          "data": "M 0 0 L 59 0"
+        }
+      ]
+    },
+    {
+      "id": "485:304",
+      "name": "Line 13",
+      "type": "VECTOR",
+      "x": 726,
+      "y": 845,
+      "width": 59,
+      "height": 0,
+      "bounds": {
+        "x": 726,
+        "y": 842,
+        "width": 59,
+        "height": 6
+      },
+      "transform": [
+        [
+          1,
+          0,
+          726
+        ],
+        [
+          0,
+          1,
+          845
+        ]
+      ],
+      "fill": [],
+      "stroke": [
+        "#2d2d2d"
+      ],
+      "strokeWeight": 6,
+      "cornerRadius": 0,
+      "paths": [
+        {
+          "windingRule": "NONE",
+          "data": "M 0 0 L 59 0"
+        }
+      ]
+    },
+    {
+      "id": "485:305",
+      "name": "Line 14",
+      "type": "VECTOR",
+      "x": 972,
+      "y": 716,
+      "width": 59,
+      "height": 0,
+      "bounds": {
+        "x": 969,
+        "y": 657,
+        "width": 6,
+        "height": 59
+      },
+      "transform": [
+        [
+          6.123234262925839e-17,
+          1,
+          972
+        ],
+        [
+          -1,
+          6.123234262925839e-17,
+          716
+        ]
+      ],
+      "fill": [],
+      "stroke": [
+        "#2d2d2d"
+      ],
+      "strokeWeight": 6,
+      "cornerRadius": 0,
+      "paths": [
+        {
+          "windingRule": "NONE",
+          "data": "M 0 0 L 59 0"
+        }
+      ]
+    },
+    {
+      "id": "485:306",
+      "name": "Vector 39",
+      "type": "VECTOR",
+      "x": 2208,
+      "y": 1132.25,
+      "width": 200.5,
+      "height": 828.75,
+      "bounds": {
+        "x": 2202.5,
+        "y": 1126.75,
+        "width": 211.5,
+        "height": 839.75
+      },
+      "transform": [
+        [
+          1,
+          0,
+          2208
+        ],
+        [
+          0,
+          1,
+          1132.25
+        ]
+      ],
+      "fill": [],
+      "stroke": [
+        "#ff3e3e"
+      ],
+      "strokeWeight": 11,
+      "paths": [
+        {
+          "windingRule": "NONE",
+          "data": "M 59.996971130371094 828.75 L 59.996971130371094 704.4998779296875 L 59.996971130371094 640.25 L 3.5070115700364113e-9 640.25 L 0 574.2498779296875 L 0.00150299072265625 443.75 L 0.001384735107421875 299.75 L 0.00150299072265625 38.250003814697266 C 0.00150299072265625 38.250003814697266 0.0015010833740234375 0.000007151040790631669 31 0.0000022145782168081496 C 61.99849891662598 -0.0000027218843570153695 200.5 0.0000021358648609748343 200.5 0.0000021358648609748343"
+        }
+      ]
+    },
+    {
+      "id": "485:307",
+      "name": "Line 2",
+      "type": "LINE",
+      "x": 1121,
+      "y": 1711,
+      "width": 82,
+      "height": 0,
+      "bounds": {
+        "x": 1115,
+        "y": 1629,
+        "width": 6,
+        "height": 82
+      },
+      "transform": [
+        [
+          4.371138118131057e-08,
+          1,
+          1121
+        ],
+        [
+          -1,
+          4.371138118131057e-08,
+          1711
+        ]
+      ],
+      "fill": [],
+      "stroke": [
+        "#2d2d2d"
+      ],
+      "strokeWeight": 6,
+      "cornerRadius": null
+    },
+    {
+      "id": "485:308",
+      "name": "Vector 31",
+      "type": "VECTOR",
+      "x": 860,
+      "y": 1773,
+      "width": 191.49998474121094,
+      "height": 565.5,
+      "bounds": {
+        "x": 854,
+        "y": 1767,
+        "width": 203.5,
+        "height": 577.5
+      },
+      "transform": [
+        [
+          1,
+          0,
+          860
+        ],
+        [
+          0,
+          1,
+          1773
+        ]
+      ],
+      "fill": [],
+      "stroke": [
+        "#43b4ff"
+      ],
+      "strokeWeight": 12,
+      "cornerRadius": 0,
+      "paths": [
+        {
+          "windingRule": "NONE",
+          "data": "M 0 0 C 0 0 0 127.5 0 173 C 0 218.5 16.000030517578125 242.49999999999636 71.50001525878906 242.5 C 127 242.50000000000364 142.49998474121094 267.5 142.49998474121094 306 C 142.49998474121094 306 142.49998474121094 482 142.49998474121094 516.5 C 142.49998474121094 551 159.5 565.5 191.49998474121094 565.5"
+        }
+      ]
+    },
+    {
+      "id": "485:309",
+      "name": "Vector 36",
+      "type": "VECTOR",
+      "x": 864,
+      "y": 1628,
+      "width": 238.5,
+      "height": 0,
+      "bounds": {
+        "x": 859.5,
+        "y": 1623.5,
+        "width": 247.5,
+        "height": 9
+      },
+      "transform": [
+        [
+          1,
+          0,
+          864
+        ],
+        [
+          0,
+          1,
+          1628
+        ]
+      ],
+      "fill": [],
+      "stroke": [
+        "#fd8851"
+      ],
+      "strokeWeight": 9,
+      "cornerRadius": 0,
+      "paths": [
+        {
+          "windingRule": "NONE",
+          "data": "M 0 0 L 76 0 L 238.5 0"
+        }
+      ]
+    },
+    {
+      "id": "485:310",
+      "name": "Vector 37",
+      "type": "VECTOR",
+      "x": 864,
+      "y": 1628,
+      "width": 225,
+      "height": 0,
+      "bounds": {
+        "x": 861,
+        "y": 1625,
+        "width": 231,
+        "height": 6
+      },
+      "transform": [
+        [
+          1,
+          0,
+          864
+        ],
+        [
+          0,
+          1,
+          1628
+        ]
+      ],
+      "fill": [],
+      "stroke": [
+        "#0c0c0c"
+      ],
+      "strokeWeight": 6,
+      "cornerRadius": 0,
+      "paths": [
+        {
+          "windingRule": "NONE",
+          "data": "M 0 0 L 76 0 L 225 0"
+        }
+      ]
+    },
+    {
+      "id": "485:311",
+      "name": "Vector 38",
+      "type": "VECTOR",
+      "x": 864,
+      "y": 1628,
+      "width": 235,
+      "height": 0,
+      "bounds": {
+        "x": 861,
+        "y": 1625,
+        "width": 241,
+        "height": 6
+      },
+      "transform": [
+        [
+          1,
+          0,
+          864
+        ],
+        [
+          0,
+          1,
+          1628
+        ]
+      ],
+      "fill": [],
+      "stroke": [
+        "#0c0c0c"
+      ],
+      "strokeWeight": 6,
+      "cornerRadius": 0,
+      "paths": [
+        {
+          "windingRule": "NONE",
+          "data": "M 0 0 L 76 0 L 235 0"
+        }
+      ]
+    },
+    {
+      "id": "485:312",
+      "name": "Rectangle 15",
+      "type": "RECTANGLE",
+      "x": 854,
+      "y": 1624,
+      "width": 10,
+      "height": 29,
+      "bounds": {
+        "x": 854,
+        "y": 1624,
+        "width": 10,
+        "height": 29
+      },
+      "transform": [
+        [
+          1,
+          0,
+          854
+        ],
+        [
+          0,
+          1,
+          1624
+        ]
+      ],
+      "fill": [],
+      "stroke": [
+        "#0c0c0c"
+      ],
+      "strokeWeight": 5,
+      "cornerRadius": 4
+    },
+    {
+      "id": "485:313",
+      "name": "Rectangle 17",
+      "type": "RECTANGLE",
+      "x": 975,
+      "y": 2071,
+      "width": 53,
+      "height": 53,
+      "bounds": {
+        "x": 975,
+        "y": 2071,
+        "width": 53,
+        "height": 53
+      },
+      "transform": [
+        [
+          1,
+          0,
+          975
+        ],
+        [
+          0,
+          1,
+          2071
+        ]
+      ],
+      "fill": [
+        "#0c0c0c"
+      ],
+      "stroke": [
+        "#43b4ff"
+      ],
+      "strokeWeight": 9,
+      "cornerRadius": 26.5
+    },
+    {
+      "id": "485:314",
+      "name": "Уральская",
+      "type": "TEXT",
+      "x": 1606,
+      "y": 1842,
+      "width": 119,
+      "height": 26,
+      "bounds": {
+        "x": 1606.6793212890625,
+        "y": 1847.699951171875,
+        "width": 116.230712890625,
+        "height": 14.60009765625
+      },
+      "transform": [
+        [
+          1,
+          0,
+          1606
+        ],
+        [
+          0,
+          1,
+          1842
+        ]
+      ],
+      "fill": [
+        "#ffffff"
+      ],
+      "stroke": [],
+      "strokeWeight": 1,
+      "cornerRadius": null,
+      "text": "Уральская",
+      "fontSize": 20,
+      "fontStyle": "Medium",
+      "align": "CENTER"
+    },
+    {
+      "id": "485:315",
+      "name": "Исетская",
+      "type": "TEXT",
+      "x": 1772,
+      "y": 1842,
+      "width": 108,
+      "height": 26,
+      "bounds": {
+        "x": 1774.107177734375,
+        "y": 1847.699951171875,
+        "width": 103.7950439453125,
+        "height": 14.60009765625
+      },
+      "transform": [
+        [
+          1,
+          0,
+          1772
+        ],
+        [
+          0,
+          1,
+          1842
+        ]
+      ],
+      "fill": [
+        "#ffffff"
+      ],
+      "stroke": [],
+      "strokeWeight": 1,
+      "cornerRadius": null,
+      "text": "Исетская",
+      "fontSize": 20,
+      "fontStyle": "Medium",
+      "align": "CENTER"
+    },
+    {
+      "id": "485:316",
+      "name": "Маяковская",
+      "type": "TEXT",
+      "x": 550,
+      "y": 1753,
+      "width": 141,
+      "height": 26,
+      "bounds": {
+        "x": 550.7288818359375,
+        "y": 1758.699951171875,
+        "width": 138.41156005859375,
+        "height": 14.60009765625
+      },
+      "transform": [
+        [
+          1,
+          0,
+          550
+        ],
+        [
+          0,
+          1,
+          1753
+        ]
+      ],
+      "fill": [
+        "#ffffff"
+      ],
+      "stroke": [],
+      "strokeWeight": 1,
+      "cornerRadius": null,
+      "text": "Маяковская",
+      "fontSize": 20,
+      "fontStyle": "Medium",
+      "align": "CENTER"
+    },
+    {
+      "id": "485:317",
+      "name": "вторчермет",
+      "type": "TEXT",
+      "x": 890,
+      "y": 1419,
+      "width": 131,
+      "height": 26,
+      "bounds": {
+        "x": 891.741943359375,
+        "y": 1424.699951171875,
+        "width": 128.7281494140625,
+        "height": 14.60009765625
+      },
+      "transform": [
+        [
+          1,
+          0,
+          890
+        ],
+        [
+          0,
+          1,
+          1419
+        ]
+      ],
+      "fill": [
+        "#ffffff"
+      ],
+      "stroke": [],
+      "strokeWeight": 1,
+      "cornerRadius": null,
+      "text": "вторчермет",
+      "fontSize": 20,
+      "fontStyle": "Medium",
+      "align": "CENTER"
+    },
+    {
+      "id": "485:318",
+      "name": "керамическая",
+      "type": "TEXT",
+      "x": 814,
+      "y": 1325,
+      "width": 163,
+      "height": 26,
+      "bounds": {
+        "x": 816.126708984375,
+        "y": 1330.699951171875,
+        "width": 158.75592041015625,
+        "height": 14.60009765625
+      },
+      "transform": [
+        [
+          1,
+          0,
+          814
+        ],
+        [
+          0,
+          1,
+          1325
+        ]
+      ],
+      "fill": [
+        "#ffffff"
+      ],
+      "stroke": [],
+      "strokeWeight": 1,
+      "cornerRadius": null,
+      "text": "керамическая",
+      "fontSize": 20,
+      "fontStyle": "Medium",
+      "align": "CENTER"
+    },
+    {
+      "id": "485:319",
+      "name": "Океания",
+      "type": "TEXT",
+      "x": 819,
+      "y": 1138,
+      "width": 97,
+      "height": 26,
+      "bounds": {
+        "x": 820.1708374023438,
+        "y": 1143.699951171875,
+        "width": 93.9676513671875,
+        "height": 14.60009765625
+      },
+      "transform": [
+        [
+          1,
+          0,
+          819
+        ],
+        [
+          0,
+          1,
+          1138
+        ]
+      ],
+      "fill": [
+        "#ffffff"
+      ],
+      "stroke": [],
+      "strokeWeight": 1,
+      "cornerRadius": null,
+      "text": "Океания",
+      "fontSize": 20,
+      "fontStyle": "Medium",
+      "align": "CENTER"
+    },
+    {
+      "id": "485:320",
+      "name": "Лосиный Остров",
+      "type": "TEXT",
+      "x": 433,
+      "y": 1126,
+      "width": 107,
+      "height": 49,
+      "bounds": {
+        "x": 433.7979736328125,
+        "y": 1127.780029296875,
+        "width": 105.46343994140625,
+        "height": 44.52001953125
+      },
+      "transform": [
+        [
+          1,
+          0,
+          433
+        ],
+        [
+          0,
+          1,
+          1126
+        ]
+      ],
+      "fill": [
+        "#ffffff"
+      ],
+      "stroke": [],
+      "strokeWeight": 1,
+      "cornerRadius": null,
+      "text": "Лосиный\nОстров",
+      "fontSize": 20,
+      "fontStyle": "Medium",
+      "align": "RIGHT"
+    },
+    {
+      "id": "485:321",
+      "name": "Береговая",
+      "type": "TEXT",
+      "x": 819,
+      "y": 832,
+      "width": 114,
+      "height": 26,
+      "bounds": {
+        "x": 820.796630859375,
+        "y": 837.7000122070312,
+        "width": 110.41607666015625,
+        "height": 14.5999755859375
+      },
+      "transform": [
+        [
+          1,
+          0,
+          819
+        ],
+        [
+          0,
+          1,
+          832
+        ]
+      ],
+      "fill": [
+        "#ffffff"
+      ],
+      "stroke": [],
+      "strokeWeight": 1,
+      "cornerRadius": null,
+      "text": "Береговая",
+      "fontSize": 20,
+      "fontStyle": "Medium",
+      "align": "CENTER"
+    },
+    {
+      "id": "485:322",
+      "name": "Жужиковская",
+      "type": "TEXT",
+      "x": 896,
+      "y": 747,
+      "width": 164,
+      "height": 26,
+      "bounds": {
+        "x": 896.991943359375,
+        "y": 752.7000122070312,
+        "width": 161.0255126953125,
+        "height": 14.5999755859375
+      },
+      "transform": [
+        [
+          1,
+          0,
+          896
+        ],
+        [
+          0,
+          1,
+          747
+        ]
+      ],
+      "fill": [
+        "#ffffff"
+      ],
+      "stroke": [],
+      "strokeWeight": 1,
+      "cornerRadius": null,
+      "text": "Жужиковская",
+      "fontSize": 20,
+      "fontStyle": "Medium",
+      "align": "CENTER"
+    },
+    {
+      "id": "485:323",
+      "name": "карьер",
+      "type": "TEXT",
+      "x": 1125,
+      "y": 747,
+      "width": 76,
+      "height": 26,
+      "bounds": {
+        "x": 1126.927490234375,
+        "y": 752.9199829101562,
+        "width": 73.1627197265625,
+        "height": 14.1600341796875
+      },
+      "transform": [
+        [
+          1,
+          0,
+          1125
+        ],
+        [
+          0,
+          1,
+          747
+        ]
+      ],
+      "fill": [
+        "#ffffff"
+      ],
+      "stroke": [],
+      "strokeWeight": 1,
+      "cornerRadius": null,
+      "text": "карьер",
+      "fontSize": 20,
+      "fontStyle": "Medium",
+      "align": "CENTER"
+    },
+    {
+      "id": "485:324",
+      "name": "Далекие земли",
+      "type": "TEXT",
+      "x": 1341,
+      "y": 622,
+      "width": 95,
+      "height": 52,
+      "bounds": {
+        "x": 1341.82373046875,
+        "y": 627.9199829101562,
+        "width": 93.050537109375,
+        "height": 40.3800048828125
+      },
+      "transform": [
+        [
+          1,
+          0,
+          1341
+        ],
+        [
+          0,
+          1,
+          622
+        ]
+      ],
+      "fill": [
+        "#ffffff"
+      ],
+      "stroke": [],
+      "strokeWeight": 1,
+      "cornerRadius": null,
+      "text": "Далекие\nземли",
+      "fontSize": 20,
+      "fontStyle": "Medium",
+      "align": "CENTER"
+    },
+    {
+      "id": "485:325",
+      "name": "Коралловая",
+      "type": "TEXT",
+      "x": 1525,
+      "y": 747,
+      "width": 138,
+      "height": 26,
+      "bounds": {
+        "x": 1527.019287109375,
+        "y": 752.7000122070312,
+        "width": 133.9708251953125,
+        "height": 14.5999755859375
+      },
+      "transform": [
+        [
+          1,
+          0,
+          1525
+        ],
+        [
+          0,
+          1,
+          747
+        ]
+      ],
+      "fill": [
+        "#ffffff"
+      ],
+      "stroke": [],
+      "strokeWeight": 1,
+      "cornerRadius": null,
+      "text": "Коралловая",
+      "fontSize": 20,
+      "fontStyle": "Medium",
+      "align": "CENTER"
+    },
+    {
+      "id": "485:326",
+      "name": "грибная",
+      "type": "TEXT",
+      "x": 1761,
+      "y": 655,
+      "width": 93,
+      "height": 26,
+      "bounds": {
+        "x": 1763.145263671875,
+        "y": 661,
+        "width": 88.6788330078125,
+        "height": 14.0999755859375
+      },
+      "transform": [
+        [
+          1,
+          0,
+          1761
+        ],
+        [
+          0,
+          1,
+          655
+        ]
+      ],
+      "fill": [
+        "#ffffff"
+      ],
+      "stroke": [],
+      "strokeWeight": 1,
+      "cornerRadius": null,
+      "text": "грибная",
+      "fontSize": 20,
+      "fontStyle": "Medium",
+      "align": "CENTER"
+    },
+    {
+      "id": "485:327",
+      "name": "Нагорье",
+      "type": "TEXT",
+      "x": 2055,
+      "y": 841,
+      "width": 92,
+      "height": 26,
+      "bounds": {
+        "x": 2056.919677734375,
+        "y": 846.7000122070312,
+        "width": 89.03857421875,
+        "height": 14.5999755859375
+      },
+      "transform": [
+        [
+          1,
+          0,
+          2055
+        ],
+        [
+          0,
+          1,
+          841
+        ]
+      ],
+      "fill": [
+        "#ffffff"
+      ],
+      "stroke": [],
+      "strokeWeight": 1,
+      "cornerRadius": null,
+      "text": "Нагорье",
+      "fontSize": 20,
+      "fontStyle": "Medium",
+      "align": "CENTER"
+    },
+    {
+      "id": "485:328",
+      "name": "Пески",
+      "type": "TEXT",
+      "x": 2274,
+      "y": 526,
+      "width": 70,
+      "height": 26,
+      "bounds": {
+        "x": 2276.159912109375,
+        "y": 531.7000122070312,
+        "width": 65.676025390625,
+        "height": 14.5999755859375
+      },
+      "transform": [
+        [
+          1,
+          0,
+          2274
+        ],
+        [
+          0,
+          1,
+          526
+        ]
+      ],
+      "fill": [
+        "#ffffff"
+      ],
+      "stroke": [],
+      "strokeWeight": 1,
+      "cornerRadius": null,
+      "text": "Пески",
+      "fontSize": 20,
+      "fontStyle": "Medium",
+      "align": "CENTER"
+    },
+    {
+      "id": "485:329",
+      "name": "Красные воды",
+      "type": "TEXT",
+      "x": 2164,
+      "y": 722,
+      "width": 107,
+      "height": 52,
+      "bounds": {
+        "x": 2171.339599609375,
+        "y": 727.7000122070312,
+        "width": 93.19873046875,
+        "height": 43.47998046875
+      },
+      "transform": [
+        [
+          1,
+          0,
+          2164
+        ],
+        [
+          0,
+          1,
+          722
+        ]
+      ],
+      "fill": [
+        "#ffffff"
+      ],
+      "stroke": [],
+      "strokeWeight": 1,
+      "cornerRadius": null,
+      "text": "Красные воды",
+      "fontSize": 20,
+      "fontStyle": "Medium",
+      "align": "CENTER"
+    },
+    {
+      "id": "485:330",
+      "name": "Трефы",
+      "type": "TEXT",
+      "x": 2300,
+      "y": 841,
+      "width": 71,
+      "height": 26,
+      "bounds": {
+        "x": 2300.57080078125,
+        "y": 846.7999877929688,
+        "width": 68.646240234375,
+        "height": 14.4000244140625
+      },
+      "transform": [
+        [
+          1,
+          0,
+          2300
+        ],
+        [
+          0,
+          1,
+          841
+        ]
+      ],
+      "fill": [
+        "#ffffff"
+      ],
+      "stroke": [],
+      "strokeWeight": 1,
+      "cornerRadius": null,
+      "text": "Трефы",
+      "fontSize": 20,
+      "fontStyle": "Medium",
+      "align": "CENTER"
+    },
+    {
+      "id": "485:331",
+      "name": "Лесотех- ническая",
+      "type": "TEXT",
+      "x": 412,
+      "y": 1753,
+      "width": 109,
+      "height": 52,
+      "bounds": {
+        "x": 413.825927734375,
+        "y": 1758.699951171875,
+        "width": 105.35748291015625,
+        "height": 40.60009765625
+      },
+      "transform": [
+        [
+          1,
+          0,
+          412
+        ],
+        [
+          0,
+          1,
+          1753
+        ]
+      ],
+      "fill": [
+        "#ffffff"
+      ],
+      "stroke": [],
+      "strokeWeight": 1,
+      "cornerRadius": null,
+      "text": "Лесотех-\nническая",
+      "fontSize": 20,
+      "fontStyle": "Medium",
+      "align": "CENTER"
+    },
+    {
+      "id": "485:332",
+      "name": "рудная",
+      "type": "TEXT",
+      "x": 282,
+      "y": 1753,
+      "width": 80,
+      "height": 26,
+      "bounds": {
+        "x": 284.003662109375,
+        "y": 1759,
+        "width": 76.00204467773438,
+        "height": 17.1800537109375
+      },
+      "transform": [
+        [
+          1,
+          0,
+          282
+        ],
+        [
+          0,
+          1,
+          1753
+        ]
+      ],
+      "fill": [
+        "#ffffff"
+      ],
+      "stroke": [],
+      "strokeWeight": 1,
+      "cornerRadius": null,
+      "text": "рудная",
+      "fontSize": 20,
+      "fontStyle": "Medium",
+      "align": "CENTER"
+    },
+    {
+      "id": "485:333",
+      "name": "окраинная",
+      "type": "TEXT",
+      "x": 99,
+      "y": 1753,
+      "width": 125,
+      "height": 26,
+      "bounds": {
+        "x": 100.19625091552734,
+        "y": 1758.699951171875,
+        "width": 121.91687774658203,
+        "height": 14.60009765625
+      },
+      "transform": [
+        [
+          1,
+          0,
+          99
+        ],
+        [
+          0,
+          1,
+          1753
+        ]
+      ],
+      "fill": [
+        "#ffffff"
+      ],
+      "stroke": [],
+      "strokeWeight": 1,
+      "cornerRadius": null,
+      "text": "окраинная",
+      "fontSize": 20,
+      "fontStyle": "Medium",
+      "align": "CENTER"
+    },
+    {
+      "id": "485:334",
+      "name": "Новорудная",
+      "type": "TEXT",
+      "x": 235,
+      "y": 1575,
+      "width": 140,
+      "height": 26,
+      "bounds": {
+        "x": 236.74000549316406,
+        "y": 1580.699951171875,
+        "width": 135.7090606689453,
+        "height": 17.4801025390625
+      },
+      "transform": [
+        [
+          1,
+          0,
+          235
+        ],
+        [
+          0,
+          1,
+          1575
+        ]
+      ],
+      "fill": [
+        "#ffffff"
+      ],
+      "stroke": [],
+      "strokeWeight": 1,
+      "cornerRadius": null,
+      "text": "Новорудная",
+      "fontSize": 20,
+      "fontStyle": "Medium",
+      "align": "LEFT"
+    },
+    {
+      "id": "485:335",
+      "name": "Утёс",
+      "type": "TEXT",
+      "x": 2245,
+      "y": 1618,
+      "width": 51,
+      "height": 26,
+      "bounds": {
+        "x": 2245.683349609375,
+        "y": 1620,
+        "width": 49.0283203125,
+        "height": 18.300048828125
+      },
+      "transform": [
+        [
+          1,
+          0,
+          2245
+        ],
+        [
+          0,
+          1,
+          1618
+        ]
+      ],
+      "fill": [
+        "#ffffff"
+      ],
+      "stroke": [],
+      "strokeWeight": 1,
+      "cornerRadius": null,
+      "text": "Утёс",
+      "fontSize": 20,
+      "fontStyle": "Medium",
+      "align": "CENTER"
+    },
+    {
+      "id": "485:336",
+      "name": "древнегорье",
+      "type": "TEXT",
+      "x": 2245,
+      "y": 1432,
+      "width": 142,
+      "height": 26,
+      "bounds": {
+        "x": 2245.60302734375,
+        "y": 1437.699951171875,
+        "width": 140.491943359375,
+        "height": 17.4801025390625
+      },
+      "transform": [
+        [
+          1,
+          0,
+          2245
+        ],
+        [
+          0,
+          1,
+          1432
+        ]
+      ],
+      "fill": [
+        "#ffffff"
+      ],
+      "stroke": [],
+      "strokeWeight": 1,
+      "cornerRadius": null,
+      "text": "древнегорье",
+      "fontSize": 20,
+      "fontStyle": "Medium",
+      "align": "CENTER"
+    },
+    {
+      "id": "485:337",
+      "name": "разлом",
+      "type": "TEXT",
+      "x": 2245,
+      "y": 1286,
+      "width": 86,
+      "height": 26,
+      "bounds": {
+        "x": 2247.073974609375,
+        "y": 1291.699951171875,
+        "width": 82.988525390625,
+        "height": 14.60009765625
+      },
+      "transform": [
+        [
+          1,
+          0,
+          2245
+        ],
+        [
+          0,
+          1,
+          1286
+        ]
+      ],
+      "fill": [
+        "#ffffff"
+      ],
+      "stroke": [],
+      "strokeWeight": 1,
+      "cornerRadius": null,
+      "text": "разлом",
+      "fontSize": 20,
+      "fontStyle": "Medium",
+      "align": "CENTER"
+    },
+    {
+      "id": "485:338",
+      "name": "провальная",
+      "type": "TEXT",
+      "x": 2213,
+      "y": 1075,
+      "width": 137,
+      "height": 26,
+      "bounds": {
+        "x": 2214.958740234375,
+        "y": 1080.699951171875,
+        "width": 133.091796875,
+        "height": 14.60009765625
+      },
+      "transform": [
+        [
+          1,
+          0,
+          2213
+        ],
+        [
+          0,
+          1,
+          1075
+        ]
+      ],
+      "fill": [
+        "#ffffff"
+      ],
+      "stroke": [],
+      "strokeWeight": 1,
+      "cornerRadius": null,
+      "text": "провальная",
+      "fontSize": 20,
+      "fontStyle": "Medium",
+      "align": "CENTER"
+    },
+    {
+      "id": "485:339",
+      "name": "Альпы",
+      "type": "TEXT",
+      "x": 2371,
+      "y": 1164,
+      "width": 72,
+      "height": 26,
+      "bounds": {
+        "x": 2371.470458984375,
+        "y": 1170,
+        "width": 69.64697265625,
+        "height": 14.0999755859375
+      },
+      "transform": [
+        [
+          1,
+          0,
+          2371
+        ],
+        [
+          0,
+          1,
+          1164
+        ]
+      ],
+      "fill": [
+        "#ffffff"
+      ],
+      "stroke": [],
+      "strokeWeight": 1,
+      "cornerRadius": null,
+      "text": "Альпы",
+      "fontSize": 20,
+      "fontStyle": "Medium",
+      "align": "CENTER"
+    },
+    {
+      "id": "485:340",
+      "name": "Разъезд",
+      "type": "TEXT",
+      "x": 1927,
+      "y": 1842,
+      "width": 91,
+      "height": 26,
+      "bounds": {
+        "x": 1929.230224609375,
+        "y": 1847.699951171875,
+        "width": 87.7288818359375,
+        "height": 17.4801025390625
+      },
+      "transform": [
+        [
+          1,
+          0,
+          1927
+        ],
+        [
+          0,
+          1,
+          1842
+        ]
+      ],
+      "fill": [
+        "#ffffff"
+      ],
+      "stroke": [],
+      "strokeWeight": 1,
+      "cornerRadius": null,
+      "text": "Разъезд",
+      "fontSize": 20,
+      "fontStyle": "Medium",
+      "align": "CENTER"
+    },
+    {
+      "id": "485:341",
+      "name": "Rectangle 29",
+      "type": "VECTOR",
+      "x": 2294,
+      "y": 1925,
+      "width": 76,
+      "height": 53,
+      "bounds": {
+        "x": 2218,
+        "y": 1872,
+        "width": 76,
+        "height": 53
+      },
+      "transform": [
+        [
+          -1,
+          8.742277657347586e-08,
+          2294
+        ],
+        [
+          -8.742277657347586e-08,
+          -1,
+          1925
+        ]
+      ],
+      "fill": [
+        "#0c0c0c"
+      ],
+      "stroke": [],
+      "strokeWeight": 9,
+      "cornerRadius": 26.5,
+      "paths": [
+        {
+          "windingRule": "NONZERO",
+          "data": "M 0 0 L 76 0 L 76 53 L 0 53 L 0 0 Z"
+        },
+        {
+          "windingRule": "NONZERO",
+          "data": "M 0 26.5 C 0 11.86445426940918 11.86445426940918 0 26.5 0 L 49.5 0 C 64.13554573059082 0 76 11.86445426940918 76 26.5 C 76 41.13554573059082 64.13554573059082 53 49.5 53 L 26.499998092651367 53 C 11.864452362060547 53 0 41.13554573059082 0 26.5 Z"
+        }
+      ]
+    },
+    {
+      "id": "485:342",
+      "name": "ЖюЖЬМЫ",
+      "type": "TEXT",
+      "x": 2054,
+      "y": 1842,
+      "width": 110,
+      "height": 26,
+      "bounds": {
+        "x": 2055.238037109375,
+        "y": 1847.699951171875,
+        "width": 106.53173828125,
+        "height": 14.60009765625
+      },
+      "transform": [
+        [
+          1,
+          0,
+          2054
+        ],
+        [
+          0,
+          1,
+          1842
+        ]
+      ],
+      "fill": [
+        "#ffffff"
+      ],
+      "stroke": [],
+      "strokeWeight": 1,
+      "cornerRadius": null,
+      "text": "ЖюЖЬМЫ",
+      "fontSize": 20,
+      "fontStyle": "Medium",
+      "align": "CENTER"
+    },
+    {
+      "id": "485:343",
+      "name": "Вишневая",
+      "type": "TEXT",
+      "x": 2199,
+      "y": 1842,
+      "width": 112,
+      "height": 26,
+      "bounds": {
+        "x": 2172.848876953125,
+        "y": 1819.9000244140625,
+        "width": 164.3115234375,
+        "height": 70.2999267578125
+      },
+      "transform": [
+        [
+          1,
+          0,
+          2199
+        ],
+        [
+          0,
+          1,
+          1842
+        ]
+      ],
+      "fill": [
+        "#ffffff"
+      ],
+      "stroke": [],
+      "strokeWeight": 1,
+      "cornerRadius": null,
+      "text": "Вишневая",
+      "fontSize": 20,
+      "fontStyle": "Medium",
+      "align": "CENTER"
+    },
+    {
+      "id": "485:344",
+      "name": "Пышная тайга",
+      "type": "TEXT",
+      "x": 1046,
+      "y": 2225,
+      "width": 161,
+      "height": 26,
+      "bounds": {
+        "x": 1047.739990234375,
+        "y": 2226.780029296875,
+        "width": 158.272216796875,
+        "height": 18.320068359375
+      },
+      "transform": [
+        [
+          1,
+          0,
+          1046
+        ],
+        [
+          0,
+          1,
+          2225
+        ]
+      ],
+      "fill": [
+        "#ffffff"
+      ],
+      "stroke": [],
+      "strokeWeight": 1,
+      "cornerRadius": null,
+      "text": "Пышная тайга",
+      "fontSize": 20,
+      "fontStyle": "Medium",
+      "align": "LEFT"
+    },
+    {
+      "id": "485:345",
+      "name": "Rectangle 32",
+      "type": "RECTANGLE",
+      "x": 854,
+      "y": 1624,
+      "width": 10,
+      "height": 29,
+      "bounds": {
+        "x": 854,
+        "y": 1624,
+        "width": 10,
+        "height": 29
+      },
+      "transform": [
+        [
+          1,
+          0,
+          854
+        ],
+        [
+          0,
+          1,
+          1624
+        ]
+      ],
+      "fill": [],
+      "stroke": [
+        "#0c0c0c"
+      ],
+      "strokeWeight": 5,
+      "cornerRadius": 4
+    },
+    {
+      "id": "485:346",
+      "name": "Vector 41",
+      "type": "VECTOR",
+      "x": 864,
+      "y": 1628,
+      "width": 507,
+      "height": 0,
+      "bounds": {
+        "x": 859.5,
+        "y": 1623.5,
+        "width": 516,
+        "height": 9
+      },
+      "transform": [
+        [
+          1,
+          0,
+          864
+        ],
+        [
+          0,
+          1,
+          1628
+        ]
+      ],
+      "fill": [],
+      "stroke": [
+        "#fd8851"
+      ],
+      "strokeWeight": 9,
+      "cornerRadius": 0,
+      "paths": [
+        {
+          "windingRule": "NONE",
+          "data": "M 0 0 L 76 0 L 507 0"
+        }
+      ]
+    },
+    {
+      "id": "485:347",
+      "name": "Vector 42",
+      "type": "VECTOR",
+      "x": 864,
+      "y": 1628,
+      "width": 225,
+      "height": 0,
+      "bounds": {
+        "x": 861,
+        "y": 1625,
+        "width": 231,
+        "height": 6
+      },
+      "transform": [
+        [
+          1,
+          0,
+          864
+        ],
+        [
+          0,
+          1,
+          1628
+        ]
+      ],
+      "fill": [],
+      "stroke": [
+        "#0c0c0c"
+      ],
+      "strokeWeight": 6,
+      "cornerRadius": 0,
+      "paths": [
+        {
+          "windingRule": "NONE",
+          "data": "M 0 0 L 76 0 L 225 0"
+        }
+      ]
+    },
+    {
+      "id": "485:348",
+      "name": "Vector 43",
+      "type": "VECTOR",
+      "x": 864,
+      "y": 1628,
+      "width": 511,
+      "height": 0,
+      "bounds": {
+        "x": 861,
+        "y": 1625,
+        "width": 517,
+        "height": 6
+      },
+      "transform": [
+        [
+          1,
+          0,
+          864
+        ],
+        [
+          0,
+          1,
+          1628
+        ]
+      ],
+      "fill": [],
+      "stroke": [
+        "#0c0c0c"
+      ],
+      "strokeWeight": 6,
+      "cornerRadius": 0,
+      "paths": [
+        {
+          "windingRule": "NONE",
+          "data": "M 0 0 L 76.82690202460957 0 L 511 0"
+        }
+      ]
+    },
+    {
+      "id": "485:349",
+      "name": "Реликтовый Березняк",
+      "type": "TEXT",
+      "x": 1176,
+      "y": 1637,
+      "width": 139,
+      "height": 52,
+      "bounds": {
+        "x": 1177.933349609375,
+        "y": 1638.780029296875,
+        "width": 135.1290283203125,
+        "height": 44.52001953125
+      },
+      "transform": [
+        [
+          1,
+          0,
+          1176
+        ],
+        [
+          0,
+          1,
+          1637
+        ]
+      ],
+      "fill": [
+        "#ffffff"
+      ],
+      "stroke": [],
+      "strokeWeight": 1,
+      "cornerRadius": null,
+      "text": "Реликтовый\nБерезняк",
+      "fontSize": 20,
+      "fontStyle": "Medium",
+      "align": "CENTER"
+    },
+    {
+      "id": "485:350",
+      "name": "Вермеер/ Центральная",
+      "type": "TEXT",
+      "x": 920,
+      "y": 1559,
+      "width": 154,
+      "height": 52,
+      "bounds": {
+        "x": 921.355712890625,
+        "y": 1563.219970703125,
+        "width": 151.287841796875,
+        "height": 44.9000244140625
+      },
+      "transform": [
+        [
+          1,
+          0,
+          920
+        ],
+        [
+          0,
+          1,
+          1559
+        ]
+      ],
+      "fill": [
+        "#6c6c6c"
+      ],
+      "stroke": [],
+      "strokeWeight": 1,
+      "cornerRadius": null,
+      "text": "Вермеер/\nЦентральная",
+      "fontSize": 20,
+      "fontStyle": "Black",
+      "align": "CENTER"
+    },
+    {
+      "id": "485:351",
+      "name": "Vector 47",
+      "type": "VECTOR",
+      "x": 900,
+      "y": 1716.9991455078125,
+      "width": 182.8750457763672,
+      "height": 1317.9566650390625,
+      "bounds": {
+        "x": 894,
+        "y": 1710.999267578125,
+        "width": 1329.95654296875,
+        "height": 194.8748779296875
+      },
+      "transform": [
+        [
+          -1.1924880638503055e-08,
+          1,
+          900
+        ],
+        [
+          1,
+          1.1924880638503055e-08,
+          1716.9991455078125
+        ]
+      ],
+      "fill": [],
+      "stroke": [
+        "#fd8851"
+      ],
+      "strokeWeight": 12,
+      "cornerRadius": 0,
+      "paths": [
+        {
+          "windingRule": "NONE",
+          "data": "M 0.0004028973635286093 0 C 0.0004028973635286093 0 -0.00010224938159808517 487.805908203125 0.0003985938965342939 532.1529541015625 C 0.0008994371746666729 576.5 24.00292205810547 602.7144152202818 64.0003890991211 602.7144165039062 C 103.99785614013672 602.7144177875307 85.76464080810547 602.7144160284952 125.63227844238281 602.7144165039062 C 165.49991607666016 602.7144169793173 182.87504625062866 631.5000038146973 182.8750457763672 671.2705688476562 C 182.87504530210572 711.0411338806152 180.8750457763672 1283.4261627197266 180.8750457763672 1317.9566650390625"
+        }
+      ]
+    },
+    {
+      "id": "485:352",
+      "name": "Карьерная",
+      "type": "TEXT",
+      "x": 1059,
+      "y": 1750,
+      "width": 117,
+      "height": 26,
+      "bounds": {
+        "x": 1061.017333984375,
+        "y": 1755.9200439453125,
+        "width": 112.9747314453125,
+        "height": 14.179931640625
+      },
+      "transform": [
+        [
+          1,
+          0,
+          1059
+        ],
+        [
+          0,
+          1,
+          1750
+        ]
+      ],
+      "fill": [
+        "#ffffff"
+      ],
+      "stroke": [],
+      "strokeWeight": 1,
+      "cornerRadius": null,
+      "text": "Карьерная",
+      "fontSize": 20,
+      "fontStyle": "Medium",
+      "align": "CENTER"
+    },
+    {
+      "id": "485:353",
+      "name": "Междуречье",
+      "type": "TEXT",
+      "x": 1311,
+      "y": 1750,
+      "width": 139,
+      "height": 26,
+      "bounds": {
+        "x": 1311.7933349609375,
+        "y": 1755.9200439453125,
+        "width": 137.1512451171875,
+        "height": 17.260009765625
+      },
+      "transform": [
+        [
+          1,
+          0,
+          1311
+        ],
+        [
+          0,
+          1,
+          1750
+        ]
+      ],
+      "fill": [
+        "#ffffff"
+      ],
+      "stroke": [],
+      "strokeWeight": 1,
+      "cornerRadius": null,
+      "text": "Междуречье",
+      "fontSize": 20,
+      "fontStyle": "Medium",
+      "align": "CENTER"
+    },
+    {
+      "id": "485:354",
+      "name": "Vector 48",
+      "type": "VECTOR",
+      "x": 860,
+      "y": 1773,
+      "width": 191.49998474121094,
+      "height": 565.5,
+      "bounds": {
+        "x": 854,
+        "y": 1767,
+        "width": 203.5,
+        "height": 577.5
+      },
+      "transform": [
+        [
+          1,
+          0,
+          860
+        ],
+        [
+          0,
+          1,
+          1773
+        ]
+      ],
+      "fill": [],
+      "stroke": [
+        "#43b4ff"
+      ],
+      "strokeWeight": 12,
+      "cornerRadius": 0,
+      "paths": [
+        {
+          "windingRule": "NONE",
+          "data": "M 0 0 C 0 0 0 127.5 0 173 C 0 218.5 16.000030517578125 242.49999999999636 71.50001525878906 242.5 C 127 242.50000000000364 142.49998474121094 267.5 142.49998474121094 306 C 142.49998474121094 306 142.49998474121094 482 142.49998474121094 516.5 C 142.49998474121094 551 159.5 565.5 191.49998474121094 565.5"
+        }
+      ]
+    },
+    {
+      "id": "485:355",
+      "name": "Подсолнечная",
+      "type": "TEXT",
+      "x": 1295,
+      "y": 1808,
+      "width": 172,
+      "height": 26,
+      "bounds": {
+        "x": 1296.739990234375,
+        "y": 1813.699951171875,
+        "width": 167.8770751953125,
+        "height": 17.4801025390625
+      },
+      "transform": [
+        [
+          1,
+          0,
+          1295
+        ],
+        [
+          0,
+          1,
+          1808
+        ]
+      ],
+      "fill": [
+        "#ffffff"
+      ],
+      "stroke": [],
+      "strokeWeight": 1,
+      "cornerRadius": null,
+      "text": "Подсолнечная",
+      "fontSize": 20,
+      "fontStyle": "Medium",
+      "align": "LEFT"
+    },
+    {
+      "id": "485:356",
+      "name": "Rectangle 38",
+      "type": "RECTANGLE",
+      "x": 833,
+      "y": 1871,
+      "width": 53,
+      "height": 53,
+      "bounds": {
+        "x": 833,
+        "y": 1871,
+        "width": 53,
+        "height": 53
+      },
+      "transform": [
+        [
+          1,
+          0,
+          833
+        ],
+        [
+          0,
+          1,
+          1871
+        ]
+      ],
+      "fill": [
+        "#0c0c0c"
+      ],
+      "stroke": [
+        "#43b4ff"
+      ],
+      "strokeWeight": 9,
+      "cornerRadius": 26.5
+    },
+    {
+      "id": "485:357",
+      "name": "Летняя",
+      "type": "TEXT",
+      "x": 963,
+      "y": 1884,
+      "width": 79,
+      "height": 26,
+      "bounds": {
+        "x": 963.3800048828125,
+        "y": 1890,
+        "width": 76.307373046875,
+        "height": 14.0999755859375
+      },
+      "transform": [
+        [
+          1,
+          0,
+          963
+        ],
+        [
+          0,
+          1,
+          1884
+        ]
+      ],
+      "fill": [
+        "#ffffff"
+      ],
+      "stroke": [],
+      "strokeWeight": 1,
+      "cornerRadius": null,
+      "text": "Летняя",
+      "fontSize": 20,
+      "fontStyle": "Medium",
+      "align": "LEFT"
+    },
+    {
+      "id": "485:358",
+      "name": "Rectangle 40",
+      "type": "RECTANGLE",
+      "x": 975,
+      "y": 2071,
+      "width": 53,
+      "height": 53,
+      "bounds": {
+        "x": 975,
+        "y": 2071,
+        "width": 53,
+        "height": 53
+      },
+      "transform": [
+        [
+          1,
+          0,
+          975
+        ],
+        [
+          0,
+          1,
+          2071
+        ]
+      ],
+      "fill": [
+        "#0c0c0c"
+      ],
+      "stroke": [
+        "#43b4ff"
+      ],
+      "strokeWeight": 9,
+      "cornerRadius": 26.5
+    },
+    {
+      "id": "485:359",
+      "name": "Rectangle 23",
+      "type": "RECTANGLE",
+      "x": 1106,
+      "y": 1616,
+      "width": 23,
+      "height": 23,
+      "bounds": {
+        "x": 1106,
+        "y": 1616,
+        "width": 23,
+        "height": 23
+      },
+      "transform": [
+        [
+          1,
+          0,
+          1106
+        ],
+        [
+          0,
+          1,
+          1616
+        ]
+      ],
+      "fill": [
+        "#0c0c0c"
+      ],
+      "stroke": [
+        "#fd8851"
+      ],
+      "strokeWeight": 2,
+      "cornerRadius": 26.5
+    },
+    {
+      "id": "485:360",
+      "name": "Озерная",
+      "type": "TEXT",
+      "x": 1048,
+      "y": 2085,
+      "width": 94,
+      "height": 26,
+      "bounds": {
+        "x": 1049.0400390625,
+        "y": 2090.699951171875,
+        "width": 90.5496826171875,
+        "height": 14.60009765625
+      },
+      "transform": [
+        [
+          1,
+          0,
+          1048
+        ],
+        [
+          0,
+          1,
+          2085
+        ]
+      ],
+      "fill": [
+        "#ffffff"
+      ],
+      "stroke": [],
+      "strokeWeight": 1,
+      "cornerRadius": null,
+      "text": "Озерная",
+      "fontSize": 20,
+      "fontStyle": "Medium",
+      "align": "LEFT"
+    },
+    {
+      "id": "485:361",
+      "name": "Rectangle 41",
+      "type": "RECTANGLE",
+      "x": 975,
+      "y": 2211,
+      "width": 53,
+      "height": 53,
+      "bounds": {
+        "x": 975,
+        "y": 2211,
+        "width": 53,
+        "height": 53
+      },
+      "transform": [
+        [
+          1,
+          0,
+          975
+        ],
+        [
+          0,
+          1,
+          2211
+        ]
+      ],
+      "fill": [
+        "#0c0c0c"
+      ],
+      "stroke": [
+        "#43b4ff"
+      ],
+      "strokeWeight": 9,
+      "cornerRadius": 26.5
+    },
+    {
+      "id": "485:362",
+      "name": "Rectangle 42",
+      "type": "RECTANGLE",
+      "x": 1048,
+      "y": 2312,
+      "width": 53,
+      "height": 53,
+      "bounds": {
+        "x": 1048,
+        "y": 2312,
+        "width": 53,
+        "height": 53
+      },
+      "transform": [
+        [
+          1,
+          0,
+          1048
+        ],
+        [
+          0,
+          1,
+          2312
+        ]
+      ],
+      "fill": [
+        "#0c0c0c"
+      ],
+      "stroke": [
+        "#43b4ff"
+      ],
+      "strokeWeight": 9,
+      "cornerRadius": 26.5
+    },
+    {
+      "id": "485:363",
+      "name": "Снежная",
+      "type": "TEXT",
+      "x": 1119,
+      "y": 2326,
+      "width": 103,
+      "height": 26,
+      "bounds": {
+        "x": 1120.0400390625,
+        "y": 2331.699951171875,
+        "width": 99.2410888671875,
+        "height": 14.60009765625
+      },
+      "transform": [
+        [
+          1,
+          0,
+          1119
+        ],
+        [
+          0,
+          1,
+          2326
+        ]
+      ],
+      "fill": [
+        "#ffffff"
+      ],
+      "stroke": [],
+      "strokeWeight": 1,
+      "cornerRadius": null,
+      "text": "Снежная",
+      "fontSize": 20,
+      "fontStyle": "Medium",
+      "align": "LEFT"
+    },
+    {
+      "id": "485:364",
+      "name": "Vector 50",
+      "type": "VECTOR",
+      "x": 975,
+      "y": 1627.5,
+      "width": 187,
+      "height": 971,
+      "bounds": {
+        "x": 783.5,
+        "y": 652,
+        "width": 196,
+        "height": 980
+      },
+      "transform": [
+        [
+          -1,
+          4.85722573273506e-17,
+          975
+        ],
+        [
+          -4.85722573273506e-17,
+          -1,
+          1627.5
+        ]
+      ],
+      "fill": [],
+      "stroke": [
+        "#42c285"
+      ],
+      "strokeWeight": 9,
+      "cornerRadius": 0,
+      "paths": [
+        {
+          "windingRule": "NONE",
+          "data": "M 121 0 L 187 0 L 187 532.5 L 187 734.25 L 187 971 L 0 971"
+        }
+      ]
+    },
+    {
+      "id": "485:365",
+      "name": "Vector 51",
+      "type": "VECTOR",
+      "x": 854,
+      "y": 1628,
+      "width": 65,
+      "height": 0,
+      "bounds": {
+        "x": 786,
+        "y": 1625,
+        "width": 71,
+        "height": 6
+      },
+      "transform": [
+        [
+          -1,
+          -8.742275525719378e-08,
+          854
+        ],
+        [
+          8.742275525719378e-08,
+          -1,
+          1628
+        ]
+      ],
+      "fill": [],
+      "stroke": [
+        "#0c0c0c"
+      ],
+      "strokeWeight": 6,
+      "cornerRadius": 0,
+      "paths": [
+        {
+          "windingRule": "NONE",
+          "data": "M 0 0 L 65 0"
+        }
+      ]
+    },
+    {
+      "id": "485:366",
+      "name": "Vector 53",
+      "type": "VECTOR",
+      "x": 975,
+      "y": 1627.5,
+      "width": 187,
+      "height": 971,
+      "bounds": {
+        "x": 785,
+        "y": 653.5,
+        "width": 193,
+        "height": 977
+      },
+      "transform": [
+        [
+          -1,
+          4.85722573273506e-17,
+          975
+        ],
+        [
+          -4.85722573273506e-17,
+          -1,
+          1627.5
+        ]
+      ],
+      "fill": [],
+      "stroke": [
+        "#0c0c0c"
+      ],
+      "strokeWeight": 6,
+      "cornerRadius": 0,
+      "paths": [
+        {
+          "windingRule": "NONE",
+          "data": "M 121 0 L 187 0 L 187 236.25 L 187 602.875 L 187 786.1875 L 187 971 L 0 971"
+        }
+      ]
+    },
+    {
+      "id": "485:367",
+      "name": "Vector 57",
+      "type": "VECTOR",
+      "x": 161.01171875,
+      "y": 1646.5390625,
+      "width": 699.4937133789062,
+      "height": 2.7603249549865723,
+      "bounds": {
+        "x": 156.50082397460938,
+        "y": 1644.79833984375,
+        "width": 708.4991455078125,
+        "height": 9.0009765625
+      },
+      "transform": [
+        [
+          0.9999921917915344,
+          -0.003944742493331432,
+          161.01171875
+        ],
+        [
+          0.003944742493331432,
+          0.9999921917915344,
+          1646.5390625
+        ]
+      ],
+      "fill": [],
+      "stroke": [
+        "#9b51e6"
+      ],
+      "strokeWeight": 9,
+      "cornerRadius": 0,
+      "paths": [
+        {
+          "windingRule": "NONE",
+          "data": "M 0 2.7603249549865723 L 261.9985656738281 1.7268034219741821 L 699.4937133789062 0"
+        }
+      ]
+    },
+    {
+      "id": "485:368",
+      "name": "Vector 59",
+      "type": "VECTOR",
+      "x": 161.509765625,
+      "y": 1646.560546875,
+      "width": 695.4956665039062,
+      "height": 2.7405858039855957,
+      "bounds": {
+        "x": 158.49896240234375,
+        "y": 1646.3011474609375,
+        "width": 701.5010375976562,
+        "height": 6.0029296875
+      },
+      "transform": [
+        [
+          0.9999921917915344,
+          -0.003944742493331432,
+          161.509765625
+        ],
+        [
+          0.003944742493331432,
+          0.9999921917915344,
+          1646.560546875
+        ]
+      ],
+      "fill": [],
+      "stroke": [
+        "#0c0c0c"
+      ],
+      "strokeWeight": 6,
+      "cornerRadius": 0,
+      "paths": [
+        {
+          "windingRule": "NONE",
+          "data": "M 0 2.7405858039855957 L 293.223876953125 1.5858598947525024 L 695.4956665039062 0"
+        }
+      ]
+    },
+    {
+      "id": "485:369",
+      "name": "Vector 60",
+      "type": "VECTOR",
+      "x": 158.5,
+      "y": 1717,
+      "width": 660.5,
+      "height": 0,
+      "bounds": {
+        "x": 152.5,
+        "y": 1711,
+        "width": 672.5,
+        "height": 12
+      },
+      "transform": [
+        [
+          1,
+          0,
+          158.5
+        ],
+        [
+          0,
+          1,
+          1717
+        ]
+      ],
+      "fill": [],
+      "stroke": [
+        "#9b51e6"
+      ],
+      "strokeWeight": 12,
+      "cornerRadius": 0,
+      "paths": [
+        {
+          "windingRule": "NONE",
+          "data": "M 660.5 0 L 392.5 0 L 0 0"
+        }
+      ]
+    },
+    {
+      "id": "485:370",
+      "name": "Vector 62",
+      "type": "VECTOR",
+      "x": 1795.5,
+      "y": 566,
+      "width": 586.5,
+      "height": 243.5,
+      "bounds": {
+        "x": 1789.5,
+        "y": 560,
+        "width": 598.5,
+        "height": 255.5
+      },
+      "transform": [
+        [
+          1,
+          0,
+          1795.5
+        ],
+        [
+          0,
+          1,
+          566
+        ]
+      ],
+      "fill": [],
+      "stroke": [
+        "#42c285"
+      ],
+      "strokeWeight": 12,
+      "paths": [
+        {
+          "windingRule": "NONE",
+          "data": "M 586.5 0 L 586.5 189 L 586.5 243.5 L 545.5 243.5 L 211.5 243.5 L 211.5 148 L 0 148"
+        }
+      ]
+    },
+    {
+      "id": "485:371",
+      "name": "Vector 78",
+      "type": "VECTOR",
+      "x": 2384,
+      "y": 532,
+      "width": 164,
+      "height": 600,
+      "bounds": {
+        "x": 2378,
+        "y": 526,
+        "width": 176,
+        "height": 612
+      },
+      "transform": [
+        [
+          1,
+          0,
+          2384
+        ],
+        [
+          0,
+          1,
+          532
+        ]
+      ],
+      "fill": [],
+      "stroke": [
+        "#500808"
+      ],
+      "strokeWeight": 12,
+      "paths": [
+        {
+          "windingRule": "NONE",
+          "data": "M 0 0 L 115 0 L 164 0 L 164 78 L 164 343.5 L 164 600 L 102 600 L 14 600"
+        }
+      ]
+    },
+    {
+      "id": "485:372",
+      "name": "Vector 61",
+      "type": "VECTOR",
+      "x": 730,
+      "y": 1326.5,
+      "width": 737,
+      "height": 1084,
+      "bounds": {
+        "x": 724,
+        "y": 583.5,
+        "width": 1096,
+        "height": 749
+      },
+      "transform": [
+        [
+          -1.8369701465288538e-16,
+          1,
+          730
+        ],
+        [
+          -1,
+          -1.8369701465288538e-16,
+          1326.5
+        ]
+      ],
+      "fill": [],
+      "stroke": [
+        "#42c285"
+      ],
+      "strokeWeight": 12,
+      "paths": [
+        {
+          "windingRule": "NONE",
+          "data": "M 613 1084 L 613 1051.999755859375 L 613 763.50048828125 L 737 763.50048828125 L 737 550.9998779296875 L 613 550.9998779296875 L 613 337.4999084472656 C 612.9999999999964 155.0000457763672 613 0.000091552734375 613 0.000091552734375 L 206.75 0 L 0 0"
+        }
+      ]
+    },
+    {
+      "id": "485:373",
+      "name": "Vector 64",
+      "type": "VECTOR",
+      "x": 730,
+      "y": 1397,
+      "width": 53,
+      "height": 81,
+      "bounds": {
+        "x": 724,
+        "y": 1341.332275390625,
+        "width": 93,
+        "height": 61.667724609375
+      },
+      "transform": [
+        [
+          -1.8369701465288538e-16,
+          1,
+          730
+        ],
+        [
+          -1,
+          -1.8369701465288538e-16,
+          1397
+        ]
+      ],
+      "fill": [],
+      "stroke": [
+        "#42c285"
+      ],
+      "strokeWeight": 12,
+      "cornerRadius": 0,
+      "paths": [
+        {
+          "windingRule": "NONE",
+          "data": "M 0 80.99999999999999 C 0 80.99999999999999 0 68.92674018433375 0 44.273629703877134 C 0 19.62051922342052 15.104234945194921 0.0011482872784727754 41.227133088114 0.0003533191626070078 C 67.35003123103309 -0.00044164895325875985 41.84615911045805 0.0003533191626070078 41.84615911045805 0.0003533191626070078"
+        }
+      ]
+    },
+    {
+      "id": "485:374",
+      "name": "Vector 65",
+      "type": "VECTOR",
+      "x": 861,
+      "y": 1397,
+      "width": 53,
+      "height": 81,
+      "bounds": {
+        "x": 774,
+        "y": 1391,
+        "width": 93,
+        "height": 61.667724609375
+      },
+      "transform": [
+        [
+          1.1924880638503055e-08,
+          -1,
+          861
+        ],
+        [
+          1,
+          1.1924880638503055e-08,
+          1397
+        ]
+      ],
+      "fill": [],
+      "stroke": [
+        "#42c285"
+      ],
+      "strokeWeight": 12,
+      "cornerRadius": 0,
+      "paths": [
+        {
+          "windingRule": "NONE",
+          "data": "M 0 81 C 0 81 0 68.92673873901367 0 44.27362823486328 C 0 19.62051773071289 15.104232788085938 0.0011482872650958598 41.22713088989258 0.00035331916296854615 C 67.35002899169922 -0.00044164893915876746 41.84615707397461 0.00035331916296854615 41.84615707397461 0.00035331916296854615"
+        }
+      ]
+    },
+    {
+      "id": "485:375",
+      "name": "Vector 66",
+      "type": "VECTOR",
+      "x": 860,
+      "y": 1445,
+      "width": 0,
+      "height": 75,
+      "bounds": {
+        "x": 854,
+        "y": 1439,
+        "width": 12,
+        "height": 87
+      },
+      "transform": [
+        [
+          1,
+          4.371138118131057e-08,
+          860
+        ],
+        [
+          -4.371138118131057e-08,
+          1,
+          1445
+        ]
+      ],
+      "fill": [],
+      "stroke": [
+        "#42c285"
+      ],
+      "strokeWeight": 12,
+      "cornerRadius": 0,
+      "paths": [
+        {
+          "windingRule": "NONE",
+          "data": "M 0 75 C 0 75 0 50.344839387768374 0 0"
+        }
+      ]
+    },
+    {
+      "id": "485:376",
+      "name": "Vector 73",
+      "type": "VECTOR",
+      "x": 710,
+      "y": 1151,
+      "width": 0,
+      "height": 102,
+      "bounds": {
+        "x": 602,
+        "y": 1145,
+        "width": 114,
+        "height": 12
+      },
+      "transform": [
+        [
+          6.123234262925839e-17,
+          -1,
+          710
+        ],
+        [
+          1,
+          6.123234262925839e-17,
+          1151
+        ]
+      ],
+      "fill": [],
+      "stroke": [
+        "#42c285"
+      ],
+      "strokeWeight": 12,
+      "cornerRadius": 0,
+      "paths": [
+        {
+          "windingRule": "NONE",
+          "data": "M 0 102 C 0 102 0 68.46898156736499 0 0"
+        }
+      ]
+    },
+    {
+      "id": "485:377",
+      "name": "Rectangle 25",
+      "type": "RECTANGLE",
+      "x": 1799,
+      "y": 1872,
+      "width": 53,
+      "height": 53,
+      "bounds": {
+        "x": 1799,
+        "y": 1872,
+        "width": 53,
+        "height": 53
+      },
+      "transform": [
+        [
+          1,
+          0,
+          1799
+        ],
+        [
+          0,
+          1,
+          1872
+        ]
+      ],
+      "fill": [
+        "#0c0c0c"
+      ],
+      "stroke": [
+        "#fd8851"
+      ],
+      "strokeWeight": 9,
+      "cornerRadius": 26.5
+    },
+    {
+      "id": "485:378",
+      "name": "Rectangle 37",
+      "type": "RECTANGLE",
+      "x": 1639,
+      "y": 1872,
+      "width": 53,
+      "height": 53,
+      "bounds": {
+        "x": 1639,
+        "y": 1872,
+        "width": 53,
+        "height": 53
+      },
+      "transform": [
+        [
+          1,
+          0,
+          1639
+        ],
+        [
+          0,
+          1,
+          1872
+        ]
+      ],
+      "fill": [
+        "#0c0c0c"
+      ],
+      "stroke": [
+        "#fd8851"
+      ],
+      "strokeWeight": 9,
+      "cornerRadius": 26.5
+    },
+    {
+      "id": "485:379",
+      "name": "Rectangle 26",
+      "type": "RECTANGLE",
+      "x": 1946,
+      "y": 1872,
+      "width": 53,
+      "height": 53,
+      "bounds": {
+        "x": 1946,
+        "y": 1872,
+        "width": 53,
+        "height": 53
+      },
+      "transform": [
+        [
+          1,
+          0,
+          1946
+        ],
+        [
+          0,
+          1,
+          1872
+        ]
+      ],
+      "fill": [
+        "#0c0c0c"
+      ],
+      "stroke": [
+        "#fd8851"
+      ],
+      "strokeWeight": 9,
+      "cornerRadius": 26.5
+    },
+    {
+      "id": "485:380",
+      "name": "Rectangle 35",
+      "type": "RECTANGLE",
+      "x": 1354,
+      "y": 1690,
+      "width": 53,
+      "height": 53,
+      "bounds": {
+        "x": 1354,
+        "y": 1690,
+        "width": 53,
+        "height": 53
+      },
+      "transform": [
+        [
+          1,
+          0,
+          1354
+        ],
+        [
+          0,
+          1,
+          1690
+        ]
+      ],
+      "fill": [
+        "#0c0c0c"
+      ],
+      "stroke": [
+        "#fd8851"
+      ],
+      "strokeWeight": 9,
+      "cornerRadius": 26.5
+    },
+    {
+      "id": "485:381",
+      "name": "Line 19",
+      "type": "VECTOR",
+      "x": 179,
+      "y": 1701.212890625,
+      "width": 422.712890625,
+      "height": 111,
+      "bounds": {
+        "x": 174.634033203125,
+        "y": 1276.117431640625,
+        "width": 121.278564453125,
+        "height": 430.0648193359375
+      },
+      "transform": [
+        [
+          6.123234262925839e-17,
+          1,
+          179
+        ],
+        [
+          -1,
+          6.123234262925839e-17,
+          1701.212890625
+        ]
+      ],
+      "fill": [],
+      "stroke": [
+        "#9b51e6"
+      ],
+      "strokeWeight": 9,
+      "cornerRadius": 0,
+      "paths": [
+        {
+          "windingRule": "NONE",
+          "data": "M 0 0 C 19 23 31.5 31 64 33 C 64 33 239.712890625 33 260.212890625 33 C 271.876690864563 33.00152145384345 290.7691080272198 37.79580116271973 291.212890625 62.5 L 291.212890625 75 C 291.33515924215317 93.91555213928223 300.712890625 109.99999999999636 324.212890625 110 C 347.712890625 110.00000000000364 417.712890625 110 417.712890625 110 L 422.712890625 111"
+        }
+      ]
+    },
+    {
+      "id": "485:382",
+      "name": "Line 20",
+      "type": "VECTOR",
+      "x": 179,
+      "y": 1701.212890625,
+      "width": 422.712890625,
+      "height": 111,
+      "bounds": {
+        "x": 178.3631134033203,
+        "y": 1278.303955078125,
+        "width": 112.61747741699219,
+        "height": 423.679931640625
+      },
+      "transform": [
+        [
+          6.123234262925839e-17,
+          1,
+          179
+        ],
+        [
+          -1,
+          6.123234262925839e-17,
+          1701.212890625
+        ]
+      ],
+      "fill": [],
+      "stroke": [
+        "#0c0c0c"
+      ],
+      "strokeWeight": 2,
+      "cornerRadius": 0,
+      "paths": [
+        {
+          "windingRule": "NONE",
+          "data": "M 0 0 C 19 23 31.5 31 64 33 C 64 33 239.712890625 33 260.212890625 33 C 271.876690864563 33.00152145384345 290.7691080272198 37.79580116271973 291.212890625 62.5 L 291.212890625 75 C 291.33515924215317 93.91555213928223 300.712890625 109.99999999999636 324.212890625 110 C 347.712890625 110.00000000000364 417.712890625 110 417.712890625 110 L 422.712890625 111"
+        }
+      ]
+    },
+    {
+      "id": "485:383",
+      "name": "Rectangle 30",
+      "type": "RECTANGLE",
+      "x": 1476,
+      "y": 1793,
+      "width": 53,
+      "height": 53,
+      "bounds": {
+        "x": 1476,
+        "y": 1793,
+        "width": 53,
+        "height": 53
+      },
+      "transform": [
+        [
+          1,
+          0,
+          1476
+        ],
+        [
+          0,
+          1,
+          1793
+        ]
+      ],
+      "fill": [
+        "#0c0c0c"
+      ],
+      "stroke": [
+        "#fd8851"
+      ],
+      "strokeWeight": 9,
+      "cornerRadius": 26.5
+    },
+    {
+      "id": "485:384",
+      "name": "Rectangle 34",
+      "type": "RECTANGLE",
+      "x": 1218,
+      "y": 1690,
+      "width": 53,
+      "height": 53,
+      "bounds": {
+        "x": 1218,
+        "y": 1690,
+        "width": 53,
+        "height": 53
+      },
+      "transform": [
+        [
+          1,
+          0,
+          1218
+        ],
+        [
+          0,
+          1,
+          1690
+        ]
+      ],
+      "fill": [
+        "#0c0c0c"
+      ],
+      "stroke": [
+        "#fd8851"
+      ],
+      "strokeWeight": 9,
+      "cornerRadius": 26.5
+    },
+    {
+      "id": "485:385",
+      "name": "Rectangle 33",
+      "type": "RECTANGLE",
+      "x": 1091,
+      "y": 1690,
+      "width": 53,
+      "height": 53,
+      "bounds": {
+        "x": 1091,
+        "y": 1690,
+        "width": 53,
+        "height": 53
+      },
+      "transform": [
+        [
+          1,
+          0,
+          1091
+        ],
+        [
+          0,
+          1,
+          1690
+        ]
+      ],
+      "fill": [
+        "#0c0c0c"
+      ],
+      "stroke": [
+        "#fd8851"
+      ],
+      "strokeWeight": 9,
+      "cornerRadius": 26.5
+    },
+    {
+      "id": "485:386",
+      "name": "Rectangle 88",
+      "type": "VECTOR",
+      "x": 2408,
+      "y": 504,
+      "width": 76,
+      "height": 53,
+      "bounds": {
+        "x": 2355,
+        "y": 504,
+        "width": 53,
+        "height": 76
+      },
+      "transform": [
+        [
+          1.1924880638503055e-08,
+          -1,
+          2408
+        ],
+        [
+          1,
+          1.1924880638503055e-08,
+          504
+        ]
+      ],
+      "fill": [
+        "#0c0c0c"
+      ],
+      "stroke": [],
+      "strokeWeight": 9,
+      "cornerRadius": 26.5,
+      "paths": [
+        {
+          "windingRule": "NONZERO",
+          "data": "M 0 0 L 76 0 L 76 53 L 0 53 L 0 0 Z"
+        },
+        {
+          "windingRule": "NONZERO",
+          "data": "M 0 26.5 C 0 11.86445426940918 11.86445426940918 0 26.5 0 L 49.5 0 C 64.13554573059082 0 76 11.86445426940918 76 26.5 C 76 41.13554573059082 64.13554573059082 53 49.5 53 L 26.499998092651367 53 C 11.864452362060547 53 0 41.13554573059082 0 26.5 Z"
+        }
+      ]
+    },
+    {
+      "id": "485:387",
+      "name": "Rectangle 52",
+      "type": "RECTANGLE",
+      "x": 594,
+      "y": 1690,
+      "width": 53,
+      "height": 53,
+      "bounds": {
+        "x": 594,
+        "y": 1690,
+        "width": 53,
+        "height": 53
+      },
+      "transform": [
+        [
+          1,
+          0,
+          594
+        ],
+        [
+          0,
+          1,
+          1690
+        ]
+      ],
+      "fill": [
+        "#0c0c0c"
+      ],
+      "stroke": [
+        "#9b51e6"
+      ],
+      "strokeWeight": 9,
+      "cornerRadius": 26.5
+    },
+    {
+      "id": "485:388",
+      "name": "Rectangle 56",
+      "type": "RECTANGLE",
+      "x": 832,
+      "y": 1408,
+      "width": 53,
+      "height": 53,
+      "bounds": {
+        "x": 832,
+        "y": 1408,
+        "width": 53,
+        "height": 53
+      },
+      "transform": [
+        [
+          1,
+          0,
+          832
+        ],
+        [
+          0,
+          1,
+          1408
+        ]
+      ],
+      "fill": [
+        "#0c0c0c"
+      ],
+      "stroke": [
+        "#42c285"
+      ],
+      "strokeWeight": 9,
+      "cornerRadius": 26.5
+    },
+    {
+      "id": "485:389",
+      "name": "Rectangle 57",
+      "type": "RECTANGLE",
+      "x": 703,
+      "y": 1311,
+      "width": 53,
+      "height": 53,
+      "bounds": {
+        "x": 703,
+        "y": 1311,
+        "width": 53,
+        "height": 53
+      },
+      "transform": [
+        [
+          1,
+          0,
+          703
+        ],
+        [
+          0,
+          1,
+          1311
+        ]
+      ],
+      "fill": [
+        "#0c0c0c"
+      ],
+      "stroke": [
+        "#42c285"
+      ],
+      "strokeWeight": 9,
+      "cornerRadius": 26.5
+    },
+    {
+      "id": "485:390",
+      "name": "Rectangle 58",
+      "type": "RECTANGLE",
+      "x": 703,
+      "y": 1124,
+      "width": 53,
+      "height": 53,
+      "bounds": {
+        "x": 703,
+        "y": 1124,
+        "width": 53,
+        "height": 53
+      },
+      "transform": [
+        [
+          1,
+          0,
+          703
+        ],
+        [
+          0,
+          1,
+          1124
+        ]
+      ],
+      "fill": [
+        "#0c0c0c"
+      ],
+      "stroke": [
+        "#42c285"
+      ],
+      "strokeWeight": 9,
+      "cornerRadius": 26.5
+    },
+    {
+      "id": "485:391",
+      "name": "Rectangle 83",
+      "type": "RECTANGLE",
+      "x": 560,
+      "y": 1124,
+      "width": 53,
+      "height": 53,
+      "bounds": {
+        "x": 560,
+        "y": 1124,
+        "width": 53,
+        "height": 53
+      },
+      "transform": [
+        [
+          1,
+          0,
+          560
+        ],
+        [
+          0,
+          1,
+          1124
+        ]
+      ],
+      "fill": [
+        "#0c0c0c"
+      ],
+      "stroke": [
+        "#42c285"
+      ],
+      "strokeWeight": 9,
+      "cornerRadius": 26.5
+    },
+    {
+      "id": "485:392",
+      "name": "Rectangle 59",
+      "type": "RECTANGLE",
+      "x": 703,
+      "y": 818,
+      "width": 53,
+      "height": 53,
+      "bounds": {
+        "x": 703,
+        "y": 818,
+        "width": 53,
+        "height": 53
+      },
+      "transform": [
+        [
+          1,
+          0,
+          703
+        ],
+        [
+          0,
+          1,
+          818
+        ]
+      ],
+      "fill": [
+        "#0c0c0c"
+      ],
+      "stroke": [
+        "#42c285"
+      ],
+      "strokeWeight": 9,
+      "cornerRadius": 26.5
+    },
+    {
+      "id": "485:393",
+      "name": "Rectangle 62",
+      "type": "RECTANGLE",
+      "x": 1137,
+      "y": 687,
+      "width": 53,
+      "height": 53,
+      "bounds": {
+        "x": 1137,
+        "y": 687,
+        "width": 53,
+        "height": 53
+      },
+      "transform": [
+        [
+          1,
+          0,
+          1137
+        ],
+        [
+          0,
+          1,
+          687
+        ]
+      ],
+      "fill": [
+        "#0c0c0c"
+      ],
+      "stroke": [
+        "#42c285"
+      ],
+      "strokeWeight": 9,
+      "cornerRadius": 26.5
+    },
+    {
+      "id": "485:394",
+      "name": "Rectangle 63",
+      "type": "VECTOR",
+      "x": 1362,
+      "y": 563,
+      "width": 53,
+      "height": 53,
+      "bounds": {
+        "x": 1362,
+        "y": 563,
+        "width": 53,
+        "height": 53
+      },
+      "transform": [
+        [
+          1,
+          0,
+          1362
+        ],
+        [
+          0,
+          1,
+          563
+        ]
+      ],
+      "fill": [
+        "#0c0c0c"
+      ],
+      "stroke": [
+        "#42c285"
+      ],
+      "strokeWeight": 9,
+      "cornerRadius": 26.5,
+      "paths": [
+        {
+          "windingRule": "NONZERO",
+          "data": "M 0 0 L 53 0 L 53 53 L 0 53 L 0 0 Z"
+        }
+      ]
+    },
+    {
+      "id": "485:395",
+      "name": "Rectangle 64",
+      "type": "RECTANGLE",
+      "x": 1567,
+      "y": 687,
+      "width": 53,
+      "height": 53,
+      "bounds": {
+        "x": 1567,
+        "y": 687,
+        "width": 53,
+        "height": 53
+      },
+      "transform": [
+        [
+          1,
+          0,
+          1567
+        ],
+        [
+          0,
+          1,
+          687
+        ]
+      ],
+      "fill": [
+        "#0c0c0c"
+      ],
+      "stroke": [
+        "#42c285"
+      ],
+      "strokeWeight": 9,
+      "cornerRadius": 26.5
+    },
+    {
+      "id": "485:396",
+      "name": "Rectangle 65",
+      "type": "RECTANGLE",
+      "x": 1781,
+      "y": 687,
+      "width": 53,
+      "height": 53,
+      "bounds": {
+        "x": 1781,
+        "y": 687,
+        "width": 53,
+        "height": 53
+      },
+      "transform": [
+        [
+          1,
+          0,
+          1781
+        ],
+        [
+          0,
+          1,
+          687
+        ]
+      ],
+      "fill": [
+        "#0c0c0c"
+      ],
+      "stroke": [
+        "#42c285"
+      ],
+      "strokeWeight": 9,
+      "cornerRadius": 26.5
+    },
+    {
+      "id": "485:397",
+      "name": "Rectangle 53",
+      "type": "RECTANGLE",
+      "x": 440,
+      "y": 1690,
+      "width": 53,
+      "height": 53,
+      "bounds": {
+        "x": 440,
+        "y": 1690,
+        "width": 53,
+        "height": 53
+      },
+      "transform": [
+        [
+          1,
+          0,
+          440
+        ],
+        [
+          0,
+          1,
+          1690
+        ]
+      ],
+      "fill": [
+        "#0c0c0c"
+      ],
+      "stroke": [
+        "#9b51e6"
+      ],
+      "strokeWeight": 9,
+      "cornerRadius": 26.5
+    },
+    {
+      "id": "485:398",
+      "name": "Rectangle 55",
+      "type": "RECTANGLE",
+      "x": 135,
+      "y": 1689,
+      "width": 53,
+      "height": 53,
+      "bounds": {
+        "x": 135,
+        "y": 1689,
+        "width": 53,
+        "height": 53
+      },
+      "transform": [
+        [
+          1,
+          0,
+          135
+        ],
+        [
+          0,
+          1,
+          1689
+        ]
+      ],
+      "fill": [
+        "#0c0c0c"
+      ],
+      "stroke": [
+        "#9b51e6"
+      ],
+      "strokeWeight": 9,
+      "cornerRadius": 26.5
+    },
+    {
+      "id": "485:399",
+      "name": "Rectangle 84",
+      "type": "RECTANGLE",
+      "x": 198,
+      "y": 1451,
+      "width": 27,
+      "height": 27,
+      "bounds": {
+        "x": 198,
+        "y": 1451,
+        "width": 27,
+        "height": 27
+      },
+      "transform": [
+        [
+          1,
+          0,
+          198
+        ],
+        [
+          0,
+          1,
+          1451
+        ]
+      ],
+      "fill": [
+        "#0c0c0c"
+      ],
+      "stroke": [
+        "#9b51e6"
+      ],
+      "strokeWeight": 6,
+      "cornerRadius": 26.5
+    },
+    {
+      "id": "485:400",
+      "name": "Чертаново",
+      "type": "TEXT",
+      "x": 312,
+      "y": 1272,
+      "width": 122,
+      "height": 26,
+      "bounds": {
+        "x": 313.20001220703125,
+        "y": 1277.699951171875,
+        "width": 118.92233276367188,
+        "height": 14.60009765625
+      },
+      "transform": [
+        [
+          1,
+          0,
+          312
+        ],
+        [
+          0,
+          1,
+          1272
+        ]
+      ],
+      "fill": [
+        "#ffffff"
+      ],
+      "stroke": [],
+      "strokeWeight": 1,
+      "cornerRadius": null,
+      "text": "Чертаново",
+      "fontSize": 20,
+      "fontStyle": "Medium",
+      "align": "LEFT"
+    },
+    {
+      "id": "485:401",
+      "name": "Rectangle 98",
+      "type": "RECTANGLE",
+      "x": 275,
+      "y": 1271,
+      "width": 27,
+      "height": 27,
+      "bounds": {
+        "x": 275,
+        "y": 1271,
+        "width": 27,
+        "height": 27
+      },
+      "transform": [
+        [
+          1,
+          0,
+          275
+        ],
+        [
+          0,
+          1,
+          1271
+        ]
+      ],
+      "fill": [
+        "#0c0c0c"
+      ],
+      "stroke": [
+        "#9b51e6"
+      ],
+      "strokeWeight": 6,
+      "cornerRadius": 26.5
+    },
+    {
+      "id": "485:402",
+      "name": "Rectangle 97",
+      "type": "RECTANGLE",
+      "x": 198,
+      "y": 1574,
+      "width": 27,
+      "height": 27,
+      "bounds": {
+        "x": 198,
+        "y": 1574,
+        "width": 27,
+        "height": 27
+      },
+      "transform": [
+        [
+          1,
+          0,
+          198
+        ],
+        [
+          0,
+          1,
+          1574
+        ]
+      ],
+      "fill": [
+        "#0c0c0c"
+      ],
+      "stroke": [
+        "#9b51e6"
+      ],
+      "strokeWeight": 6,
+      "cornerRadius": 26.5
+    },
+    {
+      "id": "485:403",
+      "name": "Rectangle 49",
+      "type": "RECTANGLE",
+      "x": 1370,
+      "y": 1616,
+      "width": 23,
+      "height": 23,
+      "bounds": {
+        "x": 1370,
+        "y": 1616,
+        "width": 23,
+        "height": 23
+      },
+      "transform": [
+        [
+          1,
+          0,
+          1370
+        ],
+        [
+          0,
+          1,
+          1616
+        ]
+      ],
+      "fill": [
+        "#0c0c0c"
+      ],
+      "stroke": [
+        "#fd8851"
+      ],
+      "strokeWeight": 2,
+      "cornerRadius": 26.5
+    },
+    {
+      "id": "485:404",
+      "name": "Rectangle 253",
+      "type": "RECTANGLE",
+      "x": 1545,
+      "y": 1808,
+      "width": 23,
+      "height": 23,
+      "bounds": {
+        "x": 1545,
+        "y": 1808,
+        "width": 23,
+        "height": 23
+      },
+      "transform": [
+        [
+          1,
+          0,
+          1545
+        ],
+        [
+          0,
+          1,
+          1808
+        ]
+      ],
+      "fill": [
+        "#0c0c0c"
+      ],
+      "stroke": [
+        "#fd8851"
+      ],
+      "strokeWeight": 2,
+      "cornerRadius": 26.5
+    },
+    {
+      "id": "485:405",
+      "name": "Rectangle 250",
+      "type": "RECTANGLE",
+      "x": 2098,
+      "y": 1954,
+      "width": 23,
+      "height": 23,
+      "bounds": {
+        "x": 2098,
+        "y": 1954,
+        "width": 23,
+        "height": 23
+      },
+      "transform": [
+        [
+          1,
+          0,
+          2098
+        ],
+        [
+          0,
+          1,
+          1954
+        ]
+      ],
+      "fill": [
+        "#0c0c0c"
+      ],
+      "stroke": [
+        "#fd8851"
+      ],
+      "strokeWeight": 2,
+      "cornerRadius": 26.5
+    },
+    {
+      "id": "485:406",
+      "name": "Rectangle 44",
+      "type": "RECTANGLE",
+      "x": 2181,
+      "y": 1604,
+      "width": 53,
+      "height": 53,
+      "bounds": {
+        "x": 2181,
+        "y": 1604,
+        "width": 53,
+        "height": 53
+      },
+      "transform": [
+        [
+          1,
+          0,
+          2181
+        ],
+        [
+          0,
+          1,
+          1604
+        ]
+      ],
+      "fill": [
+        "#0c0c0c"
+      ],
+      "stroke": [
+        "#ff3e3e"
+      ],
+      "strokeWeight": 9,
+      "cornerRadius": 26.5
+    },
+    {
+      "id": "485:407",
+      "name": "Rectangle 45",
+      "type": "RECTANGLE",
+      "x": 2181,
+      "y": 1418,
+      "width": 53,
+      "height": 53,
+      "bounds": {
+        "x": 2181,
+        "y": 1418,
+        "width": 53,
+        "height": 53
+      },
+      "transform": [
+        [
+          1,
+          0,
+          2181
+        ],
+        [
+          0,
+          1,
+          1418
+        ]
+      ],
+      "fill": [
+        "#0c0c0c"
+      ],
+      "stroke": [
+        "#ff3e3e"
+      ],
+      "strokeWeight": 9,
+      "cornerRadius": 26.5
+    },
+    {
+      "id": "485:408",
+      "name": "Rectangle 46",
+      "type": "RECTANGLE",
+      "x": 2181,
+      "y": 1272,
+      "width": 53,
+      "height": 53,
+      "bounds": {
+        "x": 2181,
+        "y": 1272,
+        "width": 53,
+        "height": 53
+      },
+      "transform": [
+        [
+          1,
+          0,
+          2181
+        ],
+        [
+          0,
+          1,
+          1272
+        ]
+      ],
+      "fill": [
+        "#0c0c0c"
+      ],
+      "stroke": [
+        "#ff3e3e"
+      ],
+      "strokeWeight": 9,
+      "cornerRadius": 26.5
+    },
+    {
+      "id": "485:409",
+      "name": "Rectangle 47",
+      "type": "RECTANGLE",
+      "x": 2255,
+      "y": 1105,
+      "width": 53,
+      "height": 53,
+      "bounds": {
+        "x": 2255,
+        "y": 1105,
+        "width": 53,
+        "height": 53
+      },
+      "transform": [
+        [
+          1,
+          0,
+          2255
+        ],
+        [
+          0,
+          1,
+          1105
+        ]
+      ],
+      "fill": [
+        "#0c0c0c"
+      ],
+      "stroke": [
+        "#ff3e3e"
+      ],
+      "strokeWeight": 9,
+      "cornerRadius": 26.5
+    },
+    {
+      "id": "485:410",
+      "name": "Rectangle 48",
+      "type": "RECTANGLE",
+      "x": 2380,
+      "y": 1105,
+      "width": 53,
+      "height": 53,
+      "bounds": {
+        "x": 2380,
+        "y": 1105,
+        "width": 53,
+        "height": 53
+      },
+      "transform": [
+        [
+          1,
+          0,
+          2380
+        ],
+        [
+          0,
+          1,
+          1105
+        ]
+      ],
+      "fill": [
+        "#0c0c0c"
+      ],
+      "stroke": [
+        "#ff3e3e"
+      ],
+      "strokeWeight": 9,
+      "cornerRadius": 26.5
+    },
+    {
+      "id": "485:411",
+      "name": "Rectangle 39",
+      "type": "RECTANGLE",
+      "x": 922,
+      "y": 1885,
+      "width": 23,
+      "height": 23,
+      "bounds": {
+        "x": 922,
+        "y": 1885,
+        "width": 23,
+        "height": 23
+      },
+      "transform": [
+        [
+          1,
+          0,
+          922
+        ],
+        [
+          0,
+          1,
+          1885
+        ]
+      ],
+      "fill": [
+        "#0c0c0c"
+      ],
+      "stroke": [
+        "#43b4ff"
+      ],
+      "strokeWeight": 2,
+      "cornerRadius": 26.5
+    },
+    {
+      "id": "485:412",
+      "name": "Rectangle 66",
+      "type": "RECTANGLE",
+      "x": 609,
+      "y": 1638,
+      "width": 23,
+      "height": 23,
+      "bounds": {
+        "x": 609,
+        "y": 1638,
+        "width": 23,
+        "height": 23
+      },
+      "transform": [
+        [
+          1,
+          0,
+          609
+        ],
+        [
+          0,
+          1,
+          1638
+        ]
+      ],
+      "fill": [
+        "#0c0c0c"
+      ],
+      "stroke": [
+        "#9b51e6"
+      ],
+      "strokeWeight": 2,
+      "cornerRadius": 26.5
+    },
+    {
+      "id": "485:413",
+      "name": "Rectangle 71",
+      "type": "RECTANGLE",
+      "x": 776,
+      "y": 1326,
+      "width": 23,
+      "height": 23,
+      "bounds": {
+        "x": 776,
+        "y": 1326,
+        "width": 23,
+        "height": 23
+      },
+      "transform": [
+        [
+          1,
+          0,
+          776
+        ],
+        [
+          0,
+          1,
+          1326
+        ]
+      ],
+      "fill": [
+        "#0c0c0c"
+      ],
+      "stroke": [
+        "#42c285"
+      ],
+      "strokeWeight": 2,
+      "cornerRadius": 26.5
+    },
+    {
+      "id": "485:414",
+      "name": "Rectangle 72",
+      "type": "RECTANGLE",
+      "x": 776,
+      "y": 1139,
+      "width": 23,
+      "height": 23,
+      "bounds": {
+        "x": 776,
+        "y": 1139,
+        "width": 23,
+        "height": 23
+      },
+      "transform": [
+        [
+          1,
+          0,
+          776
+        ],
+        [
+          0,
+          1,
+          1139
+        ]
+      ],
+      "fill": [
+        "#0c0c0c"
+      ],
+      "stroke": [
+        "#42c285"
+      ],
+      "strokeWeight": 2,
+      "cornerRadius": 26.5
+    },
+    {
+      "id": "485:415",
+      "name": "Rectangle 73",
+      "type": "RECTANGLE",
+      "x": 776,
+      "y": 833,
+      "width": 23,
+      "height": 23,
+      "bounds": {
+        "x": 776,
+        "y": 833,
+        "width": 23,
+        "height": 23
+      },
+      "transform": [
+        [
+          1,
+          0,
+          776
+        ],
+        [
+          0,
+          1,
+          833
+        ]
+      ],
+      "fill": [
+        "#0c0c0c"
+      ],
+      "stroke": [
+        "#42c285"
+      ],
+      "strokeWeight": 2,
+      "cornerRadius": 26.5
+    },
+    {
+      "id": "485:416",
+      "name": "Ухтомская",
+      "type": "TEXT",
+      "x": 1840,
+      "y": 748,
+      "width": 126,
+      "height": 26,
+      "bounds": {
+        "x": 1840.7730712890625,
+        "y": 753.7000122070312,
+        "width": 123.496337890625,
+        "height": 14.5999755859375
+      },
+      "transform": [
+        [
+          1,
+          0,
+          1840
+        ],
+        [
+          0,
+          1,
+          748
+        ]
+      ],
+      "fill": [
+        "#ffffff"
+      ],
+      "stroke": [],
+      "strokeWeight": 1,
+      "cornerRadius": null,
+      "text": "Ухтомская",
+      "fontSize": 20,
+      "fontStyle": "Medium",
+      "align": "RIGHT"
+    },
+    {
+      "id": "485:417",
+      "name": "Rectangle 74",
+      "type": "RECTANGLE",
+      "x": 961,
+      "y": 645,
+      "width": 23,
+      "height": 23,
+      "bounds": {
+        "x": 961,
+        "y": 645,
+        "width": 23,
+        "height": 23
+      },
+      "transform": [
+        [
+          1,
+          0,
+          961
+        ],
+        [
+          0,
+          1,
+          645
+        ]
+      ],
+      "fill": [
+        "#0c0c0c"
+      ],
+      "stroke": [
+        "#42c285"
+      ],
+      "strokeWeight": 2,
+      "cornerRadius": 26.5
+    },
+    {
+      "id": "485:418",
+      "name": "Rectangle 67",
+      "type": "RECTANGLE",
+      "x": 455,
+      "y": 1638,
+      "width": 23,
+      "height": 23,
+      "bounds": {
+        "x": 455,
+        "y": 1638,
+        "width": 23,
+        "height": 23
+      },
+      "transform": [
+        [
+          1,
+          0,
+          455
+        ],
+        [
+          0,
+          1,
+          1638
+        ]
+      ],
+      "fill": [
+        "#0c0c0c"
+      ],
+      "stroke": [
+        "#9b51e6"
+      ],
+      "strokeWeight": 2,
+      "cornerRadius": 26.5
+    },
+    {
+      "id": "485:419",
+      "name": "Rectangle 68",
+      "type": "RECTANGLE",
+      "x": 311,
+      "y": 1638,
+      "width": 23,
+      "height": 23,
+      "bounds": {
+        "x": 311,
+        "y": 1638,
+        "width": 23,
+        "height": 23
+      },
+      "transform": [
+        [
+          1,
+          0,
+          311
+        ],
+        [
+          0,
+          1,
+          1638
+        ]
+      ],
+      "fill": [
+        "#0c0c0c"
+      ],
+      "stroke": [
+        "#9b51e6"
+      ],
+      "strokeWeight": 2,
+      "cornerRadius": 26.5
+    },
+    {
+      "id": "485:420",
+      "name": "Rectangle 69",
+      "type": "RECTANGLE",
+      "x": 150,
+      "y": 1638,
+      "width": 23,
+      "height": 23,
+      "bounds": {
+        "x": 150,
+        "y": 1638,
+        "width": 23,
+        "height": 23
+      },
+      "transform": [
+        [
+          1,
+          0,
+          150
+        ],
+        [
+          0,
+          1,
+          1638
+        ]
+      ],
+      "fill": [
+        "#0c0c0c"
+      ],
+      "stroke": [
+        "#9b51e6"
+      ],
+      "strokeWeight": 2,
+      "cornerRadius": 26.5
+    },
+    {
+      "id": "485:421",
+      "name": "Rectangle 51",
+      "type": "RECTANGLE",
+      "x": 2521,
+      "y": 1048,
+      "width": 53,
+      "height": 53,
+      "bounds": {
+        "x": 2521,
+        "y": 1048,
+        "width": 53,
+        "height": 53
+      },
+      "transform": [
+        [
+          1,
+          0,
+          2521
+        ],
+        [
+          0,
+          1,
+          1048
+        ]
+      ],
+      "fill": [
+        "#0c0c0c"
+      ],
+      "stroke": [
+        "#500808"
+      ],
+      "strokeWeight": 9,
+      "cornerRadius": 26.5
+    },
+    {
+      "id": "485:422",
+      "name": "Rectangle 93",
+      "type": "RECTANGLE",
+      "x": 2450,
+      "y": 505,
+      "width": 53,
+      "height": 53,
+      "bounds": {
+        "x": 2450,
+        "y": 505,
+        "width": 53,
+        "height": 53
+      },
+      "transform": [
+        [
+          1,
+          0,
+          2450
+        ],
+        [
+          0,
+          1,
+          505
+        ]
+      ],
+      "fill": [
+        "#0c0c0c"
+      ],
+      "stroke": [
+        "#500808"
+      ],
+      "strokeWeight": 9,
+      "cornerRadius": 26.5
+    },
+    {
+      "id": "485:423",
+      "name": "Rectangle 94",
+      "type": "RECTANGLE",
+      "x": 2521,
+      "y": 628,
+      "width": 53,
+      "height": 53,
+      "bounds": {
+        "x": 2521,
+        "y": 628,
+        "width": 53,
+        "height": 53
+      },
+      "transform": [
+        [
+          1,
+          0,
+          2521
+        ],
+        [
+          0,
+          1,
+          628
+        ]
+      ],
+      "fill": [
+        "#0c0c0c"
+      ],
+      "stroke": [
+        "#500808"
+      ],
+      "strokeWeight": 9,
+      "cornerRadius": 26.5
+    },
+    {
+      "id": "485:424",
+      "name": "Rectangle 95",
+      "type": "RECTANGLE",
+      "x": 2521,
+      "y": 781,
+      "width": 53,
+      "height": 53,
+      "bounds": {
+        "x": 2521,
+        "y": 781,
+        "width": 53,
+        "height": 53
+      },
+      "transform": [
+        [
+          1,
+          0,
+          2521
+        ],
+        [
+          0,
+          1,
+          781
+        ]
+      ],
+      "fill": [
+        "#0c0c0c"
+      ],
+      "stroke": [
+        "#500808"
+      ],
+      "strokeWeight": 9,
+      "cornerRadius": 26.5
+    },
+    {
+      "id": "485:425",
+      "name": "Rectangle 96",
+      "type": "RECTANGLE",
+      "x": 2521,
+      "y": 915,
+      "width": 53,
+      "height": 53,
+      "bounds": {
+        "x": 2521,
+        "y": 915,
+        "width": 53,
+        "height": 53
+      },
+      "transform": [
+        [
+          1,
+          0,
+          2521
+        ],
+        [
+          0,
+          1,
+          915
+        ]
+      ],
+      "fill": [
+        "#0c0c0c"
+      ],
+      "stroke": [
+        "#500808"
+      ],
+      "strokeWeight": 9,
+      "cornerRadius": 26.5
+    },
+    {
+      "id": "485:426",
+      "name": "Rectangle 89",
+      "type": "RECTANGLE",
+      "x": 1981,
+      "y": 734,
+      "width": 53,
+      "height": 53,
+      "bounds": {
+        "x": 1981,
+        "y": 734,
+        "width": 53,
+        "height": 53
+      },
+      "transform": [
+        [
+          1,
+          0,
+          1981
+        ],
+        [
+          0,
+          1,
+          734
+        ]
+      ],
+      "fill": [
+        "#0c0c0c"
+      ],
+      "stroke": [
+        "#42c285"
+      ],
+      "strokeWeight": 9,
+      "cornerRadius": 26.5
+    },
+    {
+      "id": "485:427",
+      "name": "Тростниковая",
+      "type": "TEXT",
+      "x": 2176,
+      "y": 648,
+      "width": 166,
+      "height": 26,
+      "bounds": {
+        "x": 2177.42236328125,
+        "y": 653.7000122070312,
+        "width": 162.846923828125,
+        "height": 14.5999755859375
+      },
+      "transform": [
+        [
+          1,
+          0,
+          2176
+        ],
+        [
+          0,
+          1,
+          648
+        ]
+      ],
+      "fill": [
+        "#ffffff"
+      ],
+      "stroke": [],
+      "strokeWeight": 1,
+      "cornerRadius": null,
+      "text": "Тростниковая",
+      "fontSize": 20,
+      "fontStyle": "Medium",
+      "align": "RIGHT"
+    },
+    {
+      "id": "485:428",
+      "name": "Rectangle 249",
+      "type": "RECTANGLE",
+      "x": 2355,
+      "y": 634,
+      "width": 53,
+      "height": 53,
+      "bounds": {
+        "x": 2355,
+        "y": 634,
+        "width": 53,
+        "height": 53
+      },
+      "transform": [
+        [
+          1,
+          0,
+          2355
+        ],
+        [
+          0,
+          1,
+          634
+        ]
+      ],
+      "fill": [
+        "#0c0c0c"
+      ],
+      "stroke": [
+        "#42c285"
+      ],
+      "strokeWeight": 9,
+      "cornerRadius": 26.5
+    },
+    {
+      "id": "485:429",
+      "name": "Rectangle 90",
+      "type": "RECTANGLE",
+      "x": 2075,
+      "y": 783,
+      "width": 53,
+      "height": 53,
+      "bounds": {
+        "x": 2075,
+        "y": 783,
+        "width": 53,
+        "height": 53
+      },
+      "transform": [
+        [
+          1,
+          0,
+          2075
+        ],
+        [
+          0,
+          1,
+          783
+        ]
+      ],
+      "fill": [
+        "#0c0c0c"
+      ],
+      "stroke": [
+        "#42c285"
+      ],
+      "strokeWeight": 9,
+      "cornerRadius": 26.5
+    },
+    {
+      "id": "485:430",
+      "name": "Rectangle 91",
+      "type": "RECTANGLE",
+      "x": 2308,
+      "y": 783,
+      "width": 53,
+      "height": 53,
+      "bounds": {
+        "x": 2308,
+        "y": 783,
+        "width": 53,
+        "height": 53
+      },
+      "transform": [
+        [
+          1,
+          0,
+          2308
+        ],
+        [
+          0,
+          1,
+          783
+        ]
+      ],
+      "fill": [
+        "#0c0c0c"
+      ],
+      "stroke": [
+        "#42c285"
+      ],
+      "strokeWeight": 9,
+      "cornerRadius": 26.5
+    },
+    {
+      "id": "485:431",
+      "name": "Rectangle 248",
+      "type": "RECTANGLE",
+      "x": 2191,
+      "y": 783,
+      "width": 53,
+      "height": 53,
+      "bounds": {
+        "x": 2191,
+        "y": 783,
+        "width": 53,
+        "height": 53
+      },
+      "transform": [
+        [
+          1,
+          0,
+          2191
+        ],
+        [
+          0,
+          1,
+          783
+        ]
+      ],
+      "fill": [
+        "#0c0c0c"
+      ],
+      "stroke": [
+        "#42c285"
+      ],
+      "strokeWeight": 9,
+      "cornerRadius": 26.5
+    },
+    {
+      "id": "485:432",
+      "name": "Ellipse 51",
+      "type": "ELLIPSE",
+      "x": 803,
+      "y": 1660,
+      "width": 113,
+      "height": 113,
+      "bounds": {
+        "x": 803,
+        "y": 1660,
+        "width": 113,
+        "height": 113
+      },
+      "transform": [
+        [
+          1,
+          0,
+          803
+        ],
+        [
+          0,
+          1,
+          1660
+        ]
+      ],
+      "fill": [
+        "#0c0c0c"
+      ],
+      "stroke": [
+        "#ffffff"
+      ],
+      "strokeWeight": 21,
+      "cornerRadius": 0
+    },
+    {
+      "id": "485:433",
+      "name": "Ellipse 50",
+      "type": "ELLIPSE",
+      "x": 803,
+      "y": 1500,
+      "width": 113,
+      "height": 113,
+      "bounds": {
+        "x": 803,
+        "y": 1500,
+        "width": 113,
+        "height": 113
+      },
+      "transform": [
+        [
+          1,
+          0,
+          803
+        ],
+        [
+          0,
+          1,
+          1500
+        ]
+      ],
+      "fill": [
+        "#0c0c0c"
+      ],
+      "stroke": [
+        "#ffffff"
+      ],
+      "strokeWeight": 21,
+      "cornerRadius": 0
+    },
+    {
+      "id": "485:434",
+      "name": "Vector 40",
+      "type": "VECTOR",
+      "x": 859,
+      "y": 1604,
+      "width": 0,
+      "height": 64,
+      "bounds": {
+        "x": 850.5,
+        "y": 1604,
+        "width": 17,
+        "height": 64
+      },
+      "transform": [
+        [
+          1,
+          4.3711395392165286e-08,
+          859
+        ],
+        [
+          -4.3711395392165286e-08,
+          1,
+          1604
+        ]
+      ],
+      "fill": [],
+      "stroke": [
+        "#ffffff"
+      ],
+      "strokeWeight": 17,
+      "cornerRadius": 0,
+      "paths": [
+        {
+          "windingRule": "NONE",
+          "data": "M 0 0 L 0 64"
+        }
+      ]
+    },
+    {
+      "id": "485:435",
+      "name": "Rectangle 50",
+      "type": "VECTOR",
+      "x": 923,
+      "y": 2086,
+      "width": 23,
+      "height": 23,
+      "bounds": {
+        "x": 923,
+        "y": 2086,
+        "width": 23,
+        "height": 23
+      },
+      "transform": [
+        [
+          1,
+          0,
+          923
+        ],
+        [
+          0,
+          1,
+          2086
+        ]
+      ],
+      "fill": [
+        "#0c0c0c"
+      ],
+      "stroke": [
+        "#43b4ff"
+      ],
+      "strokeWeight": 2,
+      "cornerRadius": 26.5,
+      "paths": [
+        {
+          "windingRule": "NONZERO",
+          "data": "M 0 0 L 23 0 L 23 23 L 0 23 L 0 0 Z"
+        }
+      ]
+    },
+    {
+      "id": "485:436",
+      "name": "Rectangle 27",
+      "type": "RECTANGLE",
+      "x": 2082,
+      "y": 1872,
+      "width": 53,
+      "height": 53,
+      "bounds": {
+        "x": 2082,
+        "y": 1872,
+        "width": 53,
+        "height": 53
+      },
+      "transform": [
+        [
+          1,
+          0,
+          2082
+        ],
+        [
+          0,
+          1,
+          1872
+        ]
+      ],
+      "fill": [
+        "#0c0c0c"
+      ],
+      "stroke": [
+        "#fd8851"
+      ],
+      "strokeWeight": 9,
+      "cornerRadius": 26.5
+    },
+    {
+      "id": "485:440",
+      "name": "Rectangle 54",
+      "type": "RECTANGLE",
+      "x": 296,
+      "y": 1690,
+      "width": 53,
+      "height": 53,
+      "bounds": {
+        "x": 296,
+        "y": 1690,
+        "width": 53,
+        "height": 53
+      },
+      "transform": [
+        [
+          1,
+          0,
+          296
+        ],
+        [
+          0,
+          1,
+          1690
+        ]
+      ],
+      "fill": [
+        "#0c0c0c"
+      ],
+      "stroke": [
+        "#9b51e6"
+      ],
+      "strokeWeight": 9,
+      "cornerRadius": 26.5
+    },
+    {
+      "id": "485:441",
+      "name": "Проект развития северо-восточного участка бкл (приоритет)",
+      "type": "TEXT",
+      "x": 2669,
+      "y": 623,
+      "width": 385,
+      "height": 78,
+      "bounds": {
+        "x": 2594.06005859375,
+        "y": 623.3200073242188,
+        "width": 69.239990234375,
+        "height": 276.35498046875
+      },
+      "transform": [
+        [
+          -4.371138828673793e-08,
+          -1,
+          2669
+        ],
+        [
+          1,
+          -4.371138828673793e-08,
+          623
+        ]
+      ],
+      "fill": [
+        "#999999"
+      ],
+      "stroke": [],
+      "strokeWeight": 1,
+      "cornerRadius": null,
+      "text": "Проект развития\nсеверо-восточного\nучастка бкл (приоритет)",
+      "fontSize": 20,
+      "fontStyle": "Medium",
+      "align": "LEFT"
+    },
+    {
+      "id": "485:442",
+      "name": "end",
+      "type": "GROUP",
+      "x": 99,
+      "y": 1780,
+      "width": 17,
+      "height": 18,
+      "bounds": {
+        "x": 99,
+        "y": 1780,
+        "width": 17,
+        "height": 18
+      },
+      "transform": [
+        [
+          1,
+          0,
+          99
+        ],
+        [
+          0,
+          1,
+          1780
+        ]
+      ],
+      "fill": [],
+      "stroke": [],
+      "strokeWeight": null,
+      "cornerRadius": null
+    },
+    {
+      "id": "485:448",
+      "name": "trail",
+      "type": "GROUP",
+      "x": 1183,
+      "y": 783,
+      "width": 18,
+      "height": 30,
+      "bounds": {
+        "x": 1183,
+        "y": 783,
+        "width": 18,
+        "height": 30
+      },
+      "transform": [
+        [
+          1,
+          0,
+          1183
+        ],
+        [
+          0,
+          1,
+          783
+        ]
+      ],
+      "fill": [],
+      "stroke": [],
+      "strokeWeight": null,
+      "cornerRadius": null
+    },
+    {
+      "id": "485:456",
+      "name": "trail",
+      "type": "GROUP",
+      "x": 1862,
+      "y": 1807,
+      "width": 18,
+      "height": 30,
+      "bounds": {
+        "x": 1862,
+        "y": 1807,
+        "width": 18,
+        "height": 30
+      },
+      "transform": [
+        [
+          1,
+          0,
+          1862
+        ],
+        [
+          0,
+          1,
+          1807
+        ]
+      ],
+      "fill": [],
+      "stroke": [],
+      "strokeWeight": null,
+      "cornerRadius": null
+    },
+    {
+      "id": "485:464",
+      "name": "trail",
+      "type": "GROUP",
+      "x": 2129,
+      "y": 881,
+      "width": 18,
+      "height": 30,
+      "bounds": {
+        "x": 2129,
+        "y": 881,
+        "width": 18,
+        "height": 30
+      },
+      "transform": [
+        [
+          1,
+          0,
+          2129
+        ],
+        [
+          0,
+          1,
+          881
+        ]
+      ],
+      "fill": [],
+      "stroke": [],
+      "strokeWeight": null,
+      "cornerRadius": null
+    },
+    {
+      "id": "485:472",
+      "name": "trail",
+      "type": "GROUP",
+      "x": 2277,
+      "y": 734,
+      "width": 18,
+      "height": 30,
+      "bounds": {
+        "x": 2277,
+        "y": 734,
+        "width": 18,
+        "height": 30
+      },
+      "transform": [
+        [
+          1,
+          0,
+          2277
+        ],
+        [
+          0,
+          1,
+          734
+        ]
+      ],
+      "fill": [],
+      "stroke": [],
+      "strokeWeight": null,
+      "cornerRadius": null
+    },
+    {
+      "id": "485:480",
+      "name": "ward",
+      "type": "GROUP",
+      "x": 2245,
+      "y": 1315,
+      "width": 42,
+      "height": 22,
+      "bounds": {
+        "x": 2245,
+        "y": 1315,
+        "width": 42,
+        "height": 22
+      },
+      "transform": [
+        [
+          1,
+          0,
+          2245
+        ],
+        [
+          0,
+          1,
+          1315
+        ]
+      ],
+      "fill": [],
+      "stroke": [],
+      "strokeWeight": null,
+      "cornerRadius": null
+    },
+    {
+      "id": "485:490",
+      "name": "ward",
+      "type": "GROUP",
+      "x": 2245,
+      "y": 1462,
+      "width": 42,
+      "height": 22,
+      "bounds": {
+        "x": 2245,
+        "y": 1462,
+        "width": 42,
+        "height": 22
+      },
+      "transform": [
+        [
+          1,
+          0,
+          2245
+        ],
+        [
+          0,
+          1,
+          1462
+        ]
+      ],
+      "fill": [],
+      "stroke": [],
+      "strokeWeight": null,
+      "cornerRadius": null
+    },
+    {
+      "id": "485:500",
+      "name": "vermeer",
+      "type": "GROUP",
+      "x": 922,
+      "y": 1500,
+      "width": 43,
+      "height": 47,
+      "bounds": {
+        "x": 912.5,
+        "y": 1493.5,
+        "width": 62,
+        "height": 67
+      },
+      "transform": [
+        [
+          1,
+          0,
+          922
+        ],
+        [
+          0,
+          1,
+          1500
+        ]
+      ],
+      "fill": [],
+      "stroke": [],
+      "strokeWeight": null,
+      "cornerRadius": null
+    },
+    {
+      "id": "485:511",
+      "name": "Rectangle 239",
+      "type": "RECTANGLE",
+      "x": 921,
+      "y": 1738,
+      "width": 27,
+      "height": 38,
+      "bounds": {
+        "x": 909.2999877929688,
+        "y": 1726.300048828125,
+        "width": 50.4000244140625,
+        "height": 61.39990234375
+      },
+      "transform": [
+        [
+          1,
+          0,
+          921
+        ],
+        [
+          0,
+          1,
+          1738
+        ]
+      ],
+      "fill": [
+        "#0c0c0c"
+      ],
+      "stroke": [],
+      "strokeWeight": 1,
+      "cornerRadius": 0
+    },
+    {
+      "id": "485:512",
+      "name": "village",
+      "type": "GROUP",
+      "x": 909.0023193359375,
+      "y": 1740.0009765625,
+      "width": 42.17791748046875,
+      "height": 33.00005340576172,
+      "bounds": {
+        "x": 901.7023315429688,
+        "y": 1732.7010498046875,
+        "width": 56.77789306640625,
+        "height": 47.60009765625
+      },
+      "transform": [
+        [
+          1,
+          0,
+          909.0023193359375
+        ],
+        [
+          0,
+          1,
+          1740.0009765625
+        ]
+      ],
+      "fill": [],
+      "stroke": [],
+      "strokeWeight": null,
+      "cornerRadius": null
+    },
+    {
+      "id": "485:522",
+      "name": "village",
+      "type": "GROUP",
+      "x": 889.9991455078125,
+      "y": 1383.0009765625,
+      "width": 42.17779541015625,
+      "height": 33.00005340576172,
+      "bounds": {
+        "x": 882.6991577148438,
+        "y": 1375.700927734375,
+        "width": 56.77777099609375,
+        "height": 47.60009765625
+      },
+      "transform": [
+        [
+          1,
+          0,
+          889.9991455078125
+        ],
+        [
+          0,
+          1,
+          1383.0009765625
+        ]
+      ],
+      "fill": [],
+      "stroke": [],
+      "strokeWeight": null,
+      "cornerRadius": null
+    },
+    {
+      "id": "485:532",
+      "name": "village",
+      "type": "GROUP",
+      "x": 1320.0003662109375,
+      "y": 1650.0009765625,
+      "width": 42.17730712890625,
+      "height": 33.00005340576172,
+      "bounds": {
+        "x": 1312.7001953125,
+        "y": 1642.7010498046875,
+        "width": 56.777587890625,
+        "height": 47.60009765625
+      },
+      "transform": [
+        [
+          1,
+          0,
+          1320.0003662109375
+        ],
+        [
+          0,
+          1,
+          1650.0009765625
+        ]
+      ],
+      "fill": [],
+      "stroke": [],
+      "strokeWeight": null,
+      "cornerRadius": null
+    },
+    {
+      "id": "485:542",
+      "name": "village",
+      "type": "GROUP",
+      "x": 1341.0006103515625,
+      "y": 520.0009155273438,
+      "width": 42.17706298828125,
+      "height": 33.00005340576172,
+      "bounds": {
+        "x": 1333.700439453125,
+        "y": 512.700927734375,
+        "width": 56.77734375,
+        "height": 47.60003662109375
+      },
+      "transform": [
+        [
+          1,
+          0,
+          1341.0006103515625
+        ],
+        [
+          0,
+          1,
+          520.0009155273438
+        ]
+      ],
+      "fill": [],
+      "stroke": [],
+      "strokeWeight": null,
+      "cornerRadius": null
+    },
+    {
+      "id": "485:552",
+      "name": "village",
+      "type": "GROUP",
+      "x": 2301.9794921875,
+      "y": 485.00091552734375,
+      "width": 42.17657470703125,
+      "height": 33.00005340576172,
+      "bounds": {
+        "x": 2294.679443359375,
+        "y": 477.700927734375,
+        "width": 56.776611328125,
+        "height": 47.60003662109375
+      },
+      "transform": [
+        [
+          1,
+          0,
+          2301.9794921875
+        ],
+        [
+          0,
+          1,
+          485.00091552734375
+        ]
+      ],
+      "fill": [],
+      "stroke": [],
+      "strokeWeight": null,
+      "cornerRadius": null
+    },
+    {
+      "id": "485:562",
+      "name": "village",
+      "type": "GROUP",
+      "x": 1018.0004272460938,
+      "y": 784.0009155273438,
+      "width": 42.17706298828125,
+      "height": 33.00005340576172,
+      "bounds": {
+        "x": 1010.700439453125,
+        "y": 776.700927734375,
+        "width": 56.777099609375,
+        "height": 47.60003662109375
+      },
+      "transform": [
+        [
+          1,
+          0,
+          1018.0004272460938
+        ],
+        [
+          0,
+          1,
+          784.0009155273438
+        ]
+      ],
+      "fill": [],
+      "stroke": [],
+      "strokeWeight": null,
+      "cornerRadius": null
+    },
+    {
+      "id": "485:572",
+      "name": "village",
+      "type": "GROUP",
+      "x": 2122.00146484375,
+      "y": 1806.001953125,
+      "width": 42.17681884765625,
+      "height": 33.00005340576172,
+      "bounds": {
+        "x": 2114.701416015625,
+        "y": 1798.701904296875,
+        "width": 56.77685546875,
+        "height": 47.6002197265625
+      },
+      "transform": [
+        [
+          1,
+          0,
+          2122.00146484375
+        ],
+        [
+          0,
+          1,
+          1806.001953125
+        ]
+      ],
+      "fill": [],
+      "stroke": [],
+      "strokeWeight": null,
+      "cornerRadius": null
+    },
+    {
+      "id": "485:582",
+      "name": "village",
+      "type": "GROUP",
+      "x": 1118,
+      "y": 2355.0009765625,
+      "width": 42.17742919921875,
+      "height": 33.00005340576172,
+      "bounds": {
+        "x": 1110.699951171875,
+        "y": 2347.700927734375,
+        "width": 56.7774658203125,
+        "height": 47.60009765625
+      },
+      "transform": [
+        [
+          1,
+          0,
+          1118
+        ],
+        [
+          0,
+          1,
+          2355.0009765625
+        ]
+      ],
+      "fill": [],
+      "stroke": [],
+      "strokeWeight": null,
+      "cornerRadius": null
+    },
+    {
+      "id": "485:592",
+      "name": "trade",
+      "type": "GROUP",
+      "x": 956,
+      "y": 1744,
+      "width": 33.74609375,
+      "height": 29,
+      "bounds": {
+        "x": 943.5942993164062,
+        "y": 1731.5999755859375,
+        "width": 57.805908203125,
+        "height": 53.800048828125
+      },
+      "transform": [
+        [
+          1,
+          0,
+          956
+        ],
+        [
+          0,
+          1,
+          1744
+        ]
+      ],
+      "fill": [],
+      "stroke": [],
+      "strokeWeight": null,
+      "cornerRadius": null
+    },
+    {
+      "id": "485:602",
+      "name": "relict",
+      "type": "GROUP",
+      "x": 1154,
+      "y": 1661,
+      "width": 26.016143798828125,
+      "height": 21.77734375,
+      "bounds": {
+        "x": 1140.772705078125,
+        "y": 1648.626953125,
+        "width": 53.1434326171875,
+        "height": 46.5504150390625
+      },
+      "transform": [
+        [
+          1,
+          0,
+          1154
+        ],
+        [
+          0,
+          1,
+          1661
+        ]
+      ],
+      "fill": [],
+      "stroke": [],
+      "strokeWeight": null,
+      "cornerRadius": null
+    },
+    {
+      "id": "485:608",
+      "name": "relict",
+      "type": "GROUP",
+      "x": 235,
+      "y": 1427,
+      "width": 26.016143798828125,
+      "height": 21.77734375,
+      "bounds": {
+        "x": 221.77272033691406,
+        "y": 1414.626953125,
+        "width": 53.14341735839844,
+        "height": 46.5504150390625
+      },
+      "transform": [
+        [
+          1,
+          0,
+          235
+        ],
+        [
+          0,
+          1,
+          1427
+        ]
+      ],
+      "fill": [],
+      "stroke": [],
+      "strokeWeight": null,
+      "cornerRadius": null
+    },
+    {
+      "id": "485:614",
+      "name": "tree",
+      "type": "GROUP",
+      "x": 963,
+      "y": 1913.9974365234375,
+      "width": 21.5,
+      "height": 32.88597869873047,
+      "bounds": {
+        "x": 949.9547729492188,
+        "y": 1901.9486083984375,
+        "width": 47.50946044921875,
+        "height": 52.300048828125
+      },
+      "transform": [
+        [
+          1,
+          0,
+          963
+        ],
+        [
+          0,
+          1,
+          1913.9974365234375
+        ]
+      ],
+      "fill": [],
+      "stroke": [],
+      "strokeWeight": null,
+      "cornerRadius": null
+    },
+    {
+      "id": "485:621",
+      "name": "mine",
+      "type": "GROUP",
+      "x": 1051,
+      "y": 2118,
+      "width": 34.03508758544922,
+      "height": 37.934303283691406,
+      "bounds": {
+        "x": 1038.5943603515625,
+        "y": 2105.57568359375,
+        "width": 59.56689453125,
+        "height": 60.882080078125
+      },
+      "transform": [
+        [
+          1,
+          0,
+          1051
+        ],
+        [
+          0,
+          1,
+          2118
+        ]
+      ],
+      "fill": [],
+      "stroke": [],
+      "strokeWeight": null,
+      "cornerRadius": null
+    },
+    {
+      "id": "485:628",
+      "name": "mine",
+      "type": "GROUP",
+      "x": 1059,
+      "y": 1779.9940185546875,
+      "width": 34.03508758544922,
+      "height": 37.934181213378906,
+      "bounds": {
+        "x": 1046.5943603515625,
+        "y": 1767.5697021484375,
+        "width": 59.56689453125,
+        "height": 60.8822021484375
+      },
+      "transform": [
+        [
+          1,
+          0,
+          1059
+        ],
+        [
+          0,
+          1,
+          1779.9940185546875
+        ]
+      ],
+      "fill": [],
+      "stroke": [],
+      "strokeWeight": null,
+      "cornerRadius": null
+    },
+    {
+      "id": "485:635",
+      "name": "mine",
+      "type": "GROUP",
+      "x": 550,
+      "y": 1782.9940185546875,
+      "width": 34.03508758544922,
+      "height": 37.934181213378906,
+      "bounds": {
+        "x": 537.5942993164062,
+        "y": 1770.5697021484375,
+        "width": 59.5670166015625,
+        "height": 60.8822021484375
+      },
+      "transform": [
+        [
+          1,
+          0,
+          550
+        ],
+        [
+          0,
+          1,
+          1782.9940185546875
+        ]
+      ],
+      "fill": [],
+      "stroke": [],
+      "strokeWeight": null,
+      "cornerRadius": null
+    },
+    {
+      "id": "485:642",
+      "name": "mine",
+      "type": "GROUP",
+      "x": 282,
+      "y": 1782.9959716796875,
+      "width": 34.03508758544922,
+      "height": 37.934181213378906,
+      "bounds": {
+        "x": 269.5943603515625,
+        "y": 1770.5716552734375,
+        "width": 59.566925048828125,
+        "height": 60.8822021484375
+      },
+      "transform": [
+        [
+          1,
+          0,
+          282
+        ],
+        [
+          0,
+          1,
+          1782.9959716796875
+        ]
+      ],
+      "fill": [],
+      "stroke": [],
+      "strokeWeight": null,
+      "cornerRadius": null
+    },
+    {
+      "id": "485:649",
+      "name": "mine",
+      "type": "GROUP",
+      "x": 814,
+      "y": 1278.9998779296875,
+      "width": 34.03508758544922,
+      "height": 37.934303283691406,
+      "bounds": {
+        "x": 801.5942993164062,
+        "y": 1266.57568359375,
+        "width": 59.5670166015625,
+        "height": 60.8822021484375
+      },
+      "transform": [
+        [
+          1,
+          0,
+          814
+        ],
+        [
+          0,
+          1,
+          1278.9998779296875
+        ]
+      ],
+      "fill": [],
+      "stroke": [],
+      "strokeWeight": null,
+      "cornerRadius": null
+    },
+    {
+      "id": "485:656",
+      "name": "mine",
+      "type": "GROUP",
+      "x": 2337,
+      "y": 880.9998779296875,
+      "width": 34.03508758544922,
+      "height": 37.934303283691406,
+      "bounds": {
+        "x": 2324.594482421875,
+        "y": 868.5756225585938,
+        "width": 59.566650390625,
+        "height": 60.88214111328125
+      },
+      "transform": [
+        [
+          1,
+          0,
+          2337
+        ],
+        [
+          0,
+          1,
+          880.9998779296875
+        ]
+      ],
+      "fill": [],
+      "stroke": [],
+      "strokeWeight": null,
+      "cornerRadius": null
+    },
+    {
+      "id": "485:747",
+      "name": "Group 13",
+      "type": "GROUP",
+      "x": 933,
+      "y": 674,
+      "width": 66,
+      "height": 66,
+      "bounds": {
+        "x": 933,
+        "y": 674,
+        "width": 66,
+        "height": 66
+      },
+      "transform": [
+        [
+          1,
+          0,
+          933
+        ],
+        [
+          0,
+          1,
+          674
+        ]
+      ],
+      "fill": [],
+      "stroke": [],
+      "strokeWeight": null,
+      "cornerRadius": null
+    },
+    {
+      "id": "485:755",
+      "name": "Озерки",
+      "type": "TEXT",
+      "x": 235,
+      "y": 1452,
+      "width": 81,
+      "height": 26,
+      "bounds": {
+        "x": 236.0399932861328,
+        "y": 1457.699951171875,
+        "width": 78.03608703613281,
+        "height": 14.60009765625
+      },
+      "transform": [
+        [
+          1,
+          0,
+          235
+        ],
+        [
+          0,
+          1,
+          1452
+        ]
+      ],
+      "fill": [
+        "#ffffff"
+      ],
+      "stroke": [],
+      "strokeWeight": 1,
+      "cornerRadius": null,
+      "text": "Озерки",
+      "fontSize": 20,
+      "fontStyle": "Medium",
+      "align": "LEFT"
+    }
+  ],
+  "assets": {
+    "485:272": "3de348f2e852dae2.svg",
+    "485:273": "1d17bf15b1b4bf89.svg",
+    "485:274": "32bf1062529f03e6.svg",
+    "485:276": "32bf1062529f03e6.svg",
+    "485:277": "48e9272c508c393f.svg",
+    "485:279": "c4ce8762fb8773a2.svg",
+    "485:280": "c73909979a2a5234.svg",
+    "485:281": "0f93523501a35f8a.svg",
+    "485:282": "f55b468d2afd6c61.svg",
+    "485:283": "e6512bc52b8b99db.svg",
+    "485:284": "5bee4669df439728.svg",
+    "485:285": "09dacdb45f65fca2.svg",
+    "485:287": "64d977b584a6802e.svg",
+    "485:288": "27449a711a014daf.svg",
+    "485:289": "27449a711a014daf.svg",
+    "485:290": "27449a711a014daf.svg",
+    "485:291": "34ad5e430767631b.svg",
+    "485:292": "210a3ccf5c66776e.svg",
+    "485:293": "895fc833daeaa6b9.svg",
+    "485:294": "f030442fdc468931.svg",
+    "485:295": "32bf1062529f03e6.svg",
+    "485:296": "32bf1062529f03e6.svg",
+    "485:297": "32bf1062529f03e6.svg",
+    "485:298": "32bf1062529f03e6.svg",
+    "485:299": "32bf1062529f03e6.svg",
+    "485:300": "32bf1062529f03e6.svg",
+    "485:301": "f030442fdc468931.svg",
+    "485:302": "6484a61f20a3abed.svg",
+    "485:303": "6484a61f20a3abed.svg",
+    "485:304": "6484a61f20a3abed.svg",
+    "485:305": "652d30574833cbb2.svg",
+    "485:306": "b329b016f66a75bc.svg",
+    "485:307": "834d9edfd7cc0db8.svg",
+    "485:308": "af2a5383ff038b94.svg",
+    "485:309": "ebf8513983c47747.svg",
+    "485:310": "53c481fe87da564f.svg",
+    "485:311": "9d930975aab1c745.svg",
+    "485:341": "fa8e272bc22d57a4.svg",
+    "485:346": "9ec5d6345927122c.svg",
+    "485:347": "53c481fe87da564f.svg",
+    "485:348": "98e7e047d6880b73.svg",
+    "485:351": "4078b88d7970ee5a.svg",
+    "485:354": "af2a5383ff038b94.svg",
+    "485:364": "9bc5e0f127b31ad3.svg",
+    "485:365": "1352fb266b8b8fb8.svg",
+    "485:366": "c8ac62f3923366e3.svg",
+    "485:367": "25e5d7c44942bc32.svg",
+    "485:368": "6dfaf3358d0eac6a.svg",
+    "485:369": "8d5c09275eef690a.svg",
+    "485:370": "697f4f0d227a5cb6.svg",
+    "485:371": "6508296b1dfc5282.svg",
+    "485:372": "cd4967737cab7ebe.svg",
+    "485:373": "92c1db4bd0fd9879.svg",
+    "485:374": "63944b7c8f8fa4ac.svg",
+    "485:375": "73d83206ccb8480d.svg",
+    "485:376": "a5470fd527d1e34f.svg",
+    "485:381": "208919ce66c3a223.svg",
+    "485:382": "15587de659bcb21f.svg",
+    "485:386": "70911e512377f7b3.svg",
+    "485:394": "72a7c519e6d3d8ff.svg",
+    "485:432": "933484b3e8d5d52c.svg",
+    "485:433": "933484b3e8d5d52c.svg",
+    "485:434": "f24b130addc27e20.svg",
+    "485:435": "bbf36b9419443c83.svg",
+    "485:442": "83a0efeb30fa7c74.svg",
+    "485:448": "6bd28a1e09522327.svg",
+    "485:456": "6bd28a1e09522327.svg",
+    "485:464": "6bd28a1e09522327.svg",
+    "485:472": "6bd28a1e09522327.svg",
+    "485:480": "053c906e6a49693d.svg",
+    "485:490": "053c906e6a49693d.svg",
+    "485:500": "0f5f913868ed13f3.svg",
+    "485:512": "4e1e26087becf5e6.svg",
+    "485:522": "3a2b2b23b4cb4d6f.svg",
+    "485:532": "b6c04d6f65bfb292.svg",
+    "485:542": "1510717c01a4b0a1.svg",
+    "485:552": "2b4dc28bd87c8fdd.svg",
+    "485:562": "5f9b7c999faaa320.svg",
+    "485:572": "d63c76e7e297e476.svg",
+    "485:582": "300fb43f417381f2.svg",
+    "485:592": "40913bc798508c22.svg",
+    "485:602": "862c053bb6859af3.svg",
+    "485:608": "862c053bb6859af3.svg",
+    "485:614": "273adc731bda8907.svg",
+    "485:621": "fdd5e320a5ccc33e.svg",
+    "485:628": "42215af6d065a835.svg",
+    "485:635": "a61676a00f56b604.svg",
+    "485:642": "e17e291414e087d8.svg",
+    "485:649": "baa8d2a916af50bd.svg",
+    "485:656": "b00bc9341acb99c3.svg",
+    "485:747": "d5cf344fd3f9d0b1.svg"
+  }
+}

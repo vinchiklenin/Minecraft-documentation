@@ -1,5 +1,7 @@
 title: Центр обслуживания высотных здания
-href: index.yaml
+href: index.md
 items:
-- name: Об организации
-  href: covzd.md
+  - name: Обзор раздела
+    href: index.md
+  - name: Об организации
+    href: covzd.md

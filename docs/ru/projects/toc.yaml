@@ -1,6 +1,8 @@
 title: Проекты
-href: index.yaml
-items: 
+href: index.md
+items:
+  - name: Обзор раздела
+    href: index.md
   - name: Спецпроекты
     include:
       path: special/toc.yaml
@@ -13,4 +15,3 @@ items:
     include:
       path: archive/toc.yaml
       mode: link
-

@@ -1,0 +1,22 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="59.5669" height="60.8821" viewBox="0 0 59.5669 60.8821" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="mine" filter="url(#filter0_d_0_113)">
+<path id="Line 62" d="M29.8158 24.0602L46.4407 33.2587" stroke-width="3" stroke="#6C6C6C"/>
+<path id="Line 63" d="M34.5092 13.5135C27.6606 19.6947 24.9728 24.5525 23.3742 33.6384" stroke-width="3" stroke="#6C6C6C"/>
+<path id="Line 64" d="M22.9052 46.4819L22.9056 45.4821L18.8998 38.978L17.9 38.978L13.9 45.4783L13.9 46.4783" stroke-width="3" stroke="#6C6C6C"/>
+<line id="Line 65" x1="12.4056" y1="46.9821" x2="24.4056" y2="46.9821" stroke-width="3" stroke="#6C6C6C"/>
+<path id="Line 66" d="M32.9052 46.4819L32.9056 45.4821L28.8998 38.978L27.9 38.978L23.9 45.4783L23.9 46.4783" stroke-width="3" stroke="#6C6C6C"/>
+<line id="Line 67" x1="22.4056" y1="46.9821" x2="34.4056" y2="46.9821" stroke-width="3" stroke="#6C6C6C"/>
+</g>
+<defs>
+<filter id="filter0_d_0_113" x="1.70898e-07" y="-2.49594e-07" width="59.5669" height="60.8821" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
+<feOffset/>
+<feGaussianBlur stdDeviation="6.2"/>
+<feComposite in2="hardAlpha" operator="out"/>
+<feColorMatrix type="matrix" values="0 0 0 0 0.0470588 0 0 0 0 0.0470588 0 0 0 0 0.0470588 0 0 0 1 0"/>
+<feBlend mode="normal" in2="BackgroundImageFix" result="effect1_dropShadow_0_113"/>
+<feBlend mode="normal" in="SourceGraphic" in2="effect1_dropShadow_0_113" result="shape"/>
+</filter>
+</defs>
+</svg>

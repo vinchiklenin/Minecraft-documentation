@@ -1,41 +1,63 @@
-title: Minecraft server by Утюг весны
+title: Утюг весны
 href: index.yaml
-items: 
-  - name: О проекте
-    href: about.md
-  - name: Подключение
-    href: connection.md
-  - name: Карта
-    href: map.md
-  - name: Координаты
-    href: shortcuts.md
-  - name: Новости
-    include:
-      path: news/toc.yaml
-      mode: link
-  - name: История
-    href: history.md
-  - name: Игроки
-    href: players.md
-  - name: База Vermeer Building
-    include:
-      path: home/toc.yaml
-      mode: link
-  - name: Управление ubuntu
-    href: ubuntu.md
+items:
+  - name: Главная
+    href: index.yaml
+  - name: Справочник
+    href: guide.md
+  - name: Карта мира ↗
+    href: http://minecraft.vinchiklenin.ru/
+  - name: Транспортная карта
+    href: transport-map.md
+  - name: Начать играть
+    items:
+      - name: О сервере
+        href: about.md
+      - name: Подключение
+        href: connection.md
+      - name: Основные правила
+        href: rules/navigate.md
+  - name: Мир и путешествия
+    items:
+      - name: Мир и карта
+        href: map.md
+      - name: Координаты
+        href: shortcuts.md
+      - name: Транспорт
+        href: transport.md
+      - name: База Vermeer Building
+        include:
+          path: home/toc.yaml
+          mode: link
+      - name: Хронология
+        href: history.md
   - name: Проекты
     include:
       path: projects/toc.yaml
       mode: link
-  - name: Правила
-    include:
-      path: rules/toc.yaml
-      mode: link
-  - name: Ведомства
-    include:
-      path: departments/toc.yaml
-      mode: link
-  - name: Организации
-    include:
-      path: organizations/toc.yaml
-      mode: link
+  - name: Правила и экономика
+    items:
+      - name: Уложение
+        href: rules/code.md
+      - name: Кодексы
+        include:
+          path: rules/kodex/toc.yaml
+          mode: link
+      - name: Экономика
+        href: economic.md
+  - name: Сообщество и управление
+    items:
+      - name: Игроки
+        href: players.md
+      - name: Организации
+        include:
+          path: organizations/toc.yaml
+          mode: link
+      - name: Департаменты
+        include:
+          path: departments/toc.yaml
+          mode: link
+  - name: Администрирование
+    items:
+      - name: Управление сервером на Ubuntu
+        href: ubuntu.md

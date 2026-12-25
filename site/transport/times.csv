@@ -1,0 +1,105 @@
+id;from;to;line;type;seconds
+rail-green:vermeer:vtorchermet;Вермеер (Далёкие земли, rail);Вторчермет (Далёкие земли, rail);rail-green;rail;60
+rail-green:vtorchermet:keramicheskaya;Вторчермет (Далёкие земли, rail);Керамическая (Далёкие земли, rail);rail-green;rail;60
+rail-green:keramicheskaya:okeaniya;Керамическая (Далёкие земли, rail);Океания (Далёкие земли, rail);rail-green;rail;60
+rail-green:okeaniya:beregovaya;Океания (Далёкие земли, rail);Береговая (Далёкие земли, rail);rail-green;rail;60
+rail-green:beregovaya:zhuzhikovskaya;Береговая (Далёкие земли, rail);Жужиковская (Далёкие земли, rail);rail-green;rail;60
+rail-green:zhuzhikovskaya:karier;Жужиковская (Далёкие земли, rail);Карьер (Далёкие земли, rail);rail-green;rail;60
+rail-green:karier:dalekie;Карьер (Далёкие земли, rail);Далёкие земли (Далёкие земли, rail);rail-green;rail;60
+rail-green:dalekie:korallovaya;Далёкие земли (Далёкие земли, rail);Коралловая (Далёкие земли, rail);rail-green;rail;60
+rail-green:korallovaya:gribnaya;Коралловая (Далёкие земли, rail);Грибная (Далёкие земли, rail);rail-green;rail;60
+rail-green:gribnaya:ukhtomskaya;Грибная (Далёкие земли, rail);Ухтомская (Далёкие земли, rail);rail-green;rail;60
+rail-green:ukhtomskaya:nagorye;Ухтомская (Далёкие земли, rail);Нагорье (Далёкие земли, rail);rail-green;rail;60
+rail-green:nagorye:krasnye-vody;Нагорье (Далёкие земли, rail);Красные Воды (Далёкие земли, rail);rail-green;rail;60
+rail-green:krasnye-vody:trefy;Красные Воды (Далёкие земли, rail);Трефы (Далёкие земли, rail);rail-green;rail;60
+rail-green:trefy:trostnikovaya;Трефы (Далёкие земли, rail);Тростниковая (Далёкие земли, rail);rail-green;rail;60
+rail-green:trostnikovaya:peski;Тростниковая (Далёкие земли, rail);Пески (Далёкие земли, rail);rail-green;rail;60
+rail-green:okeaniya:losiny;Океания (Далёкие земли, rail);Лосиный Остров (Далёкие земли, rail);rail-green;rail;60
+rail-purple:central:mayakovskaya;Центральная (Окраинная, rail);Маяковская (Окраинная, rail);rail-purple;rail;60
+rail-purple:mayakovskaya:lesotekhnicheskaya;Маяковская (Окраинная, rail);Лесотехническая (Окраинная, rail);rail-purple;rail;60
+rail-purple:lesotekhnicheskaya:rudnaya;Лесотехническая (Окраинная, rail);Рудная (Окраинная, rail);rail-purple;rail;60
+rail-purple:rudnaya:okrainnaya;Рудная (Окраинная, rail);Окраинная (Окраинная, rail);rail-purple;rail;60
+rail-blue:central:letnyaya;Центральная (Летняя, rail);Летняя (Летняя, rail);rail-blue;rail;60
+rail-blue:letnyaya:ozernaya;Летняя (Летняя, rail);Озерная (Летняя, rail);rail-blue;rail;60
+rail-blue:ozernaya:pyshnaya;Озерная (Летняя, rail);Пышная Тайга (Летняя, rail);rail-blue;rail;60
+rail-blue:pyshnaya:snezhnaya;Пышная Тайга (Летняя, rail);Снежная (Летняя, rail);rail-blue;rail;60
+rail-orange:central:kariernaya;Центральная (Карьерная, rail);Карьерная (Карьерная, rail);rail-orange;rail;60
+rail-orange:kariernaya:reliktovy;Карьерная (Карьерная, rail);Реликтовый Березняк (Карьерная, rail);rail-orange;rail;60
+rail-orange:reliktovy:mezhdurechye;Реликтовый Березняк (Карьерная, rail);Междуречье (Карьерная, rail);rail-orange;rail;60
+rail-orange:mezhdurechye:podsolnechnaya;Междуречье (Карьерная, rail);Подсолнечная (Карьерная, rail);rail-orange;rail;60
+rail-orange:podsolnechnaya:uralskaya;Подсолнечная (Карьерная, rail);Уральская (Карьерная, rail);rail-orange;rail;60
+rail-orange:uralskaya:isetskaya;Уральская (Карьерная, rail);Исетская (Карьерная, rail);rail-orange;rail;60
+rail-orange:isetskaya:razyezd;Исетская (Карьерная, rail);Разъезд (Карьерная, rail);rail-orange;rail;60
+rail-orange:razyezd:zhuzhmy;Разъезд (Карьерная, rail);Жюжьмы (Карьерная, rail);rail-orange;rail;60
+rail-orange:zhuzhmy:vishnevaya;Жюжьмы (Карьерная, rail);Вишневая (Карьерная, rail);rail-orange;rail;60
+rail-red:vishnevaya:utes;Вишневая (БКЛ, rail);Утёс (БКЛ, rail);rail-red;rail;60
+rail-red:utes:drevnegorye;Утёс (БКЛ, rail);Древнегорье (БКЛ, rail);rail-red;rail;60
+rail-red:drevnegorye:razlom;Древнегорье (БКЛ, rail);Разлом (БКЛ, rail);rail-red;rail;60
+rail-red:razlom:provalnaya;Разлом (БКЛ, rail);Провальная (БКЛ, rail);rail-red;rail;60
+rail-red:provalnaya:alpy;Провальная (БКЛ, rail);Альпы (БКЛ, rail);rail-red;rail;60
+tram-purple:okrainnaya:novorudnaya;Окраинная (Окраинная — Чертаново, tram);Новорудная (Окраинная — Чертаново, tram);tram-purple;tram;60
+tram-purple:novorudnaya:ozerki;Новорудная (Окраинная — Чертаново, tram);Озерки (Окраинная — Чертаново, tram);tram-purple;tram;60
+tram-purple:ozerki:chertanovo;Озерки (Окраинная — Чертаново, tram);Чертаново (Окраинная — Чертаново, tram);tram-purple;tram;60
+metro-green:central-metro:keramicheskaya-metro;Вермеер / Центральная (Далёкие земли, metro);Керамическая (Далёкие земли, metro);metro-green;metro;20
+metro-green:keramicheskaya-metro:okeaniya-metro;Керамическая (Далёкие земли, metro);Океания (Далёкие земли, metro);metro-green;metro;20
+metro-green:okeaniya-metro:beregovaya-metro;Океания (Далёкие земли, metro);Береговая (Далёкие земли, metro);metro-green;metro;20
+metro-green:beregovaya-metro:zhuzhikovskaya-metro;Береговая (Далёкие земли, metro);Жужиковская (Далёкие земли, metro);metro-green;metro;20
+metro-purple:central-metro:mayakovskaya-metro;Вермеер / Центральная (Окраинная, metro);Маяковская (Окраинная, metro);metro-purple;metro;20
+metro-purple:mayakovskaya-metro:lesotekhnicheskaya-metro;Маяковская (Окраинная, metro);Лесотехническая (Окраинная, metro);metro-purple;metro;20
+metro-purple:lesotekhnicheskaya-metro:rudnaya-metro;Лесотехническая (Окраинная, metro);Рудная (Окраинная, metro);metro-purple;metro;20
+metro-purple:rudnaya-metro:okrainnaya-metro;Рудная (Окраинная, metro);Окраинная (Окраинная, metro);metro-purple;metro;20
+metro-blue:central-metro:letnyaya-metro;Вермеер / Центральная (Летняя, metro);Летняя (Летняя, metro);metro-blue;metro;20
+metro-blue:letnyaya-metro:ozernaya-metro;Летняя (Летняя, metro);Озерная (Летняя, metro);metro-blue;metro;20
+metro-orange:central-metro:kariernaya-metro;Вермеер / Центральная (Карьерная, metro);Карьерная (Карьерная, metro);metro-orange;metro;20
+metro-orange:kariernaya-metro:mezhdurechye-metro;Карьерная (Карьерная, metro);Междуречье (Карьерная, metro);metro-orange;metro;20
+metro-orange:mezhdurechye-metro:podsolnechnaya-metro;Междуречье (Карьерная, metro);Подсолнечная (Карьерная, metro);metro-orange;metro;20
+metro-orange:podsolnechnaya-metro:uralskaya-metro;Подсолнечная (Карьерная, metro);Уральская (Карьерная, metro);metro-orange;metro;20
+metro-orange:uralskaya-metro:isetskaya-metro;Уральская (Карьерная, metro);Исетская (Карьерная, metro);metro-orange;metro;20
+metro-orange:isetskaya-metro:zhuzhmy-metro;Исетская (Карьерная, metro);Жюжьмы (Карьерная, metro);metro-orange;metro;20
+transfer:rail-blue@central:rail-purple@central;Центральная (Летняя, rail);Центральная (Окраинная, rail);Переход;transfer;30
+transfer:rail-orange@central:rail-purple@central;Центральная (Карьерная, rail);Центральная (Окраинная, rail);Переход;transfer;30
+transfer:rail-blue@central:rail-orange@central;Центральная (Летняя, rail);Центральная (Карьерная, rail);Переход;transfer;30
+transfer:metro-green@central-metro:metro-purple@central-metro;Вермеер / Центральная (Далёкие земли, metro);Вермеер / Центральная (Окраинная, metro);Переход;transfer;30
+transfer:metro-blue@central-metro:metro-green@central-metro;Вермеер / Центральная (Летняя, metro);Вермеер / Центральная (Далёкие земли, metro);Переход;transfer;30
+transfer:metro-green@central-metro:metro-orange@central-metro;Вермеер / Центральная (Далёкие земли, metro);Вермеер / Центральная (Карьерная, metro);Переход;transfer;30
+transfer:metro-blue@central-metro:metro-purple@central-metro;Вермеер / Центральная (Летняя, metro);Вермеер / Центральная (Окраинная, metro);Переход;transfer;30
+transfer:metro-orange@central-metro:metro-purple@central-metro;Вермеер / Центральная (Карьерная, metro);Вермеер / Центральная (Окраинная, metro);Переход;transfer;30
+transfer:metro-blue@central-metro:metro-orange@central-metro;Вермеер / Центральная (Летняя, metro);Вермеер / Центральная (Карьерная, metro);Переход;transfer;30
+transfer:rail-purple@okrainnaya:tram-purple@okrainnaya;Окраинная (Окраинная, rail);Окраинная (Окраинная — Чертаново, tram);Переход;transfer;30
+transfer:rail-orange@vishnevaya:rail-red@vishnevaya;Вишневая (Карьерная, rail);Вишневая (БКЛ, rail);Переход;transfer;30
+transfer:rail-green@vermeer:rail-purple@central;Вермеер (Далёкие земли, rail);Центральная (Окраинная, rail);Переход;transfer;30
+transfer:rail-blue@central:rail-green@vermeer;Центральная (Летняя, rail);Вермеер (Далёкие земли, rail);Переход;transfer;30
+transfer:rail-green@vermeer:rail-orange@central;Вермеер (Далёкие земли, rail);Центральная (Карьерная, rail);Переход;transfer;30
+transfer:metro-green@central-metro:rail-green@vermeer;Вермеер / Центральная (Далёкие земли, metro);Вермеер (Далёкие земли, rail);Переход;transfer;30
+transfer:metro-purple@central-metro:rail-green@vermeer;Вермеер / Центральная (Окраинная, metro);Вермеер (Далёкие земли, rail);Переход;transfer;30
+transfer:metro-blue@central-metro:rail-green@vermeer;Вермеер / Центральная (Летняя, metro);Вермеер (Далёкие земли, rail);Переход;transfer;30
+transfer:metro-orange@central-metro:rail-green@vermeer;Вермеер / Центральная (Карьерная, metro);Вермеер (Далёкие земли, rail);Переход;transfer;30
+transfer:metro-green@central-metro:rail-purple@central;Вермеер / Центральная (Далёкие земли, metro);Центральная (Окраинная, rail);Переход;transfer;30
+transfer:metro-purple@central-metro:rail-purple@central;Вермеер / Центральная (Окраинная, metro);Центральная (Окраинная, rail);Переход;transfer;30
+transfer:metro-blue@central-metro:rail-purple@central;Вермеер / Центральная (Летняя, metro);Центральная (Окраинная, rail);Переход;transfer;30
+transfer:metro-orange@central-metro:rail-purple@central;Вермеер / Центральная (Карьерная, metro);Центральная (Окраинная, rail);Переход;transfer;30
+transfer:metro-green@central-metro:rail-blue@central;Вермеер / Центральная (Далёкие земли, metro);Центральная (Летняя, rail);Переход;transfer;30
+transfer:metro-purple@central-metro:rail-blue@central;Вермеер / Центральная (Окраинная, metro);Центральная (Летняя, rail);Переход;transfer;30
+transfer:metro-blue@central-metro:rail-blue@central;Вермеер / Центральная (Летняя, metro);Центральная (Летняя, rail);Переход;transfer;30
+transfer:metro-orange@central-metro:rail-blue@central;Вермеер / Центральная (Карьерная, metro);Центральная (Летняя, rail);Переход;transfer;30
+transfer:metro-green@central-metro:rail-orange@central;Вермеер / Центральная (Далёкие земли, metro);Центральная (Карьерная, rail);Переход;transfer;30
+transfer:metro-purple@central-metro:rail-orange@central;Вермеер / Центральная (Окраинная, metro);Центральная (Карьерная, rail);Переход;transfer;30
+transfer:metro-blue@central-metro:rail-orange@central;Вермеер / Центральная (Летняя, metro);Центральная (Карьерная, rail);Переход;transfer;30
+transfer:metro-orange@central-metro:rail-orange@central;Вермеер / Центральная (Карьерная, metro);Центральная (Карьерная, rail);Переход;transfer;30
+transfer:metro-purple@okrainnaya-metro:rail-purple@okrainnaya;Окраинная (Окраинная, metro);Окраинная (Окраинная, rail);Переход;transfer;30
+transfer:metro-purple@okrainnaya-metro:tram-purple@okrainnaya;Окраинная (Окраинная, metro);Окраинная (Окраинная — Чертаново, tram);Переход;transfer;30
+transfer:metro-purple@mayakovskaya-metro:rail-purple@mayakovskaya;Маяковская (Окраинная, metro);Маяковская (Окраинная, rail);Переход;transfer;30
+transfer:metro-purple@lesotekhnicheskaya-metro:rail-purple@lesotekhnicheskaya;Лесотехническая (Окраинная, metro);Лесотехническая (Окраинная, rail);Переход;transfer;30
+transfer:metro-purple@rudnaya-metro:rail-purple@rudnaya;Рудная (Окраинная, metro);Рудная (Окраинная, rail);Переход;transfer;30
+transfer:metro-green@keramicheskaya-metro:rail-green@keramicheskaya;Керамическая (Далёкие земли, metro);Керамическая (Далёкие земли, rail);Переход;transfer;30
+transfer:metro-green@okeaniya-metro:rail-green@okeaniya;Океания (Далёкие земли, metro);Океания (Далёкие земли, rail);Переход;transfer;30
+transfer:metro-green@beregovaya-metro:rail-green@beregovaya;Береговая (Далёкие земли, metro);Береговая (Далёкие земли, rail);Переход;transfer;30
+transfer:metro-green@zhuzhikovskaya-metro:rail-green@zhuzhikovskaya;Жужиковская (Далёкие земли, metro);Жужиковская (Далёкие земли, rail);Переход;transfer;30
+transfer:metro-blue@letnyaya-metro:rail-blue@letnyaya;Летняя (Летняя, metro);Летняя (Летняя, rail);Переход;transfer;30
+transfer:metro-blue@ozernaya-metro:rail-blue@ozernaya;Озерная (Летняя, metro);Озерная (Летняя, rail);Переход;transfer;30
+transfer:metro-orange@kariernaya-metro:rail-orange@kariernaya;Карьерная (Карьерная, metro);Карьерная (Карьерная, rail);Переход;transfer;30
+transfer:metro-orange@mezhdurechye-metro:rail-orange@mezhdurechye;Междуречье (Карьерная, metro);Междуречье (Карьерная, rail);Переход;transfer;30
+transfer:metro-orange@podsolnechnaya-metro:rail-orange@podsolnechnaya;Подсолнечная (Карьерная, metro);Подсолнечная (Карьерная, rail);Переход;transfer;30
+transfer:metro-orange@uralskaya-metro:rail-orange@uralskaya;Уральская (Карьерная, metro);Уральская (Карьерная, rail);Переход;transfer;30
+transfer:metro-orange@isetskaya-metro:rail-orange@isetskaya;Исетская (Карьерная, metro);Исетская (Карьерная, rail);Переход;transfer;30
+transfer:metro-orange@zhuzhmy-metro:rail-orange@zhuzhmy;Жюжьмы (Карьерная, metro);Жюжьмы (Карьерная, rail);Переход;transfer;30

@@ -1,5 +1,9 @@
 title: Активные проекты
-href: index.yaml
-items: 
+href: index.md
+items:
+  - name: Обзор раздела
+    href: index.md
   - name: Большая Кольцевая Линия
-    href: bkl
+    href: bkl.md
+  - name: Центральный резервный фонд
+    href: crf.md

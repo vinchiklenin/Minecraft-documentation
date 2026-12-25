@@ -1,5 +1,7 @@
 title: Спецпроекты
-href: index.yaml
-items: 
+href: index.md
+items:
+  - name: Обзор раздела
+    href: index.md
   - name: Целина
     href: celina.md

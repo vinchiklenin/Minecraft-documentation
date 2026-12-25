@@ -1,0 +1,25 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="57.8058" height="53.8" viewBox="0 0 57.8058 53.8" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="trade" filter="url(#filter0_d_0_37)">
+<line id="Line 51" x1="28.9056" y1="12.4" x2="28.9056" y2="41.4" stroke-width="3" stroke="#6C6C6C"/>
+<path id="Line 56" d="M22.9052 27.3998L22.9056 26.4L18.8998 19.8958L17.9 19.8958L13.9 26.3962L13.9 27.3962" stroke-width="3" stroke="#6C6C6C"/>
+<line id="Line 52" x1="21.4056" y1="39.9" x2="27.4056" y2="39.9" stroke-width="3" stroke="#6C6C6C"/>
+<line id="Line 53" x1="30.4056" y1="39.9" x2="36.4056" y2="39.9" stroke-width="3" stroke="#6C6C6C"/>
+<line id="Line 54" x1="16.4056" y1="13.9" x2="27.4056" y2="13.9" stroke-width="3" stroke="#6C6C6C"/>
+<line id="Line 55" x1="30.4056" y1="13.9" x2="41.4056" y2="13.9" stroke-width="3" stroke="#6C6C6C"/>
+<line id="Line 59" x1="12.4056" y1="31.9" x2="24.4056" y2="31.9" stroke-width="3" stroke="#6C6C6C"/>
+<path id="Line 60" d="M43.9052 27.3998L43.9056 26.4L39.8998 19.8958L38.9 19.8958L34.9 26.3962L34.9 27.3962" stroke-width="3" stroke="#6C6C6C"/>
+<line id="Line 61" x1="33.4056" y1="31.9" x2="45.4056" y2="31.9" stroke-width="3" stroke="#6C6C6C"/>
+</g>
+<defs>
+<filter id="filter0_d_0_37" x="1.70898e-07" y="-1.31134e-07" width="57.8058" height="53.8" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
+<feOffset/>
+<feGaussianBlur stdDeviation="6.2"/>
+<feComposite in2="hardAlpha" operator="out"/>
+<feColorMatrix type="matrix" values="0 0 0 0 0.0470588 0 0 0 0 0.0470588 0 0 0 0 0.0470588 0 0 0 1 0"/>
+<feBlend mode="normal" in2="BackgroundImageFix" result="effect1_dropShadow_0_37"/>
+<feBlend mode="normal" in="SourceGraphic" in2="effect1_dropShadow_0_37" result="shape"/>
+</filter>
+</defs>
+</svg>

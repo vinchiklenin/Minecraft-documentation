@@ -1,21 +1,25 @@
 langs: ['ru']
-vcs: true
-mtimes: true
-authors: true
-extensions:
-  - name: mdit-plugins
-    plugins:
-    - '@diplodoc/transform/lib/plugins/checkbox'
-  - github-vcs
+vcs: false
+mtimes: false
+authors: false
+contributors: false
+allowCustomResources: true
+staticContent: true
+search: false
+ignore:
+  - en/**
+  - ru/sub-section/**
+  - ru/page.md
+  - ru/news/**
 
 docs-viewer:
   themes: ['dark']
   langs: ['ru']
 
   logo-options: # Логотип в левом верхнем углу
-    url: https://info.minecraft.vinchiklenin.ru
-    src: https://storage.yandexcloud.net/minecraft/MineServerLogo.svg
-    src-dark: https://storage.yandexcloud.net/minecraft/MineServerLogo.svg
+    url: /ru/index.html
+    src: /_assets/brand/logo.svg
+    src-dark: /_assets/brand/logo.svg
     img-has:
       height: 30px #тут советую ставить 30 px +-
       offset: true
@@ -23,6 +27,5 @@ docs-viewer:
 resources:
   style:
     - _assets/style/custom.css
-  csp:
-    - "font-src":
-        - "https://vinchiklenin.ru"
+  script:
+    - _assets/scripts/docs.js

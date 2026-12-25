@@ -1,2 +1,23 @@
 title: Кодексы
-href: index.yaml
+href: index.md
+items:
+  - name: Обзор раздела
+    href: index.md
+  - name: Гражданский кодекс
+    href: civil.md
+  - name: Строительный кодекс
+    href: build.md
+  - name: Земельный кодекс
+    href: land.md
+  - name: Экологический кодекс
+    href: eco.md
+  - name: Ресурсный кодекс
+    href: resourse.md
+  - name: Фермерский кодекс
+    href: farm.md
+  - name: Торговый кодекс
+    href: torg.md
+  - name: Налоговый статут
+    href: nalog.md
+  - name: Транспортный кодекс
+    href: transportk.md

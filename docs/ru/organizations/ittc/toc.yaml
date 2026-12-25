@@ -1,6 +1,7 @@
 title: ITTC
-href: index.yaml
+href: index.md
 items:
-- name: Об организации
-  href: ittc.md
-
+  - name: Обзор раздела
+    href: index.md
+  - name: Об организации
+    href: ittc.md

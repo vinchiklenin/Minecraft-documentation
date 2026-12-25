@@ -1,0 +1,12 @@
+{
+  "source": "Fabric 1.21.11/screenshots",
+  "processing": "WebP, quality 84; resized where noted; no EXIF metadata. Original files unchanged.",
+  "images": [
+    {"file": "celebration.webp", "original": "2026-07-25_22.54.41.png", "width": 1920},
+    {"file": "archipelago.webp", "original": "2026-10-20_11.57.41.png", "width": 1440},
+    {"file": "avenue.webp", "original": "2026-03-10_00.13.30.png", "width": 1200},
+    {"file": "bridge.webp", "original": "2026-06-13_10.52.10.png", "width": 1920},
+    {"file": "station.webp", "original": "2026-03-22_11.58.17.png", "width": 1000},
+    {"file": "garden.webp", "original": "2026-10-17_00.39.49.png", "width": 1000}
+  ]
+}
