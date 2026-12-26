@@ -1,9 +1,12 @@
 .transport-page {
+  display: flex;
+  flex-direction: column;
   height: 100svh;
   overflow: hidden;
   font-size: 14px;
 }
 .transport-header {
+  flex-shrink: 0;
   height: 72px;
   padding: 0 28px;
   display: flex;
@@ -34,9 +37,11 @@
   color: var(--green);
 }
 .transport-app {
+  flex: 1;
+  min-height: 0;
   display: grid;
   grid-template-columns: 350px 1fr;
-  height: calc(100svh - 72px);
+  height: auto;
 }
 .route-panel {
   overflow-y: auto;
@@ -446,6 +451,7 @@
 .legend-colors { display: flex; gap: 8px 18px; flex-wrap: wrap; list-style: none; margin: 0; padding: 0; width: 100%; }
 .legend-colors li { display: flex; align-items: center; gap: 7px; font-size: 10px; color: #bbc8b0; }
 .map-authors { width: 100%; margin: 0; font-size: 9px; line-height: 1.6; color: #8d9d81; }
+.transport-footer { flex-shrink: 0; padding: 6px 28px; border-top: 1px solid var(--line); background: #111510; }
 .map-panel .map-zoom { bottom: calc(var(--map-legend-height, 110px) + 16px); }
 .legend-line {
   display: inline-block;
@@ -524,6 +530,8 @@
   stroke-width: 8;
   stroke-dasharray: 7 9;
 }
+.route-path.metro { stroke-width: 7; stroke-linejoin: miter; stroke-linecap: butt; }
+.route-path-halo.metro { stroke-width: 15; stroke-linejoin: miter; stroke-linecap: butt; }
 .route-stripes-motion { animation: route-stripe-flow .85s linear infinite; }
 .route-flow { pointer-events: none; }
 @keyframes route-stripe-flow { to { transform: translateX(18px); } }
@@ -802,19 +810,22 @@ dialog::backdrop {
     overflow: auto;
   }
   .transport-header {
-    height: auto;
-    min-height: 68px;
-    padding: 15px 18px;
-    gap: 13px;
-    flex-wrap: wrap;
+    height: 56px;
+    min-height: 56px;
+    padding: 8px 12px;
+    gap: 8px;
+    flex-wrap: nowrap;
   }
+  .transport-header .transport-brand .brand-logo { width: 120px; }
   .transport-brand {
     font-size: 15px;
   }
   .transport-header nav {
-    gap: 16px;
-    font-size: 10px;
+    gap: 8px;
+    font-size: 9px;
+    white-space: nowrap;
   }
+  .transport-footer { padding: 10px 16px; }
   .transport-app {
     height: auto;
     display: flex;
@@ -841,9 +852,13 @@ dialog::backdrop {
     height: 38px;
   }
   .map-legend {
-    padding: 10px 12px;
-    gap: 8px 15px;
+    padding: 8px 12px;
+    gap: 8px;
   }
+  .legend-colors { gap: 6px 14px; }
+  .legend-colors li { font-size: 9px; }
+  .legend-modes { gap: 7px 12px; }
+  .legend-modes > span { font-size: 8px; }
   .map-legend > span {
     font-size: 8px;
   }

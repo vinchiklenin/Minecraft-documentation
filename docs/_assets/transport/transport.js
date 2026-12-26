@@ -14,7 +14,6 @@
     from: { items: [], index: -1 },
     to: { items: [], index: -1 },
   };
-  const storageKey = "utyug-transport-times-v1";
   const element = (tag, cls, text) => {
     const node = document.createElement(tag);
     if (cls) node.className = cls;
@@ -29,12 +28,12 @@
     return node;
   };
   let activeField = "from",
-    overrides = {},
     route = null,
     network;
   try {
     const response = await fetch(
       new URL("../_assets/transport/network.json", document.baseURI),
+      { cache: "no-cache" },
     );
     if (!response.ok) throw new Error(`HTTP ${response.status}`);
     network = await response.json();
@@ -78,25 +77,6 @@
   const platformStation = (id) => stations.get(platforms.get(id).station);
   const plural = (n, one, few, many) =>
     `${n} ${n % 10 === 1 && n % 100 !== 11 ? one : n % 10 >= 2 && n % 10 <= 4 && (n % 100 < 12 || n % 100 > 14) ? few : many}`;
-  try {
-    const saved = JSON.parse(localStorage.getItem(storageKey) || "null");
-    if (saved?.version === network.version)
-      overrides = R.sanitizeOverrides(network, saved.overrides);
-  } catch {
-    /* Storage is optional; the source table remains available. */
-  }
-  const persistTimes = () => {
-    try {
-      localStorage.setItem(
-        storageKey,
-        JSON.stringify({ version: network.version, overrides }),
-      );
-      return true;
-    } catch {
-      return false;
-    }
-  };
-
   let view = [...network.viewBox],
     recentDrag = 0;
   function setView(next) {
@@ -451,19 +431,21 @@
         geometry = (
           edge.from === step.from ? edge.geometry : [...edge.geometry].reverse()
         ),
-        d = TransportGeometry.roundedPath(geometry);
+        d = step.mode === "metro" || step.mode === "transfer"
+          ? TransportGeometry.linePath(geometry)
+          : TransportGeometry.roundedPath(geometry);
       overlay.append(
-        svgElement("path", { d, class: "route-path-halo" }),
+        svgElement("path", { d, class: `route-path-halo ${step.mode}` }),
       );
       overlay.append(
         svgElement("path", {
           d,
-          class: `route-path${step.mode === "transfer" ? " transfer" : ""}`,
+          class: `route-path ${step.mode}`,
           stroke:
             step.mode === "transfer" ? "#e1e2d1" : lines.get(step.line).color,
         }),
       );
-      if (step.mode !== "transfer") overlay.append(svgElement("path", { d, class: "route-path route-flow", stroke: "url(#route-stripes)" }));
+      if (step.mode !== "transfer") overlay.append(svgElement("path", { d, class: `route-path route-flow ${step.mode}`, stroke: "url(#route-stripes)" }));
     }
     const ids = new Set(route.platforms.map((id) => platforms.get(id).station));
     for (const id of ids) {
@@ -493,7 +475,6 @@
     }
     route = R.findRoute(network, selected.from, selected.to, {
       modes: modeList(),
-      overrides,
     });
     drawRoute();
     result.replaceChildren();
@@ -644,176 +625,17 @@
   );
   $("#build-route").disabled = false;
 
-  const dialog = $("#times-dialog"),
-    tableBody = $("#times-body"),
-    timeInputs = new Map();
-  function fillTimes() {
-    tableBody.replaceChildren();
-    timeInputs.clear();
-    for (const edge of network.edges) {
-      const a = platformStation(edge.from),
-        b = platformStation(edge.to),
-        lineA = platforms.get(edge.from).line,
-        lineB = platforms.get(edge.to).line,
-        row = element("tr");
-      for (const [station, line] of [
-        [a, lineA],
-        [b, lineB],
-      ]) {
-        const cell = element("td", "", station.name);
-        cell.append(element("small", "", lineLabel(line)));
-        row.append(cell);
-      }
-      const type = element("td", "", R.MODES[edge.mode]);
-      if (edge.line)
-        type.append(element("small", "", lines.get(edge.line).name));
-      row.append(type);
-      const cell = element("td"),
-        input = element("input");
-      input.type = "number";
-      input.min = edge.mode === "transfer" ? "0" : "1";
-      input.max = "3600";
-      input.step = "1";
-      input.required = true;
-      input.value = String(overrides[edge.id] ?? edge.seconds);
-      input.dataset.edge = edge.id;
-      input.setAttribute(
-        "aria-label",
-        `${a.name} — ${b.name}, ${R.MODES[edge.mode]}, секунды`,
-      );
-      cell.append(input);
-      row.append(cell);
-      row.dataset.search = R.normalize(
-        `${a.name} ${b.name} ${lineLabel(lineA)} ${lineLabel(lineB)} ${R.MODES[edge.mode]}`,
-      );
-      tableBody.append(row);
-      timeInputs.set(edge.id, input);
-    }
-    $("#times-count").textContent =
-      `${network.stations.length} станций · ${network.lines.length} линий · ${network.edges.length} перегонов и пересадок`;
-    $("#times-filter").value = "";
-    $("#times-message").textContent = "";
-    for (const mode of Object.keys(network.defaults))
-      $(`#base-${mode}`).value = String(network.defaults[mode]);
-  }
-  function readTimes() {
-    const values = {};
-    for (const edge of network.edges) {
-      const input = timeInputs.get(edge.id),
-        value = Number(input.value);
-      if (input.value.trim() === "" || !R.validSeconds(value, edge.mode)) {
-        input.focus();
-        input.reportValidity();
-        $("#times-message").textContent =
-          "Укажи целое время до 3600 с. Перегон — от 1 с, пересадка — от 0 с.";
-        return null;
-      }
-      if (value !== edge.seconds) values[edge.id] = value;
-    }
-    return values;
-  }
-  $("#open-times").disabled = false;
-  $("#open-times").addEventListener("click", () => {
-    fillTimes();
-    dialog.showModal();
-  });
-  $("#close-times").addEventListener("click", () => dialog.close());
-  dialog.addEventListener("click", (event) => {
-    if (event.target !== dialog) return;
-    const rect = dialog.getBoundingClientRect();
-    if (
-      event.clientX < rect.left ||
-      event.clientX > rect.right ||
-      event.clientY < rect.top ||
-      event.clientY > rect.bottom
-    )
-      dialog.close();
-  });
-  $("#times-filter").addEventListener("input", () => {
-    const query = R.normalize($("#times-filter").value);
-    tableBody
-      .querySelectorAll("tr")
-      .forEach((row) => (row.hidden = !row.dataset.search.includes(query)));
-  });
-  $("#apply-presets").addEventListener("click", () => {
-    const defaults = {};
-    for (const mode of Object.keys(network.defaults)) {
-      const input = $(`#base-${mode}`),
-        value = Number(input.value);
-      if (input.value.trim() === "" || !R.validSeconds(value, mode)) {
-        input.reportValidity();
-        return;
-      }
-      defaults[mode] = value;
-    }
-    for (const edge of network.edges)
-      timeInputs.get(edge.id).value = String(defaults[edge.mode]);
-    $("#times-message").textContent =
-      "Таблица заполнена. Нажми «Сохранить и пересчитать», чтобы применить значения.";
-  });
-  $("#times-form").addEventListener("submit", (event) => {
-    event.preventDefault();
-    const values = readTimes();
-    if (!values) return;
-    overrides = values;
-    const saved = persistTimes();
-    calculate(false);
-    if (saved) dialog.close();
-    else
-      $("#times-message").textContent =
-        "Время применено к маршруту. Браузер не разрешил сохранить его после закрытия страницы.";
-  });
-  $("#reset-times").addEventListener("click", () => {
-    overrides = {};
-    persistTimes();
-    fillTimes();
-    calculate(false);
-    $("#times-message").textContent =
-      "Восстановлены значения исходной таблицы.";
-  });
-  $("#export-times").addEventListener("click", () => {
-    const values = readTimes();
-    if (!values) return;
-    const cell = (value) => `"${String(value).replaceAll('"', '""')}"`;
-    const rows = [
-      ["id", "from", "to", "line", "type", "seconds"],
-      ...network.edges.map((edge) => [
-        edge.id,
-        `${platformStation(edge.from).name} (${lineLabel(platforms.get(edge.from).line)})`,
-        `${platformStation(edge.to).name} (${lineLabel(platforms.get(edge.to).line)})`,
-        edge.line ? lines.get(edge.line).name : "Переход",
-        edge.mode,
-        values[edge.id] ?? edge.seconds,
-      ]),
-    ];
-    const url = URL.createObjectURL(
-        new Blob(
-          ["\uFEFF", rows.map((row) => row.map(cell).join(";")).join("\r\n")],
-          { type: "text/csv;charset=utf-8" },
-        ),
-      ),
-      a = element("a");
-    a.href = url;
-    a.download = "transport-times.csv";
-    document.body.append(a);
-    a.click();
-    a.remove();
-    setTimeout(() => URL.revokeObjectURL(url), 1000);
-  });
-  network.lines.forEach((line) => {
+  network.lines.filter((line) => line.mode === "rail").forEach((line) => {
     const item = element("li"),
-      swatch = element("i", `line-swatch ${line.mode}`);
+      swatch = element("i", "line-swatch");
     swatch.style.setProperty("--line-color", line.color);
     swatch.setAttribute("aria-hidden", "true");
-    item.append(swatch, element("span", "", lineLabel(line.id)));
+    item.append(swatch, element("span", "", line.name));
     $("#line-key").append(item);
   });
   new ResizeObserver(([entry]) => {
     $(".map-panel").style.setProperty("--map-legend-height", `${entry.target.offsetHeight}px`);
   }).observe($(".map-legend"));
-  network.notes.forEach((note) =>
-    $("#network-notes").append(element("li", "", note)),
-  );
   const params = new URLSearchParams(location.search);
   for (const field of ["from", "to"]) {
     const id = params.get(field);

@@ -36,5 +36,8 @@
     if (points.length > 1) d += ` L ${pair(points.at(-1))}`;
     return d;
   }
-  return { roundedPath };
+  function linePath(points) {
+    return points.map((point, index) => `${index ? "L" : "M"} ${point.join(" ")}`).join(" ");
+  }
+  return { roundedPath, linePath };
 });

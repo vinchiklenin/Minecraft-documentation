@@ -3,7 +3,7 @@ const assert = require("node:assert/strict");
 const fs = require("node:fs");
 const path = require("node:path");
 const R = require("../docs/_assets/transport/router.js");
-const { roundedPath } = require("../docs/_assets/transport/geometry.js");
+const { roundedPath, linePath } = require("../docs/_assets/transport/geometry.js");
 
 test("route corners remain rounded after collinear sampling and in reverse", () => {
   const points = [[0,0],[10,0],[20,0],[30,0],[40,0],[40,10],[40,20],[40,30],[40,40]];
@@ -11,6 +11,7 @@ test("route corners remain rounded after collinear sampling and in reverse", () 
   assert.equal(roundedPath([...points].reverse()), "M 40 40 L 40 20 Q 40 0 20 0 L 0 0");
   assert.equal(roundedPath([[0,0],[0,0],[10,0]]), "M 0 0 L 10 0");
   assert.equal(roundedPath([]), "");
+  assert.equal(linePath([[0,0],[40,0],[40,40]]), "M 0 0 L 40 0 L 40 40");
 });
 const sourceNetwork = require("../docs/_assets/transport/network.json");
 // Routing fixtures use the requested baseline even if the editable CSV changes.
@@ -119,7 +120,9 @@ test("bad stored values are ignored, and zero-second transfers are safe", () => 
   assert(route.steps.length < network.platforms.length);
 });
 
-test("all 3600 station pairs agree with an independent all-pairs time calculation", () => {
+for (const [label, datasetNetwork] of [["baseline", network], ["measured", sourceNetwork]])
+test(`all 3600 ${label} station pairs agree with an independent all-pairs time calculation`, () => {
+  const network = datasetNetwork;
   const ids = network.platforms.map((p) => p.id),
     index = new Map(ids.map((id, i) => [id, i]));
   const distances = ids.map((_, i) =>
