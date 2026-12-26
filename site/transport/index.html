@@ -15,6 +15,7 @@
     <link rel="stylesheet" href="../_assets/style/landing.css" />
     <link rel="stylesheet" href="../_assets/transport/transport.css" />
     <script src="../_assets/transport/router.js" defer></script>
+    <script src="../_assets/transport/geometry.js" defer></script>
     <script src="../_assets/transport/transport.js" defer></script>
   </head>
   <body class="transport-page">
@@ -37,12 +38,7 @@
       <aside class="route-panel" aria-label="Построение маршрута">
         <div class="panel-heading">
           <h1>Транспортная карта</h1>
-          <p>Железные дороги, метро и трамвай</p>
         </div>
-        <details class="lines-key">
-          <summary>Линии на схеме</summary>
-          <ul id="line-key"></ul>
-        </details>
         <form id="route-form" autocomplete="off">
           <div class="station-field" data-field="from">
             <label for="from-station"
@@ -75,7 +71,7 @@
               disabled
             >
               ↕ Поменять</button
-            ><button id="clear-route" type="button">Очистить</button>
+            >
           </div>
           <div class="station-field" data-field="to">
             <label for="to-station"
@@ -161,12 +157,16 @@
           ><button id="fit-map" aria-label="Показать всю карту">⤢</button>
         </div>
         <div class="map-legend" aria-label="Легенда">
+          <ul id="line-key" class="legend-colors" aria-label="Цвета линий"></ul>
+          <div class="legend-modes">
           <span><i class="legend-line rail"></i>ЖД</span
           ><span><i class="legend-line metro"></i>Метро</span
           ><span><i class="legend-line tram"></i>Трамвай</span
           ><span
             ><i class="legend-line planned"></i>Проект — без маршрутов</span
           >
+          </div>
+          <p class="map-authors">Авторы схемы: Муниципальное бюджетное управление «Департамент транспорта сервера» · ЗАО Vins Systems B. V. · Управление Генплана при Сенате сервера.</p>
         </div>
         <div
           class="station-tooltip"

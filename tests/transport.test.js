@@ -3,6 +3,15 @@ const assert = require("node:assert/strict");
 const fs = require("node:fs");
 const path = require("node:path");
 const R = require("../docs/_assets/transport/router.js");
+const { roundedPath } = require("../docs/_assets/transport/geometry.js");
+
+test("route corners remain rounded after collinear sampling and in reverse", () => {
+  const points = [[0,0],[10,0],[20,0],[30,0],[40,0],[40,10],[40,20],[40,30],[40,40]];
+  assert.equal(roundedPath(points), "M 0 0 L 20 0 Q 40 0 40 20 L 40 40");
+  assert.equal(roundedPath([...points].reverse()), "M 40 40 L 40 20 Q 40 0 20 0 L 0 0");
+  assert.equal(roundedPath([[0,0],[0,0],[10,0]]), "M 0 0 L 10 0");
+  assert.equal(roundedPath([]), "");
+});
 const sourceNetwork = require("../docs/_assets/transport/network.json");
 // Routing fixtures use the requested baseline even if the editable CSV changes.
 const network = {

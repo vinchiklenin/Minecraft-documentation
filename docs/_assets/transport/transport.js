@@ -439,24 +439,31 @@
     overlay.replaceChildren();
     svg.classList.toggle("has-route", Boolean(route?.steps.length));
     if (!route) return;
+    const defs = svgElement("defs", {});
+    const pattern = svgElement("pattern", { id: "route-stripes", width: 18, height: 18, patternUnits: "userSpaceOnUse", patternTransform: "rotate(45)" });
+    const motion = svgElement("g", { class: "route-stripes-motion" });
+    motion.append(svgElement("path", { d: "M -18 0 V 18 M 0 0 V 18 M 18 0 V 18", stroke: "#ffffff", "stroke-width": 6, opacity: 0.4 }));
+    pattern.append(motion);
+    defs.append(pattern);
+    overlay.append(defs);
     for (const step of route.steps) {
       const edge = edges.get(step.id),
-        points = (
+        geometry = (
           edge.from === step.from ? edge.geometry : [...edge.geometry].reverse()
-        )
-          .map((p) => p.join(","))
-          .join(" ");
+        ),
+        d = TransportGeometry.roundedPath(geometry);
       overlay.append(
-        svgElement("polyline", { points, class: "route-path-halo" }),
+        svgElement("path", { d, class: "route-path-halo" }),
       );
       overlay.append(
-        svgElement("polyline", {
-          points,
+        svgElement("path", {
+          d,
           class: `route-path${step.mode === "transfer" ? " transfer" : ""}`,
           stroke:
             step.mode === "transfer" ? "#e1e2d1" : lines.get(step.line).color,
         }),
       );
+      if (step.mode !== "transfer") overlay.append(svgElement("path", { d, class: "route-path route-flow", stroke: "url(#route-stripes)" }));
     }
     const ids = new Set(route.platforms.map((id) => platforms.get(id).station));
     for (const id of ids) {
@@ -628,18 +635,6 @@
     refreshMarkers();
     updateURL();
     calculate(true);
-  });
-  $("#clear-route").addEventListener("click", () => {
-    selected.from = null;
-    selected.to = null;
-    inputs.from.value = "";
-    inputs.to.value = "";
-    closeAll();
-    activate("from");
-    refreshMarkers();
-    updateURL();
-    calculate();
-    setView([...network.viewBox]);
   });
   document.querySelectorAll('input[name="mode"]').forEach((input) =>
     input.addEventListener("change", () => {
@@ -813,6 +808,9 @@
     item.append(swatch, element("span", "", lineLabel(line.id)));
     $("#line-key").append(item);
   });
+  new ResizeObserver(([entry]) => {
+    $(".map-panel").style.setProperty("--map-legend-height", `${entry.target.offsetHeight}px`);
+  }).observe($(".map-legend"));
   network.notes.forEach((note) =>
     $("#network-notes").append(element("li", "", note)),
   );
