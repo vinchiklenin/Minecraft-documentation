@@ -1,0 +1,133 @@
+@font-face {
+  font-family: "NT Sakharov";
+  src: url("NTSakharov-Regular.woff2") format("woff2");
+  font-weight: 400;
+  font-display: swap;
+}
+@font-face {
+  font-family: "NT Sakharov";
+  src: url("NTSakharov-Medium.ttf") format("truetype");
+  font-weight: 500 700;
+  font-display: swap;
+}
+
+:root,
+:root .theme-dark {
+  font-family: "NT Sakharov", Arial, sans-serif;
+  font-weight: 400;
+  color-scheme: dark;
+  --theme-bg: #111510;
+  --theme-bg-hover: #263021;
+  --theme-bg-light: #3e4c35;
+  --theme-fg: #f0f0e7;
+  --theme-fg-light: #b9c6ad;
+  --theme-switch-button-on: #afd28f;
+  --theme-stars-day: #f0f0e7;
+  --theme-moon-day: #e4d68e;
+  --theme-stars-night: #879b76;
+  --theme-moon-night: #afd28f;
+  --server-accent: #afd28f;
+  --server-line: #3e4c35;
+  --server-shadow: 0 5px 20px #0005;
+}
+:root .theme-light {
+  font-family: "NT Sakharov", Arial, sans-serif;
+  font-weight: 400;
+  color-scheme: light;
+  --theme-bg: #f0f2e9;
+  --theme-bg-hover: #e0e8d7;
+  --theme-bg-light: #b2c3a2;
+  --theme-fg: #172012;
+  --theme-fg-light: #485d3b;
+  --theme-switch-button-on: #638247;
+  --server-accent: #456b2c;
+  --server-line: #bdcbb0;
+}
+:root .theme-contrast {
+  font-family: "NT Sakharov", Arial, sans-serif;
+  font-weight: 400;
+  color-scheme: dark;
+  --theme-bg: #000;
+  --theme-bg-hover: #182810;
+  --theme-bg-light: #7b9f60;
+  --theme-fg: #fff;
+  --theme-fg-light: #d1e9ba;
+  --theme-switch-button-on: #c6f39f;
+  --server-accent: #c6f39f;
+  --server-line: #7b9f60;
+}
+body, input, button, select, textarea {
+  font-family: "NT Sakharov", Arial, sans-serif;
+  font-feature-settings: "ss01" 1, "ss02" 1, "kern" 1;
+}
+input, button, select, textarea { font-size: inherit; }
+#app { font-size: 16px; }
+::selection { background: #afd28f; color: #111510; }
+
+.server-docs-link {
+  position: fixed;
+  z-index: 20;
+  top: 12px;
+  left: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 48px;
+  height: 44px;
+  box-sizing: border-box;
+  background: #111510;
+  border: 1px solid #61774d;
+  box-shadow: var(--server-shadow);
+  pointer-events: auto;
+  transition: background-color .15s, border-color .15s;
+}
+.server-docs-link img { width: 32px; height: 24px; object-fit: contain; }
+.server-docs-link:hover { background: #263021; border-color: #afd28f; }
+.server-docs-link:focus-visible { outline: 3px solid #afd28f; outline-offset: 3px; }
+
+.control-bar {
+  top: 12px;
+  left: 72px;
+  width: calc(100% - 84px);
+  height: 44px;
+  margin: 0;
+  filter: drop-shadow(0 4px 10px #0005);
+}
+.control-bar .pos-input { max-width: 22em; min-width: 0; }
+.number-input { border-bottom: 1px solid var(--server-line); min-width: 0; }
+.number-input input { box-sizing: border-box; min-width: 0; }
+.control-bar > :not(:first-child) { border-color: var(--server-line); }
+.svg-button { min-width: 44px; min-height: 44px; box-sizing: border-box; }
+.svg-button svg { fill: var(--theme-fg-light); }
+.svg-button.active { background: #34442a; }
+.svg-button.active svg { fill: #c2e3a5; }
+.svg-button:hover svg { fill: var(--server-accent); }
+.svg-button:active svg { fill: var(--theme-bg); }
+#zoom-buttons { width: 44px; margin: 12px; box-shadow: var(--server-shadow); filter: none; }
+#zoom-buttons > :first-child { border-bottom: 1px solid var(--server-line); }
+.side-menu { z-index: 30; border-right: 1px solid var(--server-line); filter: none; box-shadow: var(--server-shadow); }
+.side-menu > .menu-button { margin: 12px; }
+.side-menu > .title { line-height: 44px; padding: 12px; font-weight: 500; border-color: var(--server-line); }
+.side-menu > .content { height: calc(100% - 69px); box-sizing: border-box; padding: 12px; }
+.side-menu .simple-button, .side-menu .switch-button { min-height: 40px; align-items: center; }
+.side-menu .group { border-width: 1px; border-color: var(--server-line); }
+.side-menu .group > .title { color: var(--server-accent); }
+.side-menu .slider > label > input { accent-color: var(--server-accent); }
+.side-menu .switch.on::after { background: #182112; }
+.side-menu .simple-button.active { border-left: 2px solid var(--server-accent); }
+#map-container .bm-marker-html .bm-marker-poi-label,
+#map-container .bm-marker-labelpopup,
+#map-container .bm-marker-popup { font-family: "NT Sakharov", Arial, sans-serif; border: 1px solid var(--server-line); line-height: 1.5; }
+
+@media(max-width:575.98px) {
+  .server-docs-link { top: 8px; left: 8px; width: 40px; height: 40px; }
+  .server-docs-link img { width: 28px; height: 21px; }
+  .control-bar { top: 8px; left: 56px; width: calc(100% - 64px); height: 40px; background: transparent; }
+  .svg-button { min-width: 40px; min-height: 40px; }
+  .control-bar .number-input { font-size: 14px; }
+  .side-menu > .menu-button { margin: 8px; }
+  .side-menu > .title { padding: 8px; line-height: 40px; }
+  .side-menu > .content { height: calc(100% - 57px); }
+  #zoom-buttons { width: 40px; margin: 8px; }
+}
+@media(prefers-reduced-motion:reduce) { .server-docs-link { transition: none; } }
