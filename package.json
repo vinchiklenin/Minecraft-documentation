@@ -21,7 +21,7 @@
     "start": "node scripts/serve.js",
     "build:docs": "node scripts/clean-output.js && yfm --input docs --output docs-html && node scripts/build-site.js",
     "check": "node scripts/check-site.js",
-    "test": "node --test tests/transport.test.js tests/chronology.test.js"
+    "test": "node --test tests/transport.test.js tests/chronology.test.js tests/info-shell.test.js"
   },
   "dependencies": {
     "@diplodoc/cli": "^4.55.1",

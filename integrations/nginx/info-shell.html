@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#111510">
+  <title>Справочник сервера</title>
+  <link rel="icon" href="https://vinchiklenin.ru/Minecraft-documentation/_assets/favicon.svg">
+  <style>
+    html,body{margin:0;width:100%;height:100%;background:#111510;color:#e8ece5;font:16px system-ui}
+    iframe{display:block;width:100%;height:100%;border:0}
+    #fallback{position:fixed;bottom:16px;left:16px;right:16px;padding:16px;background:#222b20;border:1px solid #64765b;border-radius:8px;text-align:center}
+    a{color:#c8efa9}
+  </style>
+</head>
+<body>
+  <noscript><p>Для просмотра здесь включите JavaScript или <a href="https://vinchiklenin.ru/Minecraft-documentation/ru/index.html">откройте справочник напрямую</a>.</p></noscript>
+  <div id="fallback" hidden>Страница загружается дольше обычного. <a id="direct">Открыть напрямую</a></div>
+  <script>
+    (() => {
+      const origin = "https://vinchiklenin.ru";
+      const prefix = "/Minecraft-documentation/";
+      const frame = document.createElement("iframe");
+      frame.title = "Справочник сервера";
+      frame.allow = "fullscreen; clipboard-write";
+      function destination() {
+        const path = location.pathname === "/transport" ? "ru/transport-map.html"
+          : location.pathname === "/info" ? "ru/index.html"
+          : location.pathname.slice("/info/".length);
+        const url = new URL(prefix + path, origin);
+        if (url.origin !== origin || !url.pathname.startsWith(prefix)) return new URL(prefix + "ru/index.html", origin);
+        url.search = location.search;
+        url.hash = location.hash;
+        return url;
+      }
+      const initial = destination();
+      frame.src = initial.href;
+      document.getElementById("direct").href = initial.href;
+      const timer = setTimeout(() => { document.getElementById("fallback").hidden = false; }, 15000);
+      window.addEventListener("message", (event) => {
+        if (event.origin !== origin || event.source !== frame.contentWindow || event.data?.type !== "minecraft-info:location") return;
+        let url;
+        try { url = new URL(event.data.href); } catch { return; }
+        if (url.origin !== origin || !url.pathname.startsWith(prefix)) return;
+        clearTimeout(timer);
+        document.getElementById("fallback").hidden = true;
+        document.getElementById("direct").href = url.href;
+        const path = url.pathname.slice(prefix.length);
+        const publicPath = path === "ru/index.html" ? "/info"
+          : path === "ru/transport-map.html" ? "/transport" : "/info/" + path;
+        history.replaceState(null, "", publicPath + url.search + url.hash);
+        if (typeof event.data.title === "string") document.title = event.data.title;
+      });
+      document.body.appendChild(frame);
+    })();
+  </script>
+</body>
+</html>
