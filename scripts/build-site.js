@@ -64,16 +64,3 @@ fs.copyFileSync(path.join(root, "docs/_assets/favicon.ico"), path.join(output, "
 console.log("Panoramic homepage added to docs-html/ru/index.html");
 require("./build-transport.js");
 require("./build-chronology.js").build();
-// Add the bridge after all standalone pages have replaced Diplodoc output.
-// A fixed HTTPS URL also works on pages with their own <base> element.
-function addFrameBridge(directory) {
-  for (const entry of fs.readdirSync(directory, { withFileTypes: true })) {
-    const file = path.join(directory, entry.name);
-    if (entry.isDirectory()) addFrameBridge(file);
-    else if (file.endsWith(".html")) {
-      const html = fs.readFileSync(file, "utf8");
-      fs.writeFileSync(file, html.replace("</head>", '<script defer src="https://vinchiklenin.ru/Minecraft-documentation/_assets/scripts/frame-bridge.js"></script></head>'));
-    }
-  }
-}
-addFrameBridge(output);
