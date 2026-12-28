@@ -3,9 +3,9 @@
     {
       "id": "opening",
       "date": "2024-06-16",
-      "type": "lore",
+      "type": "technical",
       "title": "Открытие сервера",
-      "text": "Началась игра на общей карте. Этот мир стал основой Центрального архипелага и будущих провинций.",
+      "text": "Началась игра на общей карте: Java Edition 1.20.6, ванильный сервер на Aternos. vinchiklenin сообщил адрес и параметры подключения.",
       "source": {
         "kind": "document",
         "url": "about.html",
@@ -13,27 +13,1421 @@
       }
     },
     {
+      "id": "first-sea-expedition",
+      "date": "2024-06-16",
+      "type": "lore",
+      "title": "Морская поездка за ресурсами",
+      "text": "vinchiklenin отправился к другим биомам по морю для сбора ресурсов. Это одна из первых записанных экспедиций мира.",
+      "source": {
+        "kind": "archive",
+        "date": "2024-06-16",
+        "export": "ChatExport_2026-12-25",
+        "file": "messages8.html",
+        "message": "message4267"
+      }
+    },
+    {
+      "id": "taiga-village-found",
+      "date": "2024-06-16",
+      "type": "lore",
+      "title": "Найдена таёжная деревня",
+      "text": "vinchiklenin нашёл деревню во время сбора культур и цветов. 4ELOVEK записал её координаты: −1782, 158.",
+      "source": {
+        "kind": "archive",
+        "date": "2024-06-16",
+        "export": "ChatExport_2026-12-25",
+        "file": "messages8.html",
+        "message": "message4298"
+      }
+    },
+    {
+      "id": "colored-sheep",
+      "date": "2024-06-16",
+      "type": "lore",
+      "title": "Получена голубая овца",
+      "text": "В первый день игры начались сбор бамбука и работа с цветными овцами. vinchiklenin сообщил о получении голубой овцы после смешения синего и белого цветов.",
+      "source": {
+        "kind": "archive",
+        "date": "2024-06-16",
+        "export": "ChatExport_2026-12-25",
+        "file": "messages8.html",
+        "message": "message4311"
+      }
+    },
+    {
+      "id": "afk-area-tested",
+      "date": "2024-06-17",
+      "type": "technical",
+      "title": "Испытана AFK-зона",
+      "text": "4ELOVEK испытал раннюю AFK-зону и подтвердил, что она работает.",
+      "source": {
+        "kind": "archive",
+        "date": "2024-06-17",
+        "export": "ChatExport_2026-12-25",
+        "file": "messages8.html",
+        "message": "message4410"
+      }
+    },
+    {
+      "id": "farm-bridge-construction",
+      "date": "2024-06-17",
+      "type": "lore",
+      "title": "Строится мост к ферме",
+      "text": "Начато устройство подхода к ферме от второго острова. 4ELOVEK сообщил о затраченных на мост ресурсах.",
+      "source": {
+        "kind": "archive",
+        "date": "2024-06-17",
+        "export": "ChatExport_2026-12-25",
+        "file": "messages8.html",
+        "message": "message4491"
+      }
+    },
+    {
+      "id": "string-project-started",
+      "date": "2024-06-17",
+      "type": "lore",
+      "title": "Начат проект добычи ниток",
+      "text": "4ELOVEK объявил начало работ над добычей ниток, необходимых в том числе для подмостков.",
+      "source": {
+        "kind": "archive",
+        "date": "2024-06-17",
+        "export": "ChatExport_2026-12-25",
+        "file": "messages8.html",
+        "message": "message4526"
+      }
+    },
+    {
+      "id": "first-nether-portal",
+      "date": "2024-06-17",
+      "type": "lore",
+      "title": "Строится ранний портал в Незер",
+      "text": "4ELOVEK строил портал и показывал его другим игрокам. Этот ранний проход предшествует новому основному порталу от 21 июня.",
+      "source": {
+        "kind": "archive",
+        "date": "2024-06-17",
+        "export": "ChatExport_2026-12-25",
+        "file": "messages8.html",
+        "message": "message4553"
+      }
+    },
+    {
+      "id": "acacia-village-recorded",
+      "date": "2024-06-17",
+      "type": "lore",
+      "title": "Отмечена акациевая деревня",
+      "text": "4ELOVEK передал координаты деревни в акациевом биоме: 400, −2000.",
+      "source": {
+        "kind": "archive",
+        "date": "2024-06-17",
+        "export": "ChatExport_2026-12-25",
+        "file": "messages8.html",
+        "message": "message4570"
+      }
+    },
+    {
+      "id": "first-railway-work",
+      "date": "2024-06-17",
+      "type": "lore",
+      "title": "Началось раннее железнодорожное строительство",
+      "text": "4ELOVEK сообщил, что строил «трамвайчик» — одну из ранних железных дорог мира.",
+      "source": {
+        "kind": "archive",
+        "date": "2024-06-17",
+        "export": "ChatExport_2026-12-25",
+        "file": "messages8.html",
+        "message": "message4596"
+      }
+    },
+    {
+      "id": "mainland-bridge-progress",
+      "date": "2024-06-18",
+      "type": "lore",
+      "title": "Мост к следующему материку готов наполовину",
+      "text": "4ELOVEK прокладывал дорогу от второго острова к материку и сообщил о готовности моста примерно наполовину.",
+      "source": {
+        "kind": "archive",
+        "date": "2024-06-18",
+        "export": "ChatExport_2026-12-25",
+        "file": "messages8.html",
+        "message": "message4644"
+      }
+    },
+    {
+      "id": "ocean-monument-found",
+      "date": "2024-06-18",
+      "type": "lore",
+      "title": "Найден подводный храм",
+      "text": "4ELOVEK обнаружил океанский монумент во время прокладки новой железнодорожной ветки. Трассу начали вести в обход храма.",
+      "source": {
+        "kind": "archive",
+        "date": "2024-06-18",
+        "export": "ChatExport_2026-12-25",
+        "file": "messages8.html",
+        "message": "message4741"
+      }
+    },
+    {
+      "id": "mine-shaft-june",
+      "date": "2024-06-18",
+      "type": "lore",
+      "title": "Открыт новый проход в шахту",
+      "text": "4ELOVEK сделал ещё одну скважину до шахты и сообщил о найденных рельсах.",
+      "source": {
+        "kind": "archive",
+        "date": "2024-06-18",
+        "export": "ChatExport_2026-12-25",
+        "file": "messages9.html",
+        "message": "message4849"
+      }
+    },
+    {
+      "id": "server-offline-june",
+      "date": "2024-06-19",
+      "type": "technical",
+      "title": "Сервер отключился во время игры",
+      "text": "Игроки зафиксировали отключение сервера. Причина отключения не установлена.",
+      "source": {
+        "kind": "archive",
+        "date": "2024-06-19",
+        "export": "ChatExport_2026-12-25",
+        "file": "messages9.html",
+        "message": "message4994"
+      }
+    },
+    {
+      "id": "crimson-island",
+      "date": "2024-06-19",
+      "type": "lore",
+      "title": "Построен Багровый остров",
+      "text": "Завершено строительство Багрового острова.",
+      "source": {
+        "kind": "confirmation"
+      }
+    },
+    {
+      "id": "first-nether-railway",
+      "date": "2024-06-20",
+      "type": "lore",
+      "title": "Построена дорога в Нижнем мире",
+      "text": "Железнодорожники сообщили о готовом незерском пути. Для дальнейшего соединения маршрута ещё требовался обсидиан для портала.",
+      "source": {
+        "kind": "archive",
+        "date": "2024-06-20",
+        "export": "ChatExport_2026-12-25",
+        "file": "messages9.html",
+        "message": "message5114"
+      }
+    },
+    {
+      "id": "mansion-railway",
+      "date": "2024-06-21",
+      "type": "lore",
+      "title": "Готова дорога к особняку разбойников",
+      "text": "Завершён маршрут к особняку через Нижний и Верхний миры. О готовности дороги сообщил 4ELOVEK.",
+      "source": {
+        "kind": "archive",
+        "date": "2024-06-21",
+        "export": "ChatExport_2026-12-25",
+        "file": "messages9.html",
+        "message": "message5188"
+      }
+    },
+    {
+      "id": "warped-island",
+      "date": "2024-06-21",
+      "type": "lore",
+      "title": "Построен Искажённый остров",
+      "text": "Завершено строительство Искажённого острова. В тот же день построен новый основной портал в Незер.",
+      "source": {
+        "kind": "confirmation"
+      }
+    },
+    {
+      "id": "main-nether-portal",
+      "date": "2024-06-21",
+      "type": "lore",
+      "title": "Построен новый основной портал в Незер",
+      "text": "Открыт новый основной проход в Нижний мир, созданный одновременно с Искажённым островом.",
+      "source": {
+        "kind": "confirmation"
+      }
+    },
+    {
+      "id": "central-railway-station",
+      "date": "2024-06-25",
+      "type": "lore",
+      "title": "Построена железнодорожная Центральная",
+      "text": "Завершено строительство станции Центральная. Станция метро с таким же именем появится позднее.",
+      "source": {
+        "kind": "confirmation"
+      }
+    },
+    {
+      "id": "village-found-june",
+      "date": "2024-06-26",
+      "type": "lore",
+      "title": "never нашёл ещё одну деревню",
+      "text": "В ходе исследования never передал координаты деревни: 1265, 65, 208 — и остался на месте.",
+      "source": {
+        "kind": "archive",
+        "date": "2024-06-26",
+        "export": "ChatExport_2026-12-25",
+        "file": "messages9.html",
+        "message": "message5592"
+      }
+    },
+    {
+      "id": "portals-recorded-june",
+      "date": "2024-06-26",
+      "type": "lore",
+      "title": "Найдены два портала в исследуемых землях",
+      "text": "never записал точки порталов: 1628, 62, 703 и около 1549, 63, 1382.",
+      "source": {
+        "kind": "archive",
+        "date": "2024-06-26",
+        "export": "ChatExport_2026-12-25",
+        "file": "messages9.html",
+        "message": "message5613"
+      }
+    },
+    {
+      "id": "vermeer-upward-construction",
+      "date": "2024-06-27",
+      "type": "lore",
+      "title": "Растёт высотка Vermeer",
+      "text": "Строительство продолжается вверх с наружными подмостками. 4ELOVEK участвовал в возведении и организации работ.",
+      "source": {
+        "kind": "archive",
+        "date": "2024-06-27",
+        "export": "ChatExport_2026-12-25",
+        "file": "messages9.html",
+        "message": "message5744"
+      }
+    },
+    {
+      "id": "vermeer-named",
+      "date": "2024-06-28",
+      "type": "lore",
+      "title": "Высотка получила имя Vermeer",
+      "text": "vinchiklenin предложил название Vermeer для строящегося здания.",
+      "source": {
+        "kind": "archive",
+        "date": "2024-06-28",
+        "export": "ChatExport_2026-12-25",
+        "file": "messages10.html",
+        "message": "message5876"
+      }
+    },
+    {
+      "id": "vermeer-transport-hub-work",
+      "date": "2024-06-28",
+      "type": "lore",
+      "title": "Благоустраивается узел у высотки",
+      "text": "У высотки идут работы над транспортным узлом и шахтой лифта. О благоустройстве сообщил 4ELOVEK.",
+      "source": {
+        "kind": "archive",
+        "date": "2024-06-28",
+        "export": "ChatExport_2026-12-25",
+        "file": "messages10.html",
+        "message": "message5893"
+      }
+    },
+    {
+      "id": "ink-stock",
+      "date": "2024-07-01",
+      "type": "lore",
+      "title": "Заготовлена крупная партия красителя",
+      "text": "vinchiklenin сообщил о запасе примерно в 300 единиц чернильного красителя для оформления этажей.",
+      "source": {
+        "kind": "archive",
+        "date": "2024-07-01",
+        "export": "ChatExport_2026-12-25",
+        "file": "messages10.html",
+        "message": "message6071"
+      }
+    },
+    {
+      "id": "villagers-protected",
+      "date": "2024-07-09",
+      "type": "lore",
+      "title": "Началось спасение жителей",
+      "text": "4ELOVEK закрыл оставшихся жителей в домах для безопасности. Вместе с vinchiklenin он работал над безопасным жильём для восстановления населения.",
+      "source": {
+        "kind": "archive",
+        "date": "2024-07-09",
+        "export": "ChatExport_2026-12-25",
+        "file": "messages10.html",
+        "message": "message6184"
+      }
+    },
+    {
+      "id": "frunze-shchorsa-closure",
+      "date": "2024-07-09",
+      "type": "lore",
+      "title": "Закрыта линия Фрунзе — Щорса",
+      "text": "Движение остановлено на время реконструкции железной дороги.",
+      "source": {
+        "kind": "archive",
+        "date": "2024-07-09",
+        "export": "ChatExport_2026-12-25",
+        "file": "messages10.html",
+        "message": "message6188"
+      }
+    },
+    {
+      "id": "vermeer-tunnels",
+      "date": "2024-07-09",
+      "type": "lore",
+      "title": "У высотки появились новые тоннели",
+      "text": "Показаны морской тоннель и проход от холма к высотке. Об этих участках сообщил 4ELOVEK.",
+      "source": {
+        "kind": "archive",
+        "date": "2024-07-09",
+        "export": "ChatExport_2026-12-25",
+        "file": "messages10.html",
+        "message": "message6200"
+      }
+    },
+    {
+      "id": "village-one-phase-one",
+      "date": "2024-07-09",
+      "type": "lore",
+      "title": "Сдана первая очередь первой деревни",
+      "text": "Завершена первая очередь деревни №1 с жильём для жителей.",
+      "source": {
+        "kind": "confirmation"
+      }
+    },
+    {
+      "id": "villagers-breeding",
+      "date": "2024-07-09",
+      "type": "lore",
+      "title": "Жители начали размножаться",
+      "text": "После обустройства жилья подтверждено появление детей жителей. О результате сообщил 4ELOVEK.",
+      "source": {
+        "kind": "archive",
+        "date": "2024-07-09",
+        "export": "ChatExport_2026-12-25",
+        "file": "messages10.html",
+        "message": "message6251"
+      }
+    },
+    {
+      "id": "old-mine-found",
+      "date": "2024-07-10",
+      "type": "lore",
+      "title": "Найден выход в старую шахту",
+      "text": "4ELOVEK нашёл выход в старые выработки под островом и сообщил о добыче железной руды и диорита.",
+      "source": {
+        "kind": "archive",
+        "date": "2024-07-10",
+        "export": "ChatExport_2026-12-25",
+        "file": "messages10.html",
+        "message": "message6314"
+      }
+    },
+    {
+      "id": "village-two-population",
+      "date": "2024-07-10",
+      "type": "lore",
+      "title": "Вторая деревня выросла до одиннадцати жителей",
+      "text": "vinchiklenin сообщил о росте населения второй деревни с четырёх до одиннадцати жителей.",
+      "source": {
+        "kind": "archive",
+        "date": "2024-07-10",
+        "export": "ChatExport_2026-12-25",
+        "file": "messages10.html",
+        "message": "message6341"
+      }
+    },
+    {
+      "id": "underground-station-work",
+      "date": "2024-07-10",
+      "type": "lore",
+      "title": "Начато оформление подземной станции",
+      "text": "4ELOVEK приступил к оформлению станции под землёй и работам над её магистралью.",
+      "source": {
+        "kind": "archive",
+        "date": "2024-07-10",
+        "export": "ChatExport_2026-12-25",
+        "file": "messages10.html",
+        "message": "message6354"
+      }
+    },
+    {
+      "id": "amethyst-delivery",
+      "date": "2024-07-11",
+      "type": "lore",
+      "title": "На базу доставлены аметисты",
+      "text": "4ELOVEK сообщил о перевозке примерно трёх с половиной стаков аметистов.",
+      "source": {
+        "kind": "archive",
+        "date": "2024-07-11",
+        "export": "ChatExport_2026-12-25",
+        "file": "messages10.html",
+        "message": "message6456"
+      }
+    },
+    {
+      "id": "netherite-mining",
+      "date": "2024-07-12",
+      "type": "lore",
+      "title": "Началась добыча незерита кроватями",
+      "text": "4ELOVEK добывал незерит с помощью взрывов кроватей в Нижнем мире.",
+      "source": {
+        "kind": "archive",
+        "date": "2024-07-12",
+        "export": "ChatExport_2026-12-25",
+        "file": "messages10.html",
+        "message": "message6511"
+      }
+    },
+    {
+      "id": "vermeer-creeper-explosion",
+      "date": "2024-07-12",
+      "type": "lore",
+      "title": "Крипер повредил высотку",
+      "text": "Внутри строящегося Vermeer взорвался крипер. Повреждение описал 4ELOVEK.",
+      "source": {
+        "kind": "archive",
+        "date": "2024-07-12",
+        "export": "ChatExport_2026-12-25",
+        "file": "messages10.html",
+        "message": "message6563"
+      }
+    },
+    {
+      "id": "eleven-netherite-ingots",
+      "date": "2024-07-13",
+      "type": "lore",
+      "title": "Накоплено одиннадцать незеритовых слитков",
+      "text": "Получен запас из одиннадцати слитков. Его сохранили для улучшения алмазной брони.",
+      "source": {
+        "kind": "archive",
+        "date": "2024-07-13",
+        "export": "ChatExport_2026-12-25",
+        "file": "messages10.html",
+        "message": "message6592"
+      }
+    },
+    {
+      "id": "resource-shaft-opened",
+      "date": "2024-07-13",
+      "type": "lore",
+      "title": "Открыта богатая ресурсами скважина",
+      "text": "Новый проход дал доступ к большим запасам железа и другим ресурсам.",
+      "source": {
+        "kind": "archive",
+        "date": "2024-07-13",
+        "export": "ChatExport_2026-12-25",
+        "file": "messages10.html",
+        "message": "message6616"
+      }
+    },
+    {
+      "id": "village-two-completed",
+      "date": "2024-07-13",
+      "type": "lore",
+      "title": "Сдана вторая деревня",
+      "text": "Завершено строительство и состоялась сдача деревни №2.",
+      "source": {
+        "kind": "confirmation"
+      }
+    },
+    {
+      "id": "oceania-and-moose-line",
+      "date": "2024-07-13",
+      "type": "lore",
+      "title": "Уже существуют Океания и ветка на Лосиный",
+      "text": "Не позднее этой даты построены станция Океания и железнодорожная ветка на Лосиный остров. Это верхняя граница даты их появления.",
+      "source": {
+        "kind": "confirmation"
+      }
+    },
+    {
+      "id": "server-memory-shortage",
+      "date": "2024-07-15",
+      "type": "technical",
+      "title": "Серверу не хватает памяти",
+      "text": "Из-за нехватки памяти запуск задержался примерно на 45–50 минут.",
+      "source": {
+        "kind": "archive",
+        "date": "2024-07-15",
+        "export": "ChatExport_2026-12-25",
+        "file": "messages10.html",
+        "message": "message6703"
+      }
+    },
+    {
+      "id": "chicken-coop-fire",
+      "date": "2024-07-16",
+      "type": "lore",
+      "title": "Пожар в курятнике",
+      "text": "Игроки сообщили о повреждении курятника огнём.",
+      "source": {
+        "kind": "archive",
+        "date": "2024-07-16",
+        "export": "ChatExport_2026-12-25",
+        "file": "messages10.html",
+        "message": "message6730"
+      }
+    },
+    {
+      "id": "pumpkin-farm-operating",
+      "date": "2024-07-17",
+      "type": "lore",
+      "title": "Работает тыквенная ферма",
+      "text": "never заметил новую ферму, а 4ELOVEK подтвердил её назначение.",
+      "source": {
+        "kind": "archive",
+        "date": "2024-07-17",
+        "export": "ChatExport_2026-12-25",
+        "file": "messages10.html",
+        "message": "message6733"
+      }
+    },
+    {
+      "id": "new-station-road",
+      "date": "2024-07-21",
+      "type": "lore",
+      "title": "Строится дорога к новой станции",
+      "text": "4ELOVEK занимался прокладкой подхода к следующей станции.",
+      "source": {
+        "kind": "archive",
+        "date": "2024-07-21",
+        "export": "ChatExport_2026-12-25",
+        "file": "messages10.html",
+        "message": "message6785"
+      }
+    },
+    {
+      "id": "summer-pillagers",
+      "date": "2024-07-21",
+      "type": "lore",
+      "title": "У Летней уничтожены две группы разбойников",
+      "text": "Во время дорожного строительства столкнулись с двумя группами разбойников. Обе были уничтожены, в том числе с помощью лавы; эпизод описал 4ELOVEK.",
+      "source": {
+        "kind": "archive",
+        "date": "2024-07-21",
+        "export": "ChatExport_2026-12-25",
+        "file": "messages10.html",
+        "message": "message6784"
+      }
+    },
+    {
+      "id": "armadillo-found",
+      "date": "2024-07-24",
+      "type": "lore",
+      "title": "Встречен броненосец",
+      "text": "В исследуемых землях встретили броненосца. 4ELOVEK определил животное на снимке, который обсуждал с vinchiklenin.",
+      "source": {
+        "kind": "archive",
+        "date": "2024-07-24",
+        "export": "ChatExport_2026-12-25",
+        "file": "messages10.html",
+        "message": "message6811"
+      }
+    },
+    {
+      "id": "vermeer-storages-move",
+      "date": "2024-07-26",
+      "type": "lore",
+      "title": "Начался переезд складов в Vermeer",
+      "text": "Общие склады начали переносить в высотку. Перевозка и распределение запасов продолжились в последующие дни.",
+      "source": {
+        "kind": "confirmation"
+      }
+    },
+    {
+      "id": "vermeer-smelter-start",
+      "date": "2024-07-26",
+      "type": "lore",
+      "title": "Запущена автопечка Vermeer",
+      "text": "В высотке начала работать автоматическая печь — в день начала переезда складов.",
+      "source": {
+        "kind": "confirmation"
+      }
+    },
+    {
+      "id": "eight-storage-sections",
+      "date": "2024-07-27",
+      "type": "lore",
+      "title": "Склад разделён на восемь секций",
+      "text": "vinchiklenin опубликовал распределение запасов: строительные блоки, растения и дерево, ценности, другие миры, экипировка, книги, еда и зелья.",
+      "source": {
+        "kind": "archive",
+        "date": "2024-07-27",
+        "export": "ChatExport_2026-12-25",
+        "file": "messages11.html",
+        "message": "message7064"
+      }
+    },
+    {
+      "id": "creeper-spawn-problem",
+      "date": "2024-07-28",
+      "type": "technical",
+      "title": "Выявлен низкий спавн криперов",
+      "text": "4ELOVEK сообщил о крайне низкой отдаче существующей фермы на Aternos. Причина проблемы не установлена.",
+      "source": {
+        "kind": "archive",
+        "date": "2024-07-28",
+        "export": "ChatExport_2026-12-25",
+        "file": "messages11.html",
+        "message": "message7156"
+      }
+    },
+    {
+      "id": "tool-trading",
+      "date": "2024-07-28",
+      "type": "lore",
+      "title": "Развита торговля инструментами",
+      "text": "vinchiklenin прокачал торговца, у которого стали доступны железная кирка, алмазные лопата и топор.",
+      "source": {
+        "kind": "archive",
+        "date": "2024-07-29",
+        "export": "ChatExport_2026-12-25",
+        "file": "messages11.html",
+        "message": "message7188"
+      }
+    },
+    {
+      "id": "version-1-21",
+      "date": "2024-07-29",
+      "type": "technical",
+      "title": "Обновление до Minecraft 1.21",
+      "text": "Сервер перешёл с 1.20.6 на 1.21. never проводил тесты, vinchiklenin сообщил новую версию.",
+      "source": {
+        "kind": "archive",
+        "date": "2024-07-29",
+        "export": "ChatExport_2026-12-25",
+        "file": "messages11.html",
+        "message": "message7297"
+      }
+    },
+    {
+      "id": "taiga-trip-july",
+      "date": "2024-07-29",
+      "type": "lore",
+      "title": "Группа отправилась в тайгу",
+      "text": "После обновления сервера организована поездка в тайгу; об отправлении сообщил vinchiklenin.",
+      "source": {
+        "kind": "archive",
+        "date": "2024-07-29",
+        "export": "ChatExport_2026-12-25",
+        "file": "messages11.html",
+        "message": "message7343"
+      }
+    },
+    {
+      "id": "snow-line-completed",
+      "date": "2024-07-30",
+      "type": "lore",
+      "title": "Завершена ветка к Снежной",
+      "text": "Построена ветка на Снежную, включая две станции между ней и Летней.",
+      "source": {
+        "kind": "archive",
+        "date": "2024-07-30",
+        "export": "ChatExport_2026-12-25",
+        "file": "messages11.html",
+        "message": "message7384"
+      }
+    },
+    {
+      "id": "summer-station-houses",
+      "date": "2024-07-30",
+      "type": "lore",
+      "title": "Сданы дома Летней железнодорожной ветки",
+      "text": "Завершены все станционные дома на Летней ветке. Сдача зданий учтена отдельно от ввода путей.",
+      "source": {
+        "kind": "confirmation"
+      }
+    },
+    {
+      "id": "bamboo-farm-start",
+      "date": "2024-07-31",
+      "type": "lore",
+      "title": "Запущена ферма бамбука",
+      "text": "Ферма бамбука начала работать. В последующие дни vinchiklenin публиковал сведения о её секциях и производительности.",
+      "source": {
+        "kind": "confirmation"
+      }
+    },
+    {
+      "id": "ice-metro-experiments",
+      "date": "2024-08-01",
+      "type": "lore",
+      "title": "Начались испытания ледового метро",
+      "text": "4ELOVEK начал практические эксперименты с лодками и льдом для будущей скоростной системы.",
+      "source": {
+        "kind": "archive",
+        "date": "2024-08-01",
+        "export": "ChatExport_2026-12-25",
+        "file": "messages11.html",
+        "message": "message7586"
+      }
+    },
+    {
+      "id": "srs-stations-developed",
+      "date": "2024-08-01",
+      "type": "lore",
+      "title": "Разработаны два типа станций SRS",
+      "text": "vinchiklenin представил SRS-4-2-9 и SRS-3-1-7 с приёмом нескольких вагонеток и проходным режимом. Разработка моделей не означает их установку на всей сети.",
+      "source": {
+        "kind": "archive",
+        "date": "2024-08-01",
+        "export": "ChatExport_2026-12-25",
+        "file": "messages12.html",
+        "message": "message7862"
+      }
+    },
+    {
+      "id": "bamboo-output-measured",
+      "date": "2024-08-02",
+      "type": "lore",
+      "title": "Измерена производительность бамбуковой фермы",
+      "text": "На уже работающей с 31 июля ферме vinchiklenin измерял выход первой секции. Для половины фермы указано 9,6 единицы бамбука в минуту.",
+      "source": {
+        "kind": "archive",
+        "date": "2024-08-02",
+        "export": "ChatExport_2026-12-25",
+        "file": "messages12.html",
+        "message": "message8006"
+      }
+    },
+    {
+      "id": "diamond-pickaxes",
+      "date": "2024-08-02",
+      "type": "lore",
+      "title": "Стали доступны алмазные кирки",
+      "text": "Через торговлю жители обеспечивают алмазные кирки для дальнейшей проходки. never сообщил о возможности пользоваться ими.",
+      "source": {
+        "kind": "archive",
+        "date": "2024-08-02",
+        "export": "ChatExport_2026-12-25",
+        "file": "messages12.html",
+        "message": "message8016"
+      }
+    },
+    {
+      "id": "central-metro-outline",
+      "date": "2024-08-03",
+      "type": "lore",
+      "title": "Готов контур первого этажа метро",
+      "text": "Завершён первый контур станции. Дальнейшие работы включают расширение, отделку, соединения и выходы.",
+      "source": {
+        "kind": "archive",
+        "date": "2024-08-03",
+        "export": "ChatExport_2026-12-25",
+        "file": "messages12.html",
+        "message": "message8125"
+      }
+    },
+    {
+      "id": "oceania-station-work",
+      "date": "2024-08-16",
+      "type": "lore",
+      "title": "Продолжаются работы на Океании",
+      "text": "vinchiklenin отправился выполнять работы на уже существующей станции. Её первоначальное появление относится к периоду не позднее 13 июля.",
+      "source": {
+        "kind": "archive",
+        "date": "2024-08-16",
+        "export": "ChatExport_2026-12-25",
+        "file": "messages13.html",
+        "message": "message9226"
+      }
+    },
+    {
+      "id": "metro-map-august",
+      "date": "2024-08-17",
+      "type": "technical",
+      "title": "Опубликована схема метро",
+      "text": "В чате представлена схема метрополитена; публикацию сопроводил 4ELOVEK.",
+      "source": {
+        "kind": "archive",
+        "date": "2024-08-17",
+        "export": "ChatExport_2026-12-25",
+        "file": "messages13.html",
+        "message": "message9267"
+      }
+    },
+    {
+      "id": "vermeer-apartments-construction",
+      "date": "2024-08-19",
+      "type": "lore",
+      "title": "Строятся апартаменты Vermeer",
+      "text": "В высотке идёт активное возведение и обустройство апартаментов игроков.",
+      "source": {
+        "kind": "confirmation"
+      }
+    },
+    {
+      "id": "villager-trade-reset",
+      "date": "2024-08-21",
+      "type": "lore",
+      "title": "Сбрасываются профессии и сделки жителей",
+      "text": "never заметил потерю торгового прогресса и профессий. Проверка затронутых деревень продолжилась.",
+      "source": {
+        "kind": "archive",
+        "date": "2024-08-21",
+        "export": "ChatExport_2026-12-25",
+        "file": "messages13.html",
+        "message": "message9752"
+      }
+    },
+    {
+      "id": "central-metro-construction",
+      "date": "2024-08-21",
+      "type": "lore",
+      "title": "Строится метро Центральная",
+      "text": "Идёт строительство центральной станции метро. Её сдача состоится 8 сентября.",
+      "source": {
+        "kind": "confirmation"
+      }
+    },
+    {
+      "id": "first-end-expedition",
+      "date": "2024-08-22",
+      "type": "lore",
+      "title": "Первое путешествие в Энд",
+      "text": "Состоялась первая экспедиция сервера в Энд. 4ELOVEK организовывал подготовку; полный состав похода не перечислен.",
+      "source": {
+        "kind": "confirmation"
+      }
+    },
+    {
+      "id": "ender-dragon-defeated",
+      "date": "2024-08-23",
+      "type": "lore",
+      "title": "Подтверждена победа над драконом",
+      "text": "В ночной переписке после первого похода vinchiklenin и 4ELOVEK подтвердили победу над драконом Края. Бой занял около часа или больше.",
+      "source": {
+        "kind": "archive",
+        "date": "2024-08-23",
+        "export": "ChatExport_2026-12-25",
+        "file": "messages14.html",
+        "message": "message9889"
+      }
+    },
+    {
+      "id": "village-one-escape",
+      "date": "2024-08-27",
+      "type": "lore",
+      "title": "Жители сбежали из первой деревни",
+      "text": "В сообщении от 28 августа зафиксирован массовый побег накануне из-за незакрытой калитки.",
+      "source": {
+        "kind": "archive",
+        "date": "2024-08-28",
+        "export": "ChatExport_2026-12-25",
+        "file": "messages14.html",
+        "message": "message10108"
+      }
+    },
+    {
+      "id": "bamboo-collection-upgrade",
+      "date": "2024-08-28",
+      "type": "lore",
+      "title": "Модернизируется сбор бамбука",
+      "text": "vinchiklenin остановил ферму на переделку системы сбора. Игроков попросили временно не прогружать её в AFK.",
+      "source": {
+        "kind": "archive",
+        "date": "2024-08-28",
+        "export": "ChatExport_2026-12-25",
+        "file": "messages14.html",
+        "message": "message10013"
+      }
+    },
+    {
+      "id": "villagers-returned",
+      "date": "2024-08-28",
+      "type": "lore",
+      "title": "Сбежавшие жители возвращены",
+      "text": "4ELOVEK вернул всех сбежавших жителей первой деревни и обнаружил незакрытую калитку.",
+      "source": {
+        "kind": "archive",
+        "date": "2024-08-28",
+        "export": "ChatExport_2026-12-25",
+        "file": "messages14.html",
+        "message": "message10115"
+      }
+    },
+    {
+      "id": "village-three-construction",
+      "date": "2024-08-28",
+      "type": "lore",
+      "title": "Строится третья деревня",
+      "text": "vinchiklenin строил секционную деревню с небольшими закрытыми домами и лавками и запросил материалы и рабочие места.",
+      "source": {
+        "kind": "archive",
+        "date": "2024-08-28",
+        "export": "ChatExport_2026-12-25",
+        "file": "messages14.html",
+        "message": "message10120"
+      }
+    },
+    {
+      "id": "beregovaya-metro",
+      "date": "2024-08-29",
+      "type": "lore",
+      "title": "Построено метро до Береговой",
+      "text": "Завершён путь метро к конечной Береговая. О готовности сообщил 4ELOVEK.",
+      "source": {
+        "kind": "archive",
+        "date": "2024-08-29",
+        "export": "ChatExport_2026-12-25",
+        "file": "messages14.html",
+        "message": "message10154"
+      }
+    },
+    {
+      "id": "vermeer-floors-nearly-ready",
+      "date": "2024-08-31",
+      "type": "lore",
+      "title": "Почти достроены все этажи Vermeer",
+      "text": "Основная часть этажей высотки близка к готовности. Отделка и обустройство помещений продолжаются.",
+      "source": {
+        "kind": "confirmation"
+      }
+    },
+    {
+      "id": "old-storage-fire",
+      "date": "2024-09-07",
+      "type": "lore",
+      "title": "Сгорел старый склад",
+      "text": "Пожар от источника лавы повредил старый склад, проход к КФС/КФ и стену у сундуков. Происшествие обнаружил 4ELOVEK.",
+      "source": {
+        "kind": "archive",
+        "date": "2024-09-07",
+        "export": "ChatExport_2026-12-25",
+        "file": "messages14.html",
+        "message": "message10351"
+      }
+    },
+    {
+      "id": "storage-fireproofing",
+      "date": "2024-09-07",
+      "type": "lore",
+      "title": "У лавы убраны горючие материалы",
+      "text": "После пожара 4ELOVEK отодвинул лаву на блок и заменил доски булыжником.",
+      "source": {
+        "kind": "archive",
+        "date": "2024-09-07",
+        "export": "ChatExport_2026-12-25",
+        "file": "messages14.html",
+        "message": "message10365"
+      }
+    },
+    {
+      "id": "central-metro-named",
+      "date": "2024-09-07",
+      "type": "lore",
+      "title": "Метро получило имя Центральная",
+      "text": "После выбора названия vinchiklenin закрепил за главной станцией метро имя Центральная.",
+      "source": {
+        "kind": "archive",
+        "date": "2024-09-07",
+        "export": "ChatExport_2026-12-25",
+        "file": "messages14.html",
+        "message": "message10384"
+      }
+    },
+    {
+      "id": "metro-speed-tests",
+      "date": "2024-09-07",
+      "type": "lore",
+      "title": "Проводятся испытания скорости метро",
+      "text": "4ELOVEK испытывал трассу и проверял безопасность бортов. Результаты отдельных тестов не являются нормативом скорости всей сети.",
+      "source": {
+        "kind": "archive",
+        "date": "2024-09-07",
+        "export": "ChatExport_2026-12-25",
+        "file": "messages14.html",
+        "message": "message10450"
+      }
+    },
+    {
+      "id": "central-metro-opening",
+      "date": "2024-09-08",
+      "type": "lore",
+      "title": "Сдана станция метро Центральная",
+      "text": "Завершено строительство и состоялась сдача Центральной станции метро.",
+      "source": {
+        "kind": "confirmation"
+      }
+    },
+    {
+      "id": "minecart-unloader",
+      "date": "2024-09-10",
+      "type": "lore",
+      "title": "Сделана шина разгрузки вагонеток",
+      "text": "vinchiklenin построил механизм разгрузки вагонеток. Его скорость оценена как невысокая, но приемлемая.",
+      "source": {
+        "kind": "archive",
+        "date": "2024-09-10",
+        "export": "ChatExport_2026-12-25",
+        "file": "messages14.html",
+        "message": "message10607"
+      }
+    },
+    {
+      "id": "vermeer-opening-celebration",
+      "date": "2024-09-13",
+      "type": "lore",
+      "title": "Праздник открытия Vermeer",
+      "text": "Состоялся праздник в честь открытия общей высотки. vinchiklenin организовывал общий сбор игроков.",
+      "source": {
+        "kind": "confirmation"
+      }
+    },
+    {
+      "id": "village-three-phase-one",
+      "date": "2024-09-14",
+      "type": "lore",
+      "title": "Сдана первая очередь третьей деревни",
+      "text": "Завершена первая очередь деревни №3. Дальнейшие расширения учитываются отдельно.",
+      "source": {
+        "kind": "confirmation"
+      }
+    },
+    {
+      "id": "kfc-first-service",
+      "date": "2024-09-19",
+      "type": "lore",
+      "title": "Первая выдача из окон КиЭфСИ",
+      "text": "Состоялась первая выдача через окна КиЭфСИ — отдельный этап эксплуатации сервиса.",
+      "source": {
+        "kind": "confirmation"
+      }
+    },
+    {
+      "id": "base-map-updated",
+      "date": "2024-09-29",
+      "type": "lore",
+      "title": "Обновлена карта возле базы",
+      "text": "На карте появились названия построек и расширенная территория Вторчермета.",
+      "source": {
+        "kind": "archive",
+        "date": "2024-09-29",
+        "export": "ChatExport_2026-12-25",
+        "file": "messages15.html",
+        "message": "message10973"
+      }
+    },
+    {
+      "id": "server-outage-september",
+      "date": "2024-09-29",
+      "type": "technical",
+      "title": "Сервер отключился и вновь стал доступен",
+      "text": "Отключение отмечено в 17:33; к 18:57 сервер снова был включён. Причина не установлена.",
+      "source": {
+        "kind": "archive",
+        "date": "2024-09-29",
+        "export": "ChatExport_2026-12-25",
+        "file": "messages15.html",
+        "message": "message10981"
+      }
+    },
+    {
+      "id": "vtorchermet-expansion",
+      "date": "2024-09-29",
+      "type": "lore",
+      "title": "Расширяется остров Вторчермет",
+      "text": "Территорию расширяют и засаживают сельскохозяйственными культурами. Это этап перед полной сдачей 3 ноября.",
+      "source": {
+        "kind": "confirmation"
+      }
+    },
+    {
+      "id": "transport-building-start",
+      "date": "2024-09-29",
+      "type": "lore",
+      "title": "Началось строительство Дептранса",
+      "text": "На острове начались работы над зданием транспортного департамента.",
+      "source": {
+        "kind": "confirmation"
+      }
+    },
+    {
+      "id": "relict-birch-line",
+      "date": "2024-10-10",
+      "type": "lore",
+      "title": "Карьерная ветка дошла до Реликтового Березняка",
+      "text": "Линия продлена; Реликтовый Березняк стал новой конечной.",
+      "source": {
+        "kind": "archive",
+        "date": "2024-10-10",
+        "export": "ChatExport_2026-12-25",
+        "file": "messages15.html",
+        "message": "message11380"
+      }
+    },
+    {
+      "id": "nether-portals-connected",
+      "date": "2024-10-20",
+      "type": "lore",
+      "title": "Соединены два портала в Незере",
+      "text": "Соединены порталы главного острова и Вторчермета. Готовое соединение показал 4ELOVEK.",
+      "source": {
+        "kind": "archive",
+        "date": "2024-10-20",
+        "export": "ChatExport_2026-12-25",
+        "file": "messages15.html",
+        "message": "message11629"
+      }
+    },
+    {
+      "id": "nether-station-glazing",
+      "date": "2024-10-20",
+      "type": "lore",
+      "title": "Остеклена станция Нижнего мира",
+      "text": "4ELOVEK сделал остекление станции. Под соседними участками выявлен опасный тонкий пол, игроков предупредили не копать возле него.",
+      "source": {
+        "kind": "archive",
+        "date": "2024-10-20",
+        "export": "ChatExport_2026-12-25",
+        "file": "messages15.html",
+        "message": "message11665"
+      }
+    },
+    {
+      "id": "nether-track-closure",
+      "date": "2024-10-20",
+      "type": "lore",
+      "title": "Временно отключён незерский путь",
+      "text": "Движение ограничено на время строительства прибытия на станцию.",
+      "source": {
+        "kind": "archive",
+        "date": "2024-10-20",
+        "export": "ChatExport_2026-12-25",
+        "file": "messages15.html",
+        "message": "message11662"
+      }
+    },
+    {
+      "id": "outskirts-creeper-repairs",
+      "date": "2024-10-20",
+      "type": "lore",
+      "title": "Ремонтируется путь к Окраинной",
+      "text": "Проезд ограничен из-за ремонта повреждений от криперов.",
+      "source": {
+        "kind": "archive",
+        "date": "2024-10-20",
+        "export": "ChatExport_2026-12-25",
+        "file": "messages15.html",
+        "message": "message11662"
+      }
+    },
+    {
       "id": "vermeer-closure",
       "date": "2024-10-20",
       "type": "lore",
       "title": "Закрыто движение к Вермееру",
-      "text": "Движение на станцию Вермеер закрыто. Альтернативные пути проходят через соседние станции.",
+      "text": "Движение на станцию Вермеер остановлено. Опубликованы альтернативные маршруты через соседние станции.",
       "source": {
         "kind": "archive",
         "date": "2024-10-20",
+        "export": "ChatExport_2026-12-25",
         "file": "messages15.html",
         "message": "message11679"
+      }
+    },
+    {
+      "id": "nether-center-station",
+      "date": "2024-10-25",
+      "type": "lore",
+      "title": "Представлена станция НезерЦентр",
+      "text": "Станция оборудована проходными путями и возможностью отправления в несколько направлений. Расположение в багровом лесу обеспечивает повышенную защиту от гастов.",
+      "source": {
+        "kind": "archive",
+        "date": "2024-10-25",
+        "export": "ChatExport_2026-12-25",
+        "file": "messages16.html",
+        "message": "message11889"
+      }
+    },
+    {
+      "id": "mayakovskaya-named",
+      "date": "2024-10-27",
+      "type": "lore",
+      "title": "Станция получила имя Маяковская",
+      "text": "4ELOVEK предложил название в память о раннем маяке, построенном во время морских путешествий.",
+      "source": {
+        "kind": "archive",
+        "date": "2024-10-27",
+        "export": "ChatExport_2026-12-25",
+        "file": "messages16.html",
+        "message": "message11947"
+      }
+    },
+    {
+      "id": "mayakovskaya-lift-start",
+      "date": "2024-10-27",
+      "type": "lore",
+      "title": "На Маяковской запущен лифт",
+      "text": "Лифт введён в работу; железнодорожная станция также поддерживает проходной режим.",
+      "source": {
+        "kind": "archive",
+        "date": "2024-10-27",
+        "export": "ChatExport_2026-12-25",
+        "file": "messages16.html",
+        "message": "message11957"
+      }
+    },
+    {
+      "id": "metro-map-october",
+      "date": "2024-10-29",
+      "type": "technical",
+      "title": "Представлена новая схема метро",
+      "text": "4ELOVEK опубликовал обновлённую схему сети.",
+      "source": {
+        "kind": "archive",
+        "date": "2024-10-29",
+        "export": "ChatExport_2026-12-25",
+        "file": "messages16.html",
+        "message": "message12130"
+      }
+    },
+    {
+      "id": "crf-chicken-trading",
+      "date": "2024-10-30",
+      "type": "lore",
+      "title": "В ЦРФ началась торговля курицей",
+      "text": "В комплексе заработала торговая зона на девять мясников. О запуске сообщил vinchiklenin.",
+      "source": {
+        "kind": "archive",
+        "date": "2024-10-30",
+        "export": "ChatExport_2026-12-25",
+        "file": "messages16.html",
+        "message": "message12233"
+      }
+    },
+    {
+      "id": "village-one-traders-lost",
+      "date": "2024-11-01",
+      "type": "lore",
+      "title": "Первая деревня потеряла опытных торговцев",
+      "text": "При проверке 4ELOVEK обнаружил, что оставшиеся жители имеют первый уровень.",
+      "source": {
+        "kind": "archive",
+        "date": "2024-11-01",
+        "export": "ChatExport_2026-12-25",
+        "file": "messages16.html",
+        "message": "message12444"
+      }
+    },
+    {
+      "id": "enchanted-books-stock",
+      "date": "2024-11-03",
+      "type": "lore",
+      "title": "Пополнены запасы зачарованных книг",
+      "text": "4ELOVEK заполнил полки книгами на починку и прочность III.",
+      "source": {
+        "kind": "archive",
+        "date": "2024-11-03",
+        "export": "ChatExport_2026-12-25",
+        "file": "messages16.html",
+        "message": "message12491"
+      }
+    },
+    {
+      "id": "crf-atrium-construction",
+      "date": "2024-11-03",
+      "type": "lore",
+      "title": "Оформляется центральный атриум ЦРФ",
+      "text": "vinchiklenin показал ядро комплекса, соединяющее этажи и фермерские секции. ЦРФ продолжает строиться.",
+      "source": {
+        "kind": "archive",
+        "date": "2024-11-03",
+        "export": "ChatExport_2026-12-25",
+        "file": "messages16.html",
+        "message": "message12541"
+      }
+    },
+    {
+      "id": "vtorchermet-completed",
+      "date": "2024-11-03",
+      "type": "lore",
+      "title": "Полностью сдан Вторчермет",
+      "text": "Завершены работы по развитию острова Вторчермет, включая расширение и сельскохозяйственное освоение.",
+      "source": {
+        "kind": "confirmation"
+      }
+    },
+    {
+      "id": "transport-building-completed",
+      "date": "2024-11-03",
+      "type": "lore",
+      "title": "Сдано здание Дептранса",
+      "text": "Завершено строительство здания транспортного департамента, начатое 29 сентября.",
+      "source": {
+        "kind": "confirmation"
+      }
+    },
+    {
+      "id": "books-sorted",
+      "date": "2024-11-04",
+      "type": "lore",
+      "title": "Началась сортировка складских книг",
+      "text": "4ELOVEK приступил к сортировке книг и сообщил о переносе запасов на склад.",
+      "source": {
+        "kind": "archive",
+        "date": "2024-11-04",
+        "export": "ChatExport_2026-12-25",
+        "file": "messages16.html",
+        "message": "message12553"
+      }
+    },
+    {
+      "id": "villager-in-nether",
+      "date": "2024-11-06",
+      "type": "lore",
+      "title": "Житель оказался в Нижнем мире",
+      "text": "Игроки обнаружили жителя в Незере. Обстоятельства его появления не установлены.",
+      "source": {
+        "kind": "archive",
+        "date": "2024-11-06",
+        "export": "ChatExport_2026-12-25",
+        "file": "messages16.html",
+        "message": "message12625"
+      }
+    },
+    {
+      "id": "nether-descent-ready",
+      "date": "2024-11-06",
+      "type": "lore",
+      "title": "Готовы спуск и незерская дорога",
+      "text": "Завершены строительные работы на спуске и пути. Утром дорога ещё не эксплуатируется; ввод объявлен вечером.",
+      "source": {
+        "kind": "archive",
+        "date": "2024-11-06",
+        "export": "ChatExport_2026-12-25",
+        "file": "messages16.html",
+        "message": "message12628"
+      }
+    },
+    {
+      "id": "isengard-railway-open",
+      "date": "2024-11-06",
+      "type": "lore",
+      "title": "Открыт путь до Изенгарда",
+      "text": "Железная дорога электрифицирована и введена в эксплуатацию. Официальной сдачи самой базы Изенгард ещё нет.",
+      "source": {
+        "kind": "archive",
+        "date": "2024-11-06",
+        "export": "ChatExport_2026-12-25",
+        "file": "messages16.html",
+        "message": "message12635"
       }
     },
     {
       "id": "tickers",
       "date": "2024-11-24",
       "type": "lore",
-      "title": "В экономике появляются тикеры",
-      "text": "Департамент Финансов вводит четырёхсимвольные обозначения владельцев собственности для учёта сделок.",
+      "title": "Введены тикеры собственности",
+      "text": "Департамент финансов ввёл четырёхсимвольные коды владельцев собственности для учёта сделок. Объявление опубликовал vinchiklenin накануне вступления системы в силу.",
       "source": {
         "kind": "archive",
         "date": "2024-11-23",
+        "export": "ChatExport_2026-12-25",
         "file": "messages17.html",
         "message": "message13192"
       }
@@ -42,26 +1436,224 @@
       "id": "kariernaya-expansion",
       "date": "2024-11-24",
       "type": "lore",
-      "title": "Карьерная ветка становится длиннее",
-      "text": "Введены в эксплуатацию Подсолнечная, ОП2120 и ОП2450. На новых станциях предусмотрены проходные пути, установлены верстаки и бочки.",
+      "title": "Открыты Подсолнечная, ОП2120 и ОП2450",
+      "text": "Введены новые станции и пути Карьерной ветки. На станциях работают проходные пути, установлены верстаки и бочки.",
       "source": {
         "kind": "archive",
         "date": "2024-11-24",
+        "export": "ChatExport_2026-12-25",
         "file": "messages17.html",
         "message": "message13248"
+      }
+    },
+    {
+      "id": "relict-birch-through-tracks",
+      "date": "2024-11-26",
+      "type": "lore",
+      "title": "На Реликтовом Березняке подключают проходные пути",
+      "text": "Прибытие на станцию временно ограничено на время подключения системы.",
+      "source": {
+        "kind": "archive",
+        "date": "2024-11-26",
+        "export": "ChatExport_2026-12-25",
+        "file": "messages17.html",
+        "message": "message13302"
+      }
+    },
+    {
+      "id": "old-mansion-track-closed",
+      "date": "2024-12-01",
+      "type": "lore",
+      "title": "Выведен старый путь к особняку",
+      "text": "Незерская трасса от Керамики и Вторчермета до особняка снята с эксплуатации.",
+      "source": {
+        "kind": "archive",
+        "date": "2024-12-01",
+        "export": "ChatExport_2026-12-25",
+        "file": "messages17.html",
+        "message": "message13438"
+      }
+    },
+    {
+      "id": "nether-center-mansion-open",
+      "date": "2024-12-01",
+      "type": "lore",
+      "title": "Открыта дорога НезерЦентр — Особняк",
+      "text": "Введён новый путь Нижнего мира, заменяющий прежний маршрут к особняку.",
+      "source": {
+        "kind": "archive",
+        "date": "2024-12-01",
+        "export": "ChatExport_2026-12-25",
+        "file": "messages17.html",
+        "message": "message13440"
+      }
+    },
+    {
+      "id": "villager-professions-lost",
+      "date": "2024-12-10",
+      "type": "lore",
+      "title": "Проверены профессии жителей",
+      "text": "В деревнях обнаружены утраченные профессии и низкие уровни торговцев. В третьей деревне отсутствовали несколько важных типов специалистов.",
+      "source": {
+        "kind": "archive",
+        "date": "2024-12-10",
+        "export": "ChatExport_2026-12-25",
+        "file": "messages17.html",
+        "message": "message13655"
+      }
+    },
+    {
+      "id": "toolsmith-rescued",
+      "date": "2024-12-11",
+      "type": "lore",
+      "title": "Из моря спасён инструментальщик",
+      "text": "Жителя вернули из моря. После спасения возникла проблема с обновлением его торговли кирками.",
+      "source": {
+        "kind": "archive",
+        "date": "2024-12-11",
+        "export": "ChatExport_2026-12-25",
+        "file": "messages17.html",
+        "message": "message13745"
+      }
+    },
+    {
+      "id": "traders-leveling",
+      "date": "2024-12-11",
+      "type": "lore",
+      "title": "Восстанавливается торговля жителей",
+      "text": "Игроки занялись прокачкой торговых профессий. В отчёте 4ELOVEK указаны затраты в два стака изумрудных блоков.",
+      "source": {
+        "kind": "archive",
+        "date": "2024-12-11",
+        "export": "ChatExport_2026-12-25",
+        "file": "messages17.html",
+        "message": "message13754"
+      }
+    },
+    {
+      "id": "village-two-bed-shortage",
+      "date": "2024-12-11",
+      "type": "lore",
+      "title": "Во второй деревне не хватает кроватей",
+      "text": "После роста населения двум жителям не хватило спальных мест.",
+      "source": {
+        "kind": "archive",
+        "date": "2024-12-11",
+        "export": "ChatExport_2026-12-25",
+        "file": "messages17.html",
+        "message": "message13758"
+      }
+    },
+    {
+      "id": "mayakovskaya-lift-moved",
+      "date": "2024-12-12",
+      "type": "lore",
+      "title": "Перенесён лифт Маяковской",
+      "text": "Лифт смещён на один блок. Закрытый в 11:08 подъёмник снова заработал к 11:25.",
+      "source": {
+        "kind": "archive",
+        "date": "2024-12-12",
+        "export": "ChatExport_2026-12-25",
+        "file": "messages17.html",
+        "message": "message13815"
+      }
+    },
+    {
+      "id": "summer-metro-open",
+      "date": "2024-12-15",
+      "type": "lore",
+      "title": "Появились линия метро и станция Летняя",
+      "text": "У станции есть выход в шахты и панорамный вид на пещеру. Отделка продолжится после устройства маршрута.",
+      "source": {
+        "kind": "archive",
+        "date": "2024-12-15",
+        "export": "ChatExport_2026-12-25",
+        "file": "messages17.html",
+        "message": "message13852"
+      }
+    },
+    {
+      "id": "enchanting-library-problem",
+      "date": "2024-12-17",
+      "type": "lore",
+      "title": "В библиотеке выявлена помеха зачарованию",
+      "text": "Ковры мешали зачарованию на 30-м уровне; также обнаружено отсутствие места для лазурита.",
+      "source": {
+        "kind": "archive",
+        "date": "2024-12-17",
+        "export": "ChatExport_2026-12-25",
+        "file": "messages18.html",
+        "message": "message13929"
+      }
+    },
+    {
+      "id": "metro-tunnels-all-directions",
+      "date": "2024-12-17",
+      "type": "lore",
+      "title": "Тоннели пройдены во всех направлениях",
+      "text": "Для каждого направления метро уже есть тоннель. Полноценные пути и станции пока устроены не везде.",
+      "source": {
+        "kind": "archive",
+        "date": "2024-12-17",
+        "export": "ChatExport_2026-12-25",
+        "file": "messages18.html",
+        "message": "message13936"
       }
     },
     {
       "id": "vermeer-reopening",
       "date": "2024-12-18",
       "type": "lore",
-      "title": "Вермеер снова принимает поезда",
+      "title": "Вермеер вновь принимает поезда",
       "text": "Открыто движение на станцию Вермеер со всех направлений.",
       "source": {
         "kind": "archive",
         "date": "2024-12-18",
+        "export": "ChatExport_2026-12-25",
         "file": "messages18.html",
         "message": "message13969"
+      }
+    },
+    {
+      "id": "village-two-escape-december",
+      "date": "2024-12-18",
+      "type": "lore",
+      "title": "Новый побег жителей второй деревни",
+      "text": "Зафиксированы потери жителей и массовый побег из второй деревни, включая единственного кожевника.",
+      "source": {
+        "kind": "archive",
+        "date": "2024-12-18",
+        "export": "ChatExport_2026-12-25",
+        "file": "messages18.html",
+        "message": "message13963"
+      }
+    },
+    {
+      "id": "kariernaya-lift-unfinished",
+      "date": "2024-12-19",
+      "type": "lore",
+      "title": "Показана станция метро Карьерная",
+      "text": "Строительная часть станции показана до открытия. Движение пока невозможно из-за незавершённого лифта.",
+      "source": {
+        "kind": "archive",
+        "date": "2024-12-19",
+        "export": "ChatExport_2026-12-25",
+        "file": "messages18.html",
+        "message": "message13992"
+      }
+    },
+    {
+      "id": "mushroom-track-bridge",
+      "date": "2024-12-19",
+      "type": "lore",
+      "title": "Подготовлены путь и мост к Грибной",
+      "text": "Построены путь и мост под будущую станцию Грибная. Это завершённые элементы трассы, а не открытие всей станции.",
+      "source": {
+        "kind": "archive",
+        "date": "2024-12-19",
+        "export": "ChatExport_2026-12-25",
+        "file": "messages18.html",
+        "message": "message13994"
       }
     },
     {
@@ -69,25 +1661,123 @@
       "date": "2024-12-19",
       "type": "lore",
       "title": "Метро дошло до Карьерной",
-      "text": "Открыто движение до станции метро Карьерная.",
+      "text": "Открыто движение к Карьерной. После этого метро соединяет каждый материк.",
       "source": {
         "kind": "archive",
         "date": "2024-12-19",
+        "export": "ChatExport_2026-12-25",
         "file": "messages18.html",
         "message": "message14049"
+      }
+    },
+    {
+      "id": "vermeer-winter-update",
+      "date": "2024-12-23",
+      "type": "lore",
+      "title": "Обновлён Vermeer",
+      "text": "В высотке обновлено оформление; в переписке упоминается снеговик на крыше.",
+      "source": {
+        "kind": "archive",
+        "date": "2024-12-23",
+        "export": "ChatExport_2026-12-25",
+        "file": "messages18.html",
+        "message": "message14151"
       }
     },
     {
       "id": "funding-2025",
       "date": "2024-12-23",
       "type": "lore",
-      "title": "Финансирование организаций на 2025 год",
-      "text": "Департамент Финансов открывает приём заявок на первый квартал 2025 года. Участвовать могут некоммерческие и государственные структуры; заявки принимаются в Vermeer Building до 27 декабря включительно.",
+      "title": "Открыт приём заявок на финансирование",
+      "text": "Департамент финансов начал принимать заявки организаций на I квартал 2025 года. Приём проходит на 17-м этаже Vermeer до 27 декабря включительно.",
       "source": {
         "kind": "archive",
         "date": "2024-12-23",
+        "export": "ChatExport_2026-12-25",
         "file": "messages18.html",
         "message": "message14160"
+      }
+    },
+    {
+      "id": "wool-farm-progress",
+      "date": "2024-12-26",
+      "type": "lore",
+      "title": "Готова пятая часть фермы шерсти",
+      "text": "Зафиксирована промежуточная готовность фермы шерсти. Работы продолжаются.",
+      "source": {
+        "kind": "archive",
+        "date": "2024-12-26",
+        "export": "ChatExport_2026-12-25",
+        "file": "messages18.html",
+        "message": "message14193"
+      }
+    },
+    {
+      "id": "honeycomb-beta",
+      "date": "2024-12-27",
+      "type": "lore",
+      "title": "Запущен бета-тест фермы сот",
+      "text": "vinchiklenin объявил начало испытаний фермы сот в ЦРФ.",
+      "source": {
+        "kind": "archive",
+        "date": "2024-12-27",
+        "export": "ChatExport_2026-12-25",
+        "file": "messages18.html",
+        "message": "message14232"
+      }
+    },
+    {
+      "id": "bee-farm-built",
+      "date": "2024-12-29",
+      "type": "lore",
+      "title": "Построена ферма пчёл",
+      "text": "В ЦРФ ФРФ завершено строительство пчелиной фермы. Это сдача отдельного производства; весь комплекс ЦРФ продолжает строиться.",
+      "source": {
+        "kind": "confirmation"
+      }
+    },
+    {
+      "id": "central-fields-relocation",
+      "date": "2025-01-03",
+      "type": "lore",
+      "title": "Переносятся поля и загоны Центрального острова",
+      "text": "Сельскохозяйственные поля и загоны перемещают с Центрального острова.",
+      "source": {
+        "kind": "confirmation"
+      }
+    },
+    {
+      "id": "vins-office-open",
+      "date": "2025-01-04",
+      "type": "lore",
+      "title": "Сдан офис Vins Systems B.V.",
+      "text": "Завершено строительство офиса Vins Systems B.V. в деловом квартале.",
+      "source": {
+        "kind": "confirmation"
+      }
+    },
+    {
+      "id": "creeper-machine-upgrade",
+      "date": "2025-01-05",
+      "type": "lore",
+      "title": "Обновлён механизм с криперами",
+      "text": "vinchiklenin переделал машину и предусмотрел буфер, не позволяющий криперам огибать проход. Тип получаемого ресурса в тексте не назван.",
+      "source": {
+        "kind": "archive",
+        "date": "2025-01-05",
+        "export": "ChatExport_2026-12-25",
+        "file": "messages18.html",
+        "message": "message14469"
+      }
+    },
+    {
+      "id": "village-one-phase-two",
+      "date": "2025-01-05",
+      "type": "lore",
+      "title": "Строится вторая очередь первой деревни",
+      "text": "Начаты работы по расширению деревни №1 после сдачи её первой очереди.",
+      "source": {
+        "kind": "confirmation"
       }
     },
     {
@@ -95,12 +1785,321 @@
       "date": "2025-01-07",
       "type": "technical",
       "title": "Обновление до Minecraft 1.21.4",
-      "text": "Сервер обновлён до Minecraft 1.21.4.",
+      "text": "Сервер обновлён до версии 1.21.4.",
       "source": {
         "kind": "archive",
         "date": "2025-01-07",
+        "export": "ChatExport_2026-12-25",
         "file": "messages18.html",
         "message": "message14542"
+      }
+    },
+    {
+      "id": "central-vermeer-switches",
+      "date": "2025-01-14",
+      "type": "lore",
+      "title": "Установлены стрелки Центральная — Вермеер",
+      "text": "На перегоне появились новые стрелочные устройства.",
+      "source": {
+        "kind": "archive",
+        "date": "2025-01-14",
+        "export": "ChatExport_2026-12-25",
+        "file": "messages18.html",
+        "message": "message14650"
+      }
+    },
+    {
+      "id": "minecart-marking-start",
+      "date": "2025-01-17",
+      "type": "lore",
+      "title": "Начата подготовка маркировки вагонеток",
+      "text": "4ELOVEK приступил к подготовке маркировки и учёта вагонеточного парка.",
+      "source": {
+        "kind": "archive",
+        "date": "2025-01-17",
+        "export": "ChatExport_2026-12-25",
+        "file": "messages18.html",
+        "message": "message14695"
+      }
+    },
+    {
+      "id": "iset-hotel-open",
+      "date": "2025-01-18",
+      "type": "lore",
+      "title": "Сдана гостиница «Исеть»",
+      "text": "Гостиница «Исеть» сдана 18 января.",
+      "source": {
+        "kind": "confirmation"
+      }
+    },
+    {
+      "id": "ittc-office-open",
+      "date": "2025-01-19",
+      "type": "lore",
+      "title": "Сдан офис ITTC",
+      "text": "Завершено строительство отдельного офиса компании ITTC.",
+      "source": {
+        "kind": "confirmation"
+      }
+    },
+    {
+      "id": "vermeer-sixth-floor-repair",
+      "date": "2025-01-22",
+      "type": "lore",
+      "title": "Отремонтирован шестой этаж Vermeer",
+      "text": "Этаж закрыт в 18:16 и вновь открыт в 19:58.",
+      "source": {
+        "kind": "archive",
+        "date": "2025-01-22",
+        "export": "ChatExport_2026-12-25",
+        "file": "messages18.html",
+        "message": "message14813"
+      }
+    },
+    {
+      "id": "vermeer-smelter-paused-january",
+      "date": "2025-01-22",
+      "type": "lore",
+      "title": "Временно остановлена автопечка",
+      "text": "Во время работ в Vermeer приостановлена автоматическая печь.",
+      "source": {
+        "kind": "archive",
+        "date": "2025-01-22",
+        "export": "ChatExport_2026-12-25",
+        "file": "messages18.html",
+        "message": "message14814"
+      }
+    },
+    {
+      "id": "vermeer-upper-floors-repair",
+      "date": "2025-01-22",
+      "type": "lore",
+      "title": "Верхние этажи Vermeer закрыты на ремонт",
+      "text": "Для обновления помещений перекрыты этажи 15–18.",
+      "source": {
+        "kind": "archive",
+        "date": "2025-01-22",
+        "export": "ChatExport_2026-12-25",
+        "file": "messages18.html",
+        "message": "message14816"
+      }
+    },
+    {
+      "id": "pumpkin-traders-ready",
+      "date": "2025-01-27",
+      "type": "lore",
+      "title": "Подготовлены восемь фермеров",
+      "text": "vinchiklenin сообщил о готовых торговцах: пять из восьми покупают тыквы.",
+      "source": {
+        "kind": "archive",
+        "date": "2025-01-27",
+        "export": "ChatExport_2026-12-25",
+        "file": "messages19.html",
+        "message": "message14922"
+      }
+    },
+    {
+      "id": "isengard-exterior-ready",
+      "date": "2025-01-31",
+      "type": "lore",
+      "title": "Готовы фасад и крыша Изенгарда",
+      "text": "Завершены внешние элементы здания и начата уборка подмостков. Изенгард официально ещё не сдан.",
+      "source": {
+        "kind": "archive",
+        "date": "2025-01-31",
+        "export": "ChatExport_2026-12-25",
+        "file": "messages19.html",
+        "message": "message15304"
+      }
+    },
+    {
+      "id": "k3-construction-start",
+      "date": "2025-02-09",
+      "type": "lore",
+      "title": "Началось строительство К3",
+      "text": "Начаты работы над выставочным комплексом К3.",
+      "source": {
+        "kind": "confirmation"
+      }
+    },
+    {
+      "id": "bastion-track-ready",
+      "date": "2025-03-20",
+      "type": "lore",
+      "title": "Готов путь к бастиону",
+      "text": "Железнодорожный путь построен; работы над станциями продолжаются.",
+      "source": {
+        "kind": "archive",
+        "date": "2025-03-20",
+        "export": "ChatExport_2026-12-25",
+        "file": "messages20.html",
+        "message": "message16329"
+      }
+    },
+    {
+      "id": "bastion-terminal-built",
+      "date": "2025-03-21",
+      "type": "lore",
+      "title": "Показана конечная у бастиона",
+      "text": "Устроена конечная станция. Выход непосредственно к бастиону со спаунером ещё предстоит сделать.",
+      "source": {
+        "kind": "archive",
+        "date": "2025-03-21",
+        "export": "ChatExport_2026-12-25",
+        "file": "messages20.html",
+        "message": "message16411"
+      }
+    },
+    {
+      "id": "k3-open",
+      "date": "2025-04-29",
+      "type": "lore",
+      "title": "Сдан выставочный комплекс К3",
+      "text": "Завершено строительство комплекса. Последующие выставки — отдельные события его работы.",
+      "source": {
+        "kind": "confirmation"
+      }
+    },
+    {
+      "id": "kudrinskaya-square-update",
+      "date": "2025-04-29",
+      "type": "lore",
+      "title": "Обновлён сквер на Кудринской",
+      "text": "Завершено благоустройство делового квартала и сквера одновременно со сдачей К3.",
+      "source": {
+        "kind": "confirmation"
+      }
+    },
+    {
+      "id": "aternos-afk-ban",
+      "date": "2025-05-17",
+      "type": "technical",
+      "title": "Aternos блокирует AFK-удержание сервера",
+      "text": "4ELOVEK получил блокировку за искусственное поддержание сервера включённым. Позднее в тот же день сервер отключился.",
+      "source": {
+        "kind": "archive",
+        "date": "2025-05-17",
+        "export": "ChatExport_2026-12-25",
+        "file": "messages21.html",
+        "message": "message17889"
+      }
+    },
+    {
+      "id": "overnight-farm-output",
+      "date": "2025-05-18",
+      "type": "lore",
+      "title": "Получена крупная ночная партия ресурсов",
+      "text": "За AFK-сеанс ферма заполнила два двойных сундука, семь воронок и вагонетку. vinchiklenin переложил продукцию в шалкеры.",
+      "source": {
+        "kind": "archive",
+        "date": "2025-05-18",
+        "export": "ChatExport_2026-12-25",
+        "file": "messages21.html",
+        "message": "message17922"
+      }
+    },
+    {
+      "id": "zhuzhikovskaya-updated",
+      "date": "2025-05-20",
+      "type": "lore",
+      "title": "Обновлена Жужиковская",
+      "text": "Завершено обновление станции Жужиковская.",
+      "source": {
+        "kind": "confirmation"
+      }
+    },
+    {
+      "id": "aternos-repeat-ban",
+      "date": "2025-05-24",
+      "type": "technical",
+      "title": "Повторилась блокировка Aternos",
+      "text": "4ELOVEK снова сообщил о бане со стороны хостинга.",
+      "source": {
+        "kind": "archive",
+        "date": "2025-05-24",
+        "export": "ChatExport_2026-12-25",
+        "file": "messages22.html",
+        "message": "message17985"
+      }
+    },
+    {
+      "id": "distant-lands-closed",
+      "date": "2025-05-24",
+      "type": "lore",
+      "title": "Закрыто движение на Далёкие Земли",
+      "text": "Движение остановлено перед реконструкцией направления.",
+      "source": {
+        "kind": "archive",
+        "date": "2025-05-24",
+        "export": "ChatExport_2026-12-25",
+        "file": "messages22.html",
+        "message": "message17986"
+      }
+    },
+    {
+      "id": "cherry-station-built",
+      "date": "2025-05-24",
+      "type": "lore",
+      "title": "Построена Вишневая",
+      "text": "Завершено строительство станции Вишневая.",
+      "source": {
+        "kind": "confirmation"
+      }
+    },
+    {
+      "id": "administrative-floors-ready",
+      "date": "2025-05-28",
+      "type": "lore",
+      "title": "Готовы перекрытия административного здания",
+      "text": "Завершено строительство основных перекрытий. Это промежуточный этап, не сдача здания целиком.",
+      "source": {
+        "kind": "archive",
+        "date": "2025-05-28",
+        "export": "ChatExport_2026-12-25",
+        "file": "messages22.html",
+        "message": "message18044"
+      }
+    },
+    {
+      "id": "new-farm-june",
+      "date": "2025-06-08",
+      "type": "lore",
+      "title": "Представлена новая ферма",
+      "text": "4ELOVEK показал новую разработку и оценил производительность как нормальную. Назначение фермы в подписи не раскрыто.",
+      "source": {
+        "kind": "archive",
+        "date": "2025-06-08",
+        "export": "ChatExport_2026-12-25",
+        "file": "messages22.html",
+        "message": "message18145"
+      }
+    },
+    {
+      "id": "masons-village-losses",
+      "date": "2025-06-08",
+      "type": "lore",
+      "title": "В деревне каменщиков почти не осталось торговцев",
+      "text": "Возле первой деревни обнаружены только один прокачанный житель и один новичок. Ранее здесь закупали кварц для строительства.",
+      "source": {
+        "kind": "archive",
+        "date": "2025-06-08",
+        "export": "ChatExport_2026-12-25",
+        "file": "messages22.html",
+        "message": "message18159"
+      }
+    },
+    {
+      "id": "village-lighting-hazards",
+      "date": "2025-06-08",
+      "type": "lore",
+      "title": "Выявлены тёмные участки у деревень",
+      "text": "При проверке обнаружена недостаточная освещённость возле первой деревни и на участке второй деревни.",
+      "source": {
+        "kind": "archive",
+        "date": "2025-06-08",
+        "export": "ChatExport_2026-12-25",
+        "file": "messages22.html",
+        "message": "message18160"
       }
     },
     {
@@ -108,31 +2107,548 @@
       "date": "2025-06-10",
       "type": "lore",
       "title": "Ограничено движение с Центральной",
-      "text": "Закрыты все направления со станции Центральная, кроме пути к Вермееру.",
+      "text": "Закрыты все направления со станции Центральная, кроме пути к Вермееру. Для поездок к материкам используется метро.",
       "source": {
         "kind": "archive",
         "date": "2025-06-10",
+        "export": "ChatExport_2026-12-25",
         "file": "messages22.html",
         "message": "message18167"
+      }
+    },
+    {
+      "id": "one-monday-survival-start",
+      "date": "2025-06-12",
+      "type": "lore",
+      "title": "one_monday начал выживание",
+      "text": "one_monday начал играть в режиме выживания на сервере.",
+      "source": {
+        "kind": "confirmation"
+      }
+    },
+    {
+      "id": "first-anniversary",
+      "date": "2025-06-28",
+      "type": "lore",
+      "title": "Отпразднована первая годовщина",
+      "text": "Игроки отметили годовщину сервера. Праздник состоялся отдельно от календарной даты основания 16 июня.",
+      "source": {
+        "kind": "confirmation"
+      }
+    },
+    {
+      "id": "tropical-island",
+      "date": "2025-07-27",
+      "type": "lore",
+      "title": "Появился Тропический остров",
+      "text": "В мире появился Тропический остров.",
+      "source": {
+        "kind": "confirmation"
+      }
+    },
+    {
+      "id": "aternos-unavailable",
+      "date": "2025-08-02",
+      "type": "technical",
+      "title": "Недоступен Aternos",
+      "text": "Игроки не смогли загрузить сайт хостинга для вечернего запуска.",
+      "source": {
+        "kind": "archive",
+        "date": "2025-08-02",
+        "export": "ChatExport_2026-12-25",
+        "file": "messages22.html",
+        "message": "message18229"
+      }
+    },
+    {
+      "id": "server-channel-created",
+      "date": "2025-08-11",
+      "type": "lore",
+      "title": "Создан публичный канал сервера",
+      "text": "Открыт канал Minecraft by Утюг весны с новостями, фотографиями мира и информацией о подключении.",
+      "source": {
+        "kind": "channel",
+        "url": "https://t.me/minecraft_of_the_spring/1"
+      }
+    },
+    {
+      "id": "bkl-cherry-section",
+      "date": "2025-08-12",
+      "type": "lore",
+      "title": "Работает участок БКЛ у Вишневой",
+      "text": "К этой дате подтверждена пересадка на БКЛ у Вишневой. Действуют отдельные участки линии; полное кольцо ещё не замкнуто.",
+      "source": {
+        "kind": "channel",
+        "url": "https://t.me/minecraft_of_the_spring/15"
+      }
+    },
+    {
+      "id": "transport-map-2025",
+      "date": "2025-08-15",
+      "type": "technical",
+      "title": "Опубликована схема железных дорог и метро",
+      "text": "В публичном канале размещена общая схема транспортной сети.",
+      "source": {
+        "kind": "channel",
+        "url": "https://t.me/minecraft_of_the_spring/25"
+      }
+    },
+    {
+      "id": "cloud-vm-created",
+      "date": "2025-09-08",
+      "type": "technical",
+      "title": "Создана облачная машина Minecraft",
+      "text": "В Yandex Cloud создана виртуальная машина для сервера в зоне ru-central1-b. Дата сохранилась на архивном снимке консоли.",
+      "source": {
+        "kind": "archive",
+        "date": "2026-10-13",
+        "export": "ChatExport_2026-12-28",
+        "file": "messages.html",
+        "message": "message642"
+      }
+    },
+    {
+      "id": "server-domain",
+      "date": "2025-09-09",
+      "type": "technical",
+      "title": "Подключение переведено на домен",
+      "text": "Штатный адрес подключения — minecraft.vinchiklenin.ru. Сервер объявлен работающим в обычном режиме.",
+      "source": {
+        "kind": "channel",
+        "url": "https://t.me/minecraft_of_the_spring/32"
+      }
+    },
+    {
+      "id": "bamboo-exhibition",
+      "date": "2025-09-18",
+      "type": "lore",
+      "title": "В К3 открыта выставка о бамбуке",
+      "text": "На −1 уровне культурно-выставочного центра открыта временная выставка о роли бамбука в жизни и экономике мира.",
+      "source": {
+        "kind": "channel",
+        "url": "https://t.me/minecraft_of_the_spring/35"
+      }
+    },
+    {
+      "id": "password-login",
+      "date": "2025-09-27",
+      "type": "technical",
+      "title": "Введена регистрация по паролю",
+      "text": "Для защиты сервера включён вход по паролю. Игроков попросили пройти первичную регистрацию.",
+      "source": {
+        "kind": "channel",
+        "url": "https://t.me/minecraft_of_the_spring/36"
+      }
+    },
+    {
+      "id": "earth-stockpiled",
+      "date": "2025-10-08",
+      "type": "lore",
+      "title": "Добыто семь шалкеров земли",
+      "text": "Для застройки нулей накануне добыли семь шалкеров земли, потратив две алмазные лопаты с прочностью III. Пять шалкеров размещены на Вермеер-Центре.",
+      "source": {
+        "kind": "archive",
+        "date": "2025-10-09",
+        "export": "ChatExport_2026-12-28",
+        "file": "messages.html",
+        "message": "message33"
+      }
+    },
+    {
+      "id": "ticker-register-expanded",
+      "date": "2025-10-09",
+      "type": "lore",
+      "title": "Обновлён реестр тикеров",
+      "text": "vinchiklenin опубликовал расширенный список кодов собственности. Trickster выбрал для себя TRTR.",
+      "source": {
+        "kind": "channel",
+        "url": "https://t.me/minecraft_of_the_spring/46"
+      }
+    },
+    {
+      "id": "cooper-house-open",
+      "date": "2025-10-10",
+      "type": "lore",
+      "title": "Сдан Купер Хаус",
+      "text": "Жилой комплекс Купер Хаус (Cooper House) сдан на Новоцентральном острове.",
+      "source": {
+        "kind": "confirmation"
+      }
+    },
+    {
+      "id": "trickster-end-trip",
+      "date": "2025-10-11",
+      "type": "lore",
+      "title": "Trickster добрался до портала Энда",
+      "text": "С помощью маршрута, объяснённого 4ELOVEK, Trickster нашёл крепость и портал и приступил к добыче ресурсов.",
+      "source": {
+        "kind": "archive",
+        "date": "2025-10-11",
+        "export": "ChatExport_2026-12-28",
+        "file": "messages.html",
+        "message": "message105"
+      }
+    },
+    {
+      "id": "trickster-nether-loss",
+      "date": "2025-10-11",
+      "type": "lore",
+      "title": "Trickster потерял добычу в Незере",
+      "text": "Пиглины убили игрока у частного портала; ресурсы упали в лаву. Trickster запросил помощь в зачистке места.",
+      "source": {
+        "kind": "archive",
+        "date": "2025-10-11",
+        "export": "ChatExport_2026-12-28",
+        "file": "messages.html",
+        "message": "message149"
+      }
+    },
+    {
+      "id": "transport-map-reference",
+      "date": "2025-10-13",
+      "type": "technical",
+      "title": "Выпущена карта со справочной информацией",
+      "text": "Опубликованы схема железных дорог и метро и её версия PNG со справочными данными.",
+      "source": {
+        "kind": "channel",
+        "url": "https://t.me/minecraft_of_the_spring/59"
+      }
+    },
+    {
+      "id": "planned-server-restart",
+      "date": "2025-10-13",
+      "type": "technical",
+      "title": "Проведён перезапуск сервера",
+      "text": "vinchiklenin предупредил игроков о кратком перезапуске Minecraft.",
+      "source": {
+        "kind": "archive",
+        "date": "2025-10-13",
+        "export": "ChatExport_2026-12-28",
+        "file": "messages.html",
+        "message": "message225"
+      }
+    },
+    {
+      "id": "zombie-villagers-prepared",
+      "date": "2025-10-14",
+      "type": "lore",
+      "title": "Подготовлены зомби-жители у второй деревни",
+      "text": "Рядом с деревней размещены зомби-жители. Завершение их исцеления в этом сообщении не подтверждено.",
+      "source": {
+        "kind": "archive",
+        "date": "2025-10-14",
+        "export": "ChatExport_2026-12-28",
+        "file": "messages.html",
+        "message": "message248"
+      }
+    },
+    {
+      "id": "crf-water-entrance",
+      "date": "2025-10-14",
+      "type": "lore",
+      "title": "В ЦРФ появился въезд на лодках",
+      "text": "К комплексу устроен водный вход, позволяющий вплывать внутрь на лодках.",
+      "source": {
+        "kind": "archive",
+        "date": "2025-10-14",
+        "export": "ChatExport_2026-12-28",
+        "file": "messages.html",
+        "message": "message254"
+      }
+    },
+    {
+      "id": "vermeer-smelter-failure",
+      "date": "2025-10-15",
+      "type": "lore",
+      "title": "Сломалась автопечка Vermeer",
+      "text": "Автоматическая печь остановилась. На время ремонта использовались обычные печи в коридоре пятого этажа.",
+      "source": {
+        "kind": "archive",
+        "date": "2025-10-15",
+        "export": "ChatExport_2026-12-28",
+        "file": "messages.html",
+        "message": "message264"
+      }
+    },
+    {
+      "id": "vermeer-smelter-restored",
+      "date": "2025-10-15",
+      "type": "lore",
+      "title": "Автопечка вновь работает",
+      "text": "К 23:15 подтверждено восстановление автоматической печи.",
+      "source": {
+        "kind": "archive",
+        "date": "2025-10-15",
+        "export": "ChatExport_2026-12-28",
+        "file": "messages.html",
+        "message": "message265"
+      }
+    },
+    {
+      "id": "kariernaya-unfinished-track",
+      "date": "2025-10-16",
+      "type": "lore",
+      "title": "Новый участок Карьерной ещё не открыт",
+      "text": "Проложенный участок перед пересечением с БКЛ пока не имеет станций, поэтому движение туда не запущено.",
+      "source": {
+        "kind": "archive",
+        "date": "2025-10-16",
+        "export": "ChatExport_2026-12-28",
+        "file": "messages.html",
+        "message": "message302"
+      }
+    },
+    {
+      "id": "villager-losses-october",
+      "date": "2025-10-16",
+      "type": "lore",
+      "title": "Продолжается убыль жителей",
+      "text": "В третьей деревне отмечены новые потери, во второй отсутствует около трети жителей.",
+      "source": {
+        "kind": "archive",
+        "date": "2025-10-16",
+        "export": "ChatExport_2026-12-28",
+        "file": "messages.html",
+        "message": "message340"
+      }
+    },
+    {
+      "id": "paper-1-21-10",
+      "date": "2025-10-20",
+      "type": "technical",
+      "title": "Сервер перенесён на Paper",
+      "text": "Для повышения производительности установлено ядро Paper. Объявлена версия Minecraft 1.21.10.",
+      "source": {
+        "kind": "channel",
+        "url": "https://t.me/minecraft_of_the_spring/63"
+      }
+    },
+    {
+      "id": "vinchiklenin-nickname",
+      "date": "2025-10-30",
+      "type": "lore",
+      "title": "Mister_Kat сменил ник на vinchiklenin",
+      "text": "Игрок объявил переход со своего прежнего имени Mister_Kat на vinchiklenin.",
+      "source": {
+        "kind": "archive",
+        "date": "2025-10-30",
+        "export": "ChatExport_2026-12-28",
+        "file": "messages.html",
+        "message": "message480"
+      }
+    },
+    {
+      "id": "village-two-reconstruction",
+      "date": "2025-10-31",
+      "type": "lore",
+      "title": "Вторая деревня закрыта на реконструкцию",
+      "text": "После пожара, рейда, грозы и нашествия зомби деревня закрыта для восстановительных работ.",
+      "source": {
+        "kind": "archive",
+        "date": "2025-10-31",
+        "export": "ChatExport_2026-12-28",
+        "file": "messages.html",
+        "message": "message515"
+      }
+    },
+    {
+      "id": "zhuzhikovskaya-closure",
+      "date": "2025-11-02",
+      "type": "lore",
+      "title": "Закрыт подход к Жужиковской",
+      "text": "Движение со стороны Береговой остановлено. Для поездок доступны соседние станции и метро.",
+      "source": {
+        "kind": "archive",
+        "date": "2025-11-02",
+        "export": "ChatExport_2026-12-28",
+        "file": "messages.html",
+        "message": "message516"
+      }
+    },
+    {
+      "id": "zhuzhikovskaya-reopened",
+      "date": "2025-11-02",
+      "type": "lore",
+      "title": "Движение к Жужиковской восстановлено",
+      "text": "Подход, закрытый в 13:01, снова открыт к 13:40.",
+      "source": {
+        "kind": "archive",
+        "date": "2025-11-02",
+        "export": "ChatExport_2026-12-28",
+        "file": "messages.html",
+        "message": "message517"
+      }
+    },
+    {
+      "id": "berezhnaya-zhuzhikovskaya-restriction",
+      "date": "2025-11-02",
+      "type": "lore",
+      "title": "Ограничено движение от Вермеер-Бережной",
+      "text": "На участке к Жужиковской введено ограничение. В объявлении причиной назван пассажиропоток.",
+      "source": {
+        "kind": "archive",
+        "date": "2025-11-02",
+        "export": "ChatExport_2026-12-28",
+        "file": "messages.html",
+        "message": "message518"
+      }
+    },
+    {
+      "id": "server-pause-2025",
+      "date": "2025-11-23",
+      "type": "technical",
+      "title": "Сервер временно приостановлен",
+      "text": "Работа сервера поставлена на паузу. Возвращение к игре состоится в январе 2026 года.",
+      "source": {
+        "kind": "channel",
+        "url": "https://t.me/minecraft_of_the_spring/65"
+      }
+    },
+    {
+      "id": "version-1-21-11-january",
+      "date": "2026-01-21",
+      "type": "technical",
+      "title": "Игра возобновилась на 1.21.11",
+      "text": "Игроки вновь заходят на сервер; vinchiklenin подтвердил версию 1.21.11. Публичное объявление последует 27 января.",
+      "source": {
+        "kind": "archive",
+        "date": "2026-01-21",
+        "export": "ChatExport_2026-12-25",
+        "file": "messages23.html",
+        "message": "message19499"
+      }
+    },
+    {
+      "id": "nether-base-work-resumed",
+      "date": "2026-01-24",
+      "type": "lore",
+      "title": "Возобновлены работы на базе Незера",
+      "text": "vinchiklenin занимался незерской базой; игроки также продолжали обустройство апартаментов.",
+      "source": {
+        "kind": "archive",
+        "date": "2026-01-24",
+        "export": "ChatExport_2026-12-25",
+        "file": "messages23.html",
+        "message": "message19726"
+      }
+    },
+    {
+      "id": "server-return-january",
+      "date": "2026-01-27",
+      "type": "technical",
+      "title": "Объявлено возвращение сервера",
+      "text": "Публично подтверждена работа на 1.21.11. Игра возобновилась до этой публикации.",
+      "source": {
+        "kind": "channel",
+        "url": "https://t.me/minecraft_of_the_spring/66"
+      }
+    },
+    {
+      "id": "end-void-death",
+      "date": "2026-02-14",
+      "type": "lore",
+      "title": "Зафиксирована гибель в пустоте Энда",
+      "text": "На опубликованном vinchiklenin игровом снимке сохранён экран смерти в Энд-пустоте.",
+      "source": {
+        "kind": "archive",
+        "date": "2026-02-14",
+        "export": "ChatExport_2026-12-28",
+        "file": "messages.html",
+        "message": "message572"
+      }
+    },
+    {
+      "id": "new-players-rudnaya",
+      "date": "2026-03-09",
+      "type": "lore",
+      "title": "Новые игроки поселились за Рудной",
+      "text": "vinchiklenin сообщил о новичках и показал их территорию. Игровые ники новых участников в сообщении не перечислены.",
+      "source": {
+        "kind": "archive",
+        "date": "2026-03-09",
+        "export": "ChatExport_2026-12-28",
+        "file": "messages.html",
+        "message": "message573"
+      }
+    },
+    {
+      "id": "central-metro-new-exit",
+      "date": "2026-03-16",
+      "type": "lore",
+      "title": "Открыт новый выход метро Центральная",
+      "text": "Лифты в доме по адресу Варварка, 8 обеспечили более короткую пересадку между железной дорогой и метро.",
+      "source": {
+        "kind": "channel",
+        "url": "https://t.me/minecraft_of_the_spring/69"
+      }
+    },
+    {
+      "id": "mezhdurechye-closure",
+      "date": "2026-03-16",
+      "type": "lore",
+      "title": "Междуречье закрыто на реконструкцию",
+      "text": "Остановлено движение через станцию и перегоны к Реликтовому Березняку и Подсолнечной. Для объезда доступно метро.",
+      "source": {
+        "kind": "channel",
+        "url": "https://t.me/minecraft_of_the_spring/70"
+      }
+    },
+    {
+      "id": "mezhdurechye-metro-hall",
+      "date": "2026-03-21",
+      "type": "lore",
+      "title": "Открыт обновлённый зал метро Междуречье",
+      "text": "Зал метро вновь доступен после реконструкции — раньше возобновления движения по железной дороге.",
+      "source": {
+        "kind": "channel",
+        "url": "https://t.me/minecraft_of_the_spring/71"
+      }
+    },
+    {
+      "id": "private-fortress",
+      "date": "2026-03-22",
+      "type": "lore",
+      "title": "Построена крепость на частной территории",
+      "text": "В общем чате подтверждено появление готовой крепости. Ник строителя не установлен.",
+      "source": {
+        "kind": "archive",
+        "date": "2026-03-22",
+        "export": "ChatExport_2026-12-25",
+        "file": "messages24.html",
+        "message": "message20892"
       }
     },
     {
       "id": "mezhdurechye",
       "date": "2026-03-24",
       "type": "lore",
-      "title": "Открыто движение к обновлённому Междуречью",
-      "text": "Завершена реконструкция станции и соседних перегонов. Введены мосты для пешеходов и поездов, а также тоннель с возможностью разъезда.",
+      "title": "Открыто обновлённое Междуречье",
+      "text": "Завершена реконструкция станции и соседних перегонов. Введены пешеходно-железнодорожные мосты и тоннель с возможностью разъезда; движение открыто.",
       "source": {
         "kind": "channel",
         "url": "https://t.me/minecraft_of_the_spring/77"
       }
     },
     {
+      "id": "black-horses-tamed",
+      "date": "2026-03-29",
+      "type": "lore",
+      "title": "За Окраинной найдены чёрные лошади",
+      "text": "vinchiklenin нашёл пять лошадей разных окрасов и приступил к приручению.",
+      "source": {
+        "kind": "archive",
+        "date": "2026-03-29",
+        "export": "ChatExport_2026-12-25",
+        "file": "messages24.html",
+        "message": "message20965"
+      }
+    },
+    {
       "id": "map-v2",
       "date": "2026-04-18",
       "type": "technical",
-      "title": "Опубликована транспортная схема 2.0",
-      "text": "Выпущена транспортная схема 2.0 по состоянию на 16 апреля: добавлена трамвайная ветка, уточнены планы БКЛ и ДЖД, обновлено оформление.",
+      "title": "Выпущена транспортная схема 2.0",
+      "text": "На схему по состоянию на 16 апреля добавлена трамвайная ветка и обновлено оформление.",
       "source": {
         "kind": "channel",
         "url": "https://t.me/minecraft_of_the_spring/83"
@@ -143,80 +2659,367 @@
       "date": "2026-04-19",
       "type": "technical",
       "title": "Опубликована схема дорог Нижнего мира",
-      "text": "Опубликована схема железных дорог Нижнего мира версии 2.0 по состоянию на 16 апреля.",
+      "text": "Вышла карта незерских железных дорог версии 2.0 по состоянию на 16 апреля.",
       "source": {
         "kind": "channel",
         "url": "https://t.me/minecraft_of_the_spring/85"
       }
     },
     {
-      "id": "celina-discussion",
-      "date": "2026-04-24",
-      "type": "lore",
-      "title": "Обсуждение проекта «Целина»",
-      "text": "Предложено включить в описание «Целины» ресурсные субсидии для освоения земель за Центральным архипелагом и участие Гражданского департамента в работе над проектом.",
-      "source": {
-        "kind": "archive",
-        "date": "2026-04-24",
-        "file": "messages25.html",
-        "message": "message21030"
-      }
-    },
-    {
       "id": "naming-contest",
       "date": "2026-05-18",
       "type": "lore",
-      "title": "Конкурс названий для карты мира",
-      "text": "Управление Генплана и Департамент Транспорта предлагают игрокам придумать названия станций, местностей и территорий. Предложения принимаются через канал и чат сервера.",
+      "title": "Запущен конкурс названий",
+      "text": "Управление Генплана и Дептранс открыли сбор названий станций, территорий и географических объектов.",
       "source": {
         "kind": "channel",
         "url": "https://t.me/minecraft_of_the_spring/86"
       }
     },
     {
-      "id": "urban-principles",
-      "date": "2026-07-19",
+      "id": "moose-island-work",
+      "date": "2026-06-21",
       "type": "lore",
-      "title": "Предложены градостроительные принципы",
-      "text": "Предложены пять градостроительных принципов: реалистичная архитектура, соразмерность игроку, связь построек с игровым процессом, кубические формы и функционально обоснованный декор.",
+      "title": "Начались работы на Лосином острове",
+      "text": "В чате подтверждены начавшиеся работы по освоению острова. Отдельные объекты ещё не перечислены.",
       "source": {
         "kind": "archive",
-        "date": "2026-07-19",
+        "date": "2026-06-21",
+        "export": "ChatExport_2026-12-25",
+        "file": "messages25.html",
+        "message": "message21470"
+      }
+    },
+    {
+      "id": "horse-catalog-selection",
+      "date": "2026-07-01",
+      "type": "lore",
+      "title": "Начат подбор лошадей для конесалона",
+      "text": "4ELOVEK организовал оценку окрасов и подбор лошадей для будущих покупателей.",
+      "source": {
+        "kind": "archive",
+        "date": "2026-07-01",
+        "export": "ChatExport_2026-12-25",
+        "file": "messages25.html",
+        "message": "message21693"
+      }
+    },
+    {
+      "id": "horse-catalog-35",
+      "date": "2026-07-02",
+      "type": "lore",
+      "title": "Составляется каталог лошадей",
+      "text": "Для 35 сочетаний окрасов введена оценка зелёными, оранжевыми и красными отметками. Подбор организовал 4ELOVEK.",
+      "source": {
+        "kind": "archive",
+        "date": "2026-07-02",
+        "export": "ChatExport_2026-12-25",
+        "file": "messages25.html",
+        "message": "message21713"
+      }
+    },
+    {
+      "id": "horse-breeding-order",
+      "date": "2026-07-02",
+      "type": "lore",
+      "title": "Принят заказ на разведение лошади",
+      "text": "4ELOVEK сообщил о заказе vinchiklenin и подбирал следующую лошадь для never с учётом окраса, скорости и прыжка.",
+      "source": {
+        "kind": "archive",
+        "date": "2026-07-02",
+        "export": "ChatExport_2026-12-25",
+        "file": "messages25.html",
+        "message": "message21730"
+      }
+    },
+    {
+      "id": "crf-wiring",
+      "date": "2026-07-23",
+      "type": "lore",
+      "title": "В ЦРФ строится проводка",
+      "text": "4ELOVEK выполнял работы над проводкой комплекса.",
+      "source": {
+        "kind": "archive",
+        "date": "2026-07-23",
+        "export": "ChatExport_2026-12-25",
         "file": "messages26.html",
-        "message": "message22208"
+        "message": "message22709"
+      }
+    },
+    {
+      "id": "senate-account",
+      "date": "2026-07-25",
+      "type": "lore",
+      "title": "Представлен аккаунт Сената",
+      "text": "Для подписи внутриигровых документов представлен служебный аккаунт The_Senate. Учётные данные не публикуются.",
+      "source": {
+        "kind": "archive",
+        "date": "2026-07-25",
+        "export": "ChatExport_2026-12-25",
+        "file": "messages27.html",
+        "message": "message23022"
+      }
+    },
+    {
+      "id": "anniversary-fireworks-2026",
+      "date": "2026-07-26",
+      "type": "lore",
+      "title": "Прошёл праздник с салютом и Уложением",
+      "text": "В ночной переписке подтверждены салют и работа с Уложением во время празднования двухлетия сервера.",
+      "source": {
+        "kind": "archive",
+        "date": "2026-07-26",
+        "export": "ChatExport_2026-12-25",
+        "file": "messages27.html",
+        "message": "message23067"
+      }
+    },
+    {
+      "id": "decorative-vases-repaired",
+      "date": "2026-07-26",
+      "type": "lore",
+      "title": "Починены две вазы",
+      "text": "4ELOVEK восстановил два декоративных объекта после ночных мероприятий.",
+      "source": {
+        "kind": "archive",
+        "date": "2026-07-26",
+        "export": "ChatExport_2026-12-25",
+        "file": "messages27.html",
+        "message": "message23068"
+      }
+    },
+    {
+      "id": "crf-layout-audit",
+      "date": "2026-08-08",
+      "type": "lore",
+      "title": "Проведена ревизия ЦРФ",
+      "text": "4ELOVEK составил поэтажную схему ферм, торговых залов, складов и выходов и выявил недостающие связи. Купол не завершён, часть нижнего уровня затоплена; ЦРФ продолжает строиться.",
+      "source": {
+        "kind": "archive",
+        "date": "2026-08-08",
+        "export": "ChatExport_2026-12-25",
+        "file": "messages28.html",
+        "message": "message24363"
+      }
+    },
+    {
+      "id": "vermeer-embankment",
+      "date": "2026-08-09",
+      "type": "lore",
+      "title": "Построена набережная Vermeer",
+      "text": "Завершено строительство набережной у высотки. Дата — 9 августа 2026 года.",
+      "source": {
+        "kind": "confirmation"
+      }
+    },
+    {
+      "id": "shchorsa-station-relocation",
+      "date": "2026-08-09",
+      "type": "lore",
+      "title": "Начался перенос станции со Щорса",
+      "text": "Начат перенос к Вермееру и Вермеер-Бережной. Небольшая Вермеер-Бережная на транспортных картах не обозначена.",
+      "source": {
+        "kind": "confirmation"
+      }
+    },
+    {
+      "id": "guest-damage-report",
+      "date": "2026-08-12",
+      "type": "lore",
+      "title": "Зафиксированы повреждения после посещения гостя",
+      "text": "4ELOVEK перечислил сломанные факелы и фонарь, разлив лавы в ЦРФ, угон мула и другие игровые повреждения. Ник посетителя не установлен.",
+      "source": {
+        "kind": "archive",
+        "date": "2026-08-12",
+        "export": "ChatExport_2026-12-25",
+        "file": "messages28.html",
+        "message": "message24563"
+      }
+    },
+    {
+      "id": "vermeer-resource-shortage",
+      "date": "2026-08-12",
+      "type": "lore",
+      "title": "В высотке возник дефицит ресурсов",
+      "text": "После праздника выявлены низкие запасы книг на починку и прочность и нехватка других ресурсов.",
+      "source": {
+        "kind": "archive",
+        "date": "2026-08-12",
+        "export": "ChatExport_2026-12-25",
+        "file": "messages28.html",
+        "message": "message24607"
+      }
+    },
+    {
+      "id": "sand-fourteen-shulkers",
+      "date": "2026-08-12",
+      "type": "lore",
+      "title": "Добыто четырнадцать шалкеров песка",
+      "text": "За два похода получено четырнадцать шалкеров песка. В добыче участвовал 4ELOVEK; источник песка близок к истощению.",
+      "source": {
+        "kind": "archive",
+        "date": "2026-08-12",
+        "export": "ChatExport_2026-12-25",
+        "file": "messages28.html",
+        "message": "message24674"
+      }
+    },
+    {
+      "id": "on-demand-mode",
+      "date": "2026-10-01",
+      "type": "technical",
+      "title": "Сервер перешёл на запуск по запросу",
+      "text": "Администраторы включают сервер перед игрой и выключают после неё. О запуске нужно сообщить заранее.",
+      "source": {
+        "kind": "archive",
+        "date": "2026-10-01",
+        "export": "ChatExport_2026-12-28",
+        "file": "messages.html",
+        "message": "message593"
+      }
+    },
+    {
+      "id": "cloud-site-unavailable",
+      "date": "2026-10-08",
+      "type": "technical",
+      "title": "Утрачен доступ к облачной площадке",
+      "text": "Администрация сообщила о недоступности прежнего размещения сервера в зоне ru-central1-b. Начался вынужденный перерыв в работе.",
+      "source": {
+        "kind": "channel",
+        "url": "https://t.me/minecraft_of_the_spring/92"
       }
     },
     {
       "id": "server-pause",
       "date": "2026-10-10",
       "type": "technical",
-      "title": "Объявлена приостановка работы сервера",
-      "text": "Работа сервера временно приостановлена. Возобновление запланировано через несколько недель.",
+      "title": "Объявлена приостановка сервера",
+      "text": "Работа сервера публично приостановлена на время переноса и восстановления данных.",
       "source": {
         "kind": "channel",
         "url": "https://t.me/minecraft_of_the_spring/91"
       }
     },
     {
-      "id": "server-return",
-      "date": "2026-10-16",
+      "id": "world-data-partially-restored",
+      "date": "2026-10-12",
       "type": "technical",
-      "title": "Сервер снова доступен",
-      "text": "Восстановлены игровые данные, инвентари и статистика. Сервер работает по запросу администраторам; при первом входе нужны повторное добавление в белый список и регистрация. Версия сервера — 1.21.11.",
+      "title": "Частично восстановлены данные мира",
+      "text": "Восстановлены карта, основные данные игроков и настройки. На этом этапе ещё не восстановлены часть инвентарей, вход и конфигурации картографических плагинов.",
+      "source": {
+        "kind": "channel",
+        "url": "https://t.me/minecraft_of_the_spring/92"
+      }
+    },
+    {
+      "id": "world-backups-published",
+      "date": "2026-10-12",
+      "type": "technical",
+      "title": "Опубликованы архивы мира",
+      "text": "Размещены копии мира от 17.06.2024, 19.09.2024, 05.03.2025 и 07.10.2026. Также опубликован временный адрес информационного сайта.",
+      "source": {
+        "kind": "channel",
+        "url": "https://t.me/minecraft_of_the_spring/92"
+      }
+    },
+    {
+      "id": "cloud-deletion-scheduled",
+      "date": "2026-10-12",
+      "type": "technical",
+      "title": "Прежнее облако поставлено на удаление",
+      "text": "one_monday запланировал удаление облачного аккаунта после выгрузки данных. Это подтверждение постановки на удаление, а не свидетельство его завершения.",
+      "source": {
+        "kind": "archive",
+        "date": "2026-10-12",
+        "export": "ChatExport_2026-12-28",
+        "file": "messages.html",
+        "message": "message608"
+      }
+    },
+    {
+      "id": "physical-server-assembled",
+      "date": "2026-10-12",
+      "type": "technical",
+      "title": "Собирается физический сервер",
+      "text": "Для новой площадки подготовлен компьютер с четырёхъядерным Intel Coffee Lake, 8 ГБ RAM и SSD Netac. 4ELOVEK описал сборку и установку накопителя.",
+      "source": {
+        "kind": "archive",
+        "date": "2026-10-12",
+        "export": "ChatExport_2026-12-28",
+        "file": "messages.html",
+        "message": "message625"
+      }
+    },
+    {
+      "id": "server-location-contest",
+      "date": "2026-10-12",
+      "type": "lore",
+      "title": "Объявлен конкурс названия новой площадки",
+      "text": "Игрокам предложено придумать название месту размещения собственного компьютера сервера.",
+      "source": {
+        "kind": "archive",
+        "date": "2026-10-12",
+        "export": "ChatExport_2026-12-28",
+        "file": "messages.html",
+        "message": "message623"
+      }
+    },
+    {
+      "id": "server-return",
+      "date": "2026-10-17",
+      "type": "technical",
+      "title": "Сервер вновь доступен",
+      "text": "Восстановлены инвентари и статистика игроков. Сервер на 1.21.11 запускается администраторами по запросу; нужны повторная регистрация и добавление в белый список.",
       "source": {
         "kind": "channel",
         "url": "https://t.me/minecraft_of_the_spring/93"
       }
     },
     {
+      "id": "server-test-passed",
+      "date": "2026-10-18",
+      "type": "technical",
+      "title": "Новая площадка прошла закрытое тестирование",
+      "text": "Подтверждено успешное ЗБТ. Игрокам объяснили порядок повторной регистрации и защиты белым списком.",
+      "source": {
+        "kind": "archive",
+        "date": "2026-10-18",
+        "export": "ChatExport_2026-12-28",
+        "file": "messages.html",
+        "message": "message653"
+      }
+    },
+    {
+      "id": "kariernaya-stations-renamed",
+      "date": "2026-10-23",
+      "type": "lore",
+      "title": "Переименованы станции Карьерной линии",
+      "text": "ОП-2150 получил имя Уральская, ОП-2450 — Исетская, Равнины — Жюжмы. В старом объявлении первый пункт был записан как ОП2120.",
+      "source": {
+        "kind": "channel",
+        "url": "https://t.me/minecraft_of_the_spring/94"
+      }
+    },
+    {
       "id": "map-v2-1",
-      "date": "2026-10-22",
+      "date": "2026-10-23",
       "type": "technical",
       "title": "Транспортная схема обновлена до 2.1",
-      "text": "Опубликована схема с новым участком ДЖД, дополнительными станциями метро Карьерной линии и обновлёнными названиями станций.",
+      "text": "На карте по состоянию на 22 октября появились новый участок ДЖД, дополнительные станции Карьерной линии метро и обновлённые названия.",
       "source": {
         "kind": "channel",
         "url": "https://t.me/minecraft_of_the_spring/95"
+      }
+    },
+    {
+      "id": "transport-map-service",
+      "date": "2026-12-26",
+      "type": "technical",
+      "title": "Запущен сервис «Транспортная карта»",
+      "text": "Сервис строит маршруты, помогает планировать пересадки и рассчитывает время поездки. 4ELOVEK пригласил игроков его тестировать.",
+      "source": {
+        "kind": "channel",
+        "url": "https://t.me/minecraft_of_the_spring/97"
       }
     }
   ]

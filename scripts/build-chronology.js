@@ -15,12 +15,13 @@ function validateEvents(events) {
     assert(['lore','technical'].includes(event.type), `Invalid event type: ${event.id}`);
     for (const key of ['title','text']) assert(typeof event[key] === 'string' && event[key].trim(), `Missing ${key}: ${event.id}`);
     const source = event.source;
-    assert(source && ['archive','channel','document'].includes(source.kind), `Missing source: ${event.id}`);
+    assert(source && ['archive','channel','document','confirmation'].includes(source.kind), `Missing source: ${event.id}`);
     if (source.kind === 'archive') {
       assert(validDate(source.date) && /^messages\d*\.html$/.test(source.file) && /^message-?\d+$/.test(source.message), `Invalid archive reference: ${event.id}`);
+      if (source.export !== undefined) assert(/^ChatExport_\d{4}-\d{2}-\d{2}$/.test(source.export), `Invalid archive export: ${event.id}`);
     } else if (source.kind === 'channel') {
       assert(/^https:\/\/t\.me\/minecraft_of_the_spring\/\d+$/.test(source.url), `Invalid channel source: ${event.id}`);
-    } else {
+    } else if (source.kind === 'document') {
       assert(/^[a-z0-9/-]+\.html$/.test(source.url) && !source.url.includes('..') && source.label, `Invalid document source: ${event.id}`);
     }
     if (event.image) assert(/^[a-z-]+\.webp$/.test(event.image) && fs.existsSync(path.join(root,'docs/_assets/images/world',event.image)), `Invalid screenshot: ${event.id}`);
@@ -31,6 +32,7 @@ function renderEvent(event) {
   const source = event.source;
   let reference;
   if (source.kind === 'archive') reference = `Архив чата · ${escape(dateLabel(source.date))}`;
+  else if (source.kind === 'confirmation') reference = 'Уточнение по истории сервера';
   else reference = `<a href="${escape(source.url)}"${source.kind === 'channel' ? ' target="_blank" rel="noopener noreferrer"' : ''}>${escape(source.kind === 'channel' ? 'Канал сервера ↗' : source.label)}</a>`;
   return `<li id="${escape(event.id)}" class="chron-event ${event.type}" data-type="${event.type}" data-date="${event.date}"><article aria-labelledby="title-${event.id}">
     <div class="event-meta"><time datetime="${event.date}">${escape(dateLabel(event.date))}</time><span class="event-type">${event.type === 'technical' ? 'Техническое' : 'Лор'}</span></div>
