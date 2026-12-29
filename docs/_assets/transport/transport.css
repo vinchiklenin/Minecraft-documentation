@@ -503,10 +503,10 @@
   stroke: #0c0c0c;
   stroke-width: var(--station-stroke, 5px);
 }
-.station-hit.small-endpoint.is-start .station-selection {
+.station-hit.is-start .station-selection {
   filter: drop-shadow(0 0 3px #c8f58b99);
 }
-.station-hit.small-endpoint.is-end .station-selection {
+.station-hit.is-end .station-selection {
   filter: drop-shadow(0 0 3px #ffeb8499);
 }
 .station-letter {
