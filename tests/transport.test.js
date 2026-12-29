@@ -23,22 +23,52 @@ const network = {
   })),
 };
 
-test("the source network contains operating rail, metro and tram services only", () => {
+test("the updated scheme retains closed connections and classifies MKL as rail", () => {
   assert.equal(R.validate(network), true);
-  assert.equal(network.stations.length, 60);
+  assert.equal(network.version, "figma-2.2-2026-11-27");
+  assert.equal(network.stations.length, 78);
   assert.equal(network.lines.length, 10);
-  assert.equal(network.edges.length, 104);
-  const operating = new Set(network.stations.map((s) => s.nodeId));
-  for (const id of network.planned.nodeIds) assert(!operating.has(id));
-  assert(
-    network.lines.some(
-      (l) => l.mode === "tram" && l.stops.includes("chertanovo"),
-    ),
-  );
-  assert(
-    !network.edges.some((e) => e.id.includes("peski") && e.id.includes("alpy")),
-    "The planned BKL connection must not be invented",
-  );
+  assert.equal(network.edges.length, 128);
+  const mkl = network.lines.find((l) => l.id === "tram-purple");
+  assert.equal(mkl.mode, "rail");
+  assert.equal(mkl.name, "МКЛ");
+  assert.equal(mkl.color, "#e65199");
+  assert(network.edges.some((e) => e.id === "rail-green:okeaniya:losiny" && e.status === "superseded"));
+});
+
+test("new measured connections and the Peski interchange use supplied times", () => {
+  const edge = (id) => sourceNetwork.edges.find((e) => e.id === id);
+  for (const [id, seconds] of Object.entries({
+    "rail-red:alpy:yogo":28,"rail-red:yogo:trilesye":39,
+    "rail-red:trilesye:op-1610":38,"rail-red:op-1610:op-1930":35,
+    "rail-red:op-1930:pelikan":48,"rail-red:pelikan:peski":58,
+    "rail-green:dalekie:oazis":34,"rail-green:oazis:korallovaya":26,
+    "transfer:rail-green@peski:rail-red@peski":14,
+    "tram-purple:okrainnaya:novorudnaya":34,
+    "tram-purple:novorudnaya:ozerki":25,"tram-purple:ozerki:chertanovo":28,
+  })) assert.equal(edge(id).seconds, seconds, id);
+  assert.equal(R.findRoute(sourceNetwork, "alpy", "peski", {modes:["rail"]}).seconds, 246);
+  const route = R.findRoute(sourceNetwork, "pelikan", "trostnikovaya", {modes:["rail"]});
+  assert(route.steps.some((e) => e.id === "transfer:rail-green@peski:rail-red@peski" && e.seconds === 14));
+  const oasis = R.findRoute(sourceNetwork, "dalekie", "korallovaya", {modes:["rail"]});
+  assert.equal(oasis.seconds, 60);
+  assert.equal(oasis.rides, 2);
+});
+
+test("project and reconstruction block endpoints and intermediate travel, not adjacent metro", () => {
+  for (const station of network.stations.filter((s) => s.status !== "active")) {
+    assert.equal(R.findRoute(network, station.id, "central"), null, station.id);
+    assert.equal(R.findRoute(network, "central", station.id), null, station.id);
+    assert.equal(R.findRoute(network, station.id, station.id), null, station.id);
+  }
+  assert(R.findRoute(network, "central-metro", "keramicheskaya-metro"));
+  assert(R.findRoute(network, "central-metro", "okeaniya-metro"));
+  assert(R.findRoute(network, "okeaniya", "beregovaya"));
+  const closed = network.edges.filter((e) => e.status !== "active");
+  assert(closed.length > 0);
+  assert(closed.every((e) => Number.isInteger(e.seconds)));
+  const synthetic = { ...network, edges: network.edges.map((e) => ({ ...e, status: "project" })) };
+  assert.equal(R.findRoute(synthetic, "central", "letnyaya"), null);
 });
 
 test("travel times include both intermodal transfers and prefer faster metro", () => {
@@ -52,8 +82,8 @@ test("travel times include both intermodal transfers and prefer faster metro", (
   );
   assert.equal(R.findRoute(network, "letnyaya", "snezhnaya").seconds, 180);
   assert.equal(R.findRoute(network, "chertanovo", "novorudnaya").seconds, 120);
-  assert.equal(R.findRoute(network, "vermeer", "central").seconds, 30);
-  assert.equal(R.findRoute(network, "losiny", "keramicheskaya").seconds, 120);
+  assert.equal(R.findRoute(network, "vermeer", "central"), null);
+  assert.equal(R.findRoute(network, "losiny", "keramicheskaya"), null);
 });
 
 test("line changes within the central station have a transfer cost", () => {
@@ -76,8 +106,8 @@ test("unavailable modes, unknown stations and identical endpoints", () => {
     null,
   );
   assert.equal(R.findRoute(network, "not-a-station", "vermeer"), null);
-  assert.equal(R.findRoute(network, "vermeer", "vermeer").seconds, 0);
-  assert.deepEqual(R.findRoute(network, "vermeer", "vermeer").steps, []);
+  assert.equal(R.findRoute(network, "central", "central").seconds, 0);
+  assert.deepEqual(R.findRoute(network, "central", "central").steps, []);
 });
 
 test("editing one segment recalculates the path rather than adding a fixed correction", () => {
@@ -115,20 +145,22 @@ test("bad stored values are ignored, and zero-second transfers are safe", () => 
   const overrides = Object.fromEntries(
     network.edges.filter((e) => e.mode === "transfer").map((e) => [e.id, 0]),
   );
-  const route = R.findRoute(network, "vermeer", "snezhnaya", { overrides });
+  const route = R.findRoute(network, "central", "snezhnaya", { overrides });
   assert(route && Number.isFinite(route.seconds));
   assert(route.steps.length < network.platforms.length);
 });
 
 for (const [label, datasetNetwork] of [["baseline", network], ["measured", sourceNetwork]])
-test(`all 3600 ${label} station pairs agree with an independent all-pairs time calculation`, () => {
+test(`all ${label} station pairs agree with an independent all-pairs time calculation`, () => {
   const network = datasetNetwork;
-  const ids = network.platforms.map((p) => p.id),
+  const activePlatforms = network.platforms.filter((p) => p.status === "active"),
+    ids = activePlatforms.map((p) => p.id),
     index = new Map(ids.map((id, i) => [id, i]));
   const distances = ids.map((_, i) =>
     ids.map((__, j) => (i === j ? 0 : Infinity)),
   );
   for (const edge of network.edges) {
+    if (edge.status !== "active" || !index.has(edge.from) || !index.has(edge.to)) continue;
     const a = index.get(edge.from),
       b = index.get(edge.to);
     distances[a][b] = Math.min(distances[a][b], edge.seconds);
@@ -142,7 +174,7 @@ test(`all 3600 ${label} station pairs agree with an independent all-pairs time c
           distances[i][k] + distances[k][j],
         );
   const platforms = (station) =>
-    network.platforms
+    activePlatforms
       .filter((p) => p.station === station)
       .map((p) => index.get(p.id));
   for (const from of network.stations)
@@ -153,6 +185,10 @@ test(`all 3600 ${label} station pairs agree with an independent all-pairs time c
         ),
       );
       const route = R.findRoute(network, from.id, to.id);
+      if (!Number.isFinite(expected)) {
+        assert.equal(route, null, `${from.id} to ${to.id} must be closed`);
+        continue;
+      }
       assert(route, `${from.id} to ${to.id} should be reachable`);
       assert.equal(route.seconds, expected, `${from.id} to ${to.id}`);
       assert.equal(

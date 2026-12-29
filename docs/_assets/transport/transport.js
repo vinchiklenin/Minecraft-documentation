@@ -270,6 +270,10 @@
   function selectStation(field, id, { focus = false, fit = true } = {}) {
     const station = stations.get(id);
     if (!station) return;
+    if (!R.isActive(station)) {
+      $("#map-instruction").textContent = closureLabel(station);
+      return;
+    }
     selected[field] = id;
     inputs[field].value = stationLabel(station);
     closeAll();
@@ -295,6 +299,7 @@
     const options = network.stations
       .filter(
         (s) =>
+          !s.hidden && R.isActive(s) &&
           stationModes(s).some((m) => modes.has(m)) &&
           (!query ||
             R.normalize(
@@ -382,11 +387,18 @@
   document.addEventListener("pointerdown", (event) => {
     if (!event.target.closest(".station-field")) closeAll();
   });
+  function closureLabel(station) {
+    return `${station.name}: ${station.status === "reconstruction" ? "реконструкция" : "проект"}. Движение закрыто.`;
+  }
   for (const [id, node] of markers) {
     const station = stations.get(id);
-    node.setAttribute("aria-label", stationLabel(station));
+    node.setAttribute("aria-label", R.isActive(station) ? stationLabel(station) : closureLabel(station));
     const choose = () => {
       if (Date.now() - recentDrag < 250) return;
+      if (!R.isActive(station)) {
+        $("#map-instruction").textContent = closureLabel(station);
+        return;
+      }
       if (!stationModes(station).some((m) => modeList().includes(m))) {
         $("#map-instruction").textContent =
           "Этот вид транспорта отключён в фильтрах";
@@ -405,7 +417,7 @@
       const tooltip = $("#station-tooltip"),
         rect = node.getBoundingClientRect(),
         box = viewport.getBoundingClientRect();
-      tooltip.textContent = stationLabel(station);
+      tooltip.textContent = R.isActive(station) ? stationLabel(station) : closureLabel(station);
       tooltip.style.left = `${Math.max(8, Math.min(box.width - 240, rect.x - box.x + 12))}px`;
       tooltip.style.top = `${Math.max(45, Math.min(box.height - 80, rect.y - box.y - 25))}px`;
       tooltip.hidden = false;
@@ -639,7 +651,7 @@
   const params = new URLSearchParams(location.search);
   for (const field of ["from", "to"]) {
     const id = params.get(field);
-    if (stations.has(id)) {
+    if (stations.has(id) && R.isActive(stations.get(id)) && !stations.get(id).hidden) {
       selected[field] = id;
       inputs[field].value = stationLabel(stations.get(id));
     }

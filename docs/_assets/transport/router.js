@@ -13,6 +13,7 @@
     Number.isInteger(value) &&
     value >= (mode === "transfer" ? 0 : 1) &&
     value <= 3600;
+  const isActive = (item) => !item.status || item.status === "active";
   const normalize = (text) =>
     String(text).toLocaleLowerCase("ru").replaceAll("ё", "е").trim();
   const formatTime = (seconds) => {
@@ -23,6 +24,9 @@
       : `${remainder} с`;
   };
   function validate(network) {
+    for (const item of [...network.stations, ...network.platforms, ...network.edges])
+      if (item.status && !["active", "project", "reconstruction", "superseded"].includes(item.status))
+        throw new Error(`Неизвестный статус ${item.id}`);
     const stations = new Set(network.stations.map((s) => s.id));
     const platforms = new Set(network.platforms.map((p) => p.id));
     const lines = new Set(network.lines.map((l) => l.id));
@@ -70,7 +74,13 @@
     const allowed = new Set(modes);
     const stationById = new Map(network.stations.map((s) => [s.id, s]));
     if (!stationById.has(from) || !stationById.has(to)) return null;
-    if (from === to)
+    if (!isActive(stationById.get(from)) || !isActive(stationById.get(to))) return null;
+    const lineById = new Map(network.lines.map((l) => [l.id, l]));
+    const usable = network.platforms.filter((p) =>
+      isActive(p) && isActive(stationById.get(p.station)) &&
+      isActive(lineById.get(p.line)) && allowed.has(lineById.get(p.line).mode),
+    );
+    if (from === to && usable.some((p) => p.station === from))
       return {
         from,
         to,
@@ -80,10 +90,6 @@
         steps: [],
         platforms: [],
       };
-    const lineById = new Map(network.lines.map((l) => [l.id, l]));
-    const usable = network.platforms.filter((p) =>
-      allowed.has(lineById.get(p.line).mode),
-    );
     const usableIds = new Set(usable.map((p) => p.id));
     const starts = usable.filter((p) => p.station === from),
       ends = new Set(usable.filter((p) => p.station === to).map((p) => p.id));
@@ -92,6 +98,7 @@
     const times = sanitizeOverrides(network, overrides);
     for (const edge of network.edges) {
       if (
+        !isActive(edge) ||
         !usableIds.has(edge.from) ||
         !usableIds.has(edge.to) ||
         (edge.mode !== "transfer" && !allowed.has(edge.mode))
@@ -168,6 +175,7 @@
   }
   return {
     MODES,
+    isActive,
     normalize,
     formatTime,
     validSeconds,

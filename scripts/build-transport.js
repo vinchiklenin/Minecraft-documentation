@@ -29,6 +29,8 @@ const stations = source.stations.map(([id, name, nodeId, mode, x, y]) => {
     name,
     nodeId,
     mode,
+    status: source.stationStates?.[id] || "active",
+    hidden: source.hiddenStations?.includes(id) || false,
     x: x ?? round(box.x + box.width / 2),
     y: y ?? round(box.y + box.height / 2),
     lines: [],
@@ -43,7 +45,7 @@ for (const line of lines) {
     const station = stationById.get(id);
     if (!station) throw new Error(`Unknown station ${id}`);
     station.lines.push(line.id);
-    platforms.push({ id: `${line.id}@${id}`, station: id, line: line.id });
+    platforms.push({ id: `${line.id}@${id}`, station: id, line: line.id, status: station.status });
   }
 }
 const platformById = new Map(platforms.map((p) => [p.id, p]));
@@ -139,7 +141,7 @@ function geometryGraph(line) {
       for (const a of groups[g])
         for (const b of groups[h]) {
           const weight = distance(points[a], points[b]);
-          if (weight <= 40) {
+          if (weight <= (line.geometryJoinDistance || 40)) {
             adjacency[a].push([b, weight]);
             adjacency[b].push([a, weight]);
           }
@@ -207,7 +209,11 @@ for (const line of lines) {
       line: line.id,
       mode: line.mode,
       seconds: source.defaults[line.mode],
-      geometry: edgeGeometry(line, stationById.get(a), stationById.get(b)),
+      status: source.edgeStates?.[`${line.id}:${a}:${b}`] ||
+        [stationById.get(a), stationById.get(b)].find((s) => s.status !== "active")?.status || "active",
+      geometry: source.edgeStates?.[`${line.id}:${a}:${b}`] === "superseded"
+        ? [[stationById.get(a).x, stationById.get(a).y], [stationById.get(b).x, stationById.get(b).y]]
+        : edgeGeometry(line, stationById.get(a), stationById.get(b)),
     });
 }
 const transferPairs = new Set();
@@ -225,6 +231,7 @@ function connectPlatforms(ids) {
         from,
         to,
         mode: "transfer",
+        status: [a, b].find((s) => s.status !== "active")?.status || "active",
         seconds: source.defaults.transfer,
         geometry: [
           [a.x, a.y],
@@ -290,7 +297,7 @@ if (fs.existsSync(csvFile)) {
     edge.seconds = seconds;
     seen.add(edge.id);
   }
-  if (seen.size !== edges.length)
+  if (seen.size !== edges.length && !process.argv.includes("--sync-times"))
     throw new Error("Timing table must contain every edge exactly once");
 }
 const label = (platformId) => {
@@ -313,7 +320,7 @@ const csv =
       ].join(";"),
     ),
   ].join("\n") + "\n";
-if (!fs.existsSync(csvFile)) fs.writeFileSync(csvFile, csv);
+if (!fs.existsSync(csvFile) || process.argv.includes("--sync-times")) fs.writeFileSync(csvFile, csv);
 const network = {
   version: source.version,
   source: source.source,
@@ -376,9 +383,10 @@ function renderNode(n) {
 }
 const art = figma.nodes.map(renderNode).join("\n");
 const markers = stations
+  .filter((s) => !s.hidden)
   .map(
     (s) =>
-      `<g class="station-hit" data-station="${s.id}" tabindex="0" role="button" aria-label="${escape(s.name + " — " + { rail: "ЖД", metro: "метро", tram: "трамвай" }[s.mode])}" transform="translate(${s.x} ${s.y})"><title>${escape(s.name)}</title><circle class="station-target" r="32"/><circle class="station-selection" r="32"/><text class="station-letter" text-anchor="middle" dominant-baseline="central"></text></g>`,
+      `<g class="station-hit${s.status !== "active" ? " is-inactive" : ""}" data-station="${s.id}" tabindex="0" role="button" aria-label="${escape(s.name + " — " + { rail: "ЖД", metro: "метро", tram: "трамвай" }[s.mode])}" transform="translate(${s.x} ${s.y})"><title>${escape(s.name)}</title><circle class="station-target" r="${s.mode === "metro" || s.id.endsWith("-mkl") ? 14 : 26}"/><circle class="station-selection" r="32"/><text class="station-letter" text-anchor="middle" dominant-baseline="central"></text></g>`,
   )
   .join("\n");
 const svg = `<svg id="transport-map" viewBox="${figma.viewBox.join(" ")}" xmlns="http://www.w3.org/2000/svg" aria-label="Транспортная схема сервера" tabindex="0"><g id="map-art" aria-hidden="true">${art}</g><g id="route-overlay" aria-hidden="true"></g><g id="station-markers">${markers}</g></svg>`;

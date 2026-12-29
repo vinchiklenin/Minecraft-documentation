@@ -1,69 +1,500 @@
 {
-  "version": "figma-2.1-2026-10-22",
+  "version": "figma-2.2-2026-11-27",
   "source": "https://www.figma.com/design/GHRDtdmEhmxiXNSTAM26gx/?node-id=485-271",
-  "date": "2026-10-22",
-  "defaults": { "rail": 60, "metro": 20, "tram": 60, "transfer": 30 },
+  "date": "2026-11-27",
+  "defaults": {
+    "rail": 60,
+    "metro": 20,
+    "tram": 60,
+    "transfer": 30
+  },
   "stations": [
-    ["vermeer", "Вермеер", "485:433", "rail"],
-    ["central", "Центральная", "485:432", "rail"],
-    ["central-metro", "Вермеер / Центральная", "485:312", "metro"],
-    ["vtorchermet", "Вторчермет", "485:388", "rail"],
-    ["keramicheskaya", "Керамическая", "485:389", "rail"],
-    ["okeaniya", "Океания", "485:390", "rail"],
-    ["losiny", "Лосиный Остров", "485:391", "rail"],
-    ["beregovaya", "Береговая", "485:392", "rail"],
-    ["zhuzhikovskaya", "Жужиковская", null, "rail", 972.5, 713.5],
-    ["karier", "Карьер", "485:393", "rail"],
-    ["dalekie", "Далёкие земли", "485:394", "rail"],
-    ["korallovaya", "Коралловая", "485:395", "rail"],
-    ["gribnaya", "Грибная", "485:396", "rail"],
-    ["ukhtomskaya", "Ухтомская", "485:426", "rail"],
-    ["nagorye", "Нагорье", "485:429", "rail"],
-    ["krasnye-vody", "Красные Воды", "485:431", "rail"],
-    ["trefy", "Трефы", "485:430", "rail"],
-    ["trostnikovaya", "Тростниковая", "485:428", "rail"],
-    ["peski", "Пески", "485:386", "rail"],
-    ["mayakovskaya", "Маяковская", "485:387", "rail"],
-    ["lesotekhnicheskaya", "Лесотехническая", "485:397", "rail"],
-    ["rudnaya", "Рудная", "485:440", "rail"],
-    ["okrainnaya", "Окраинная", "485:398", "rail"],
-    ["novorudnaya", "Новорудная", "485:402", "tram"],
-    ["ozerki", "Озерки", "485:399", "tram"],
-    ["chertanovo", "Чертаново", "485:401", "tram"],
-    ["letnyaya", "Летняя", "485:356", "rail"],
-    ["ozernaya", "Озерная", "485:358", "rail"],
-    ["pyshnaya", "Пышная Тайга", "485:361", "rail"],
-    ["snezhnaya", "Снежная", "485:362", "rail"],
-    ["kariernaya", "Карьерная", "485:385", "rail"],
-    ["reliktovy", "Реликтовый Березняк", "485:384", "rail"],
-    ["mezhdurechye", "Междуречье", "485:380", "rail"],
-    ["podsolnechnaya", "Подсолнечная", "485:383", "rail"],
-    ["uralskaya", "Уральская", "485:378", "rail"],
-    ["isetskaya", "Исетская", "485:377", "rail"],
-    ["razyezd", "Разъезд", "485:379", "rail"],
-    ["zhuzhmy", "Жюжьмы", "485:436", "rail"],
-    ["vishnevaya", "Вишневая", "485:341", "rail"],
-    ["utes", "Утёс", "485:406", "rail"],
-    ["drevnegorye", "Древнегорье", "485:407", "rail"],
-    ["razlom", "Разлом", "485:408", "rail"],
-    ["provalnaya", "Провальная", "485:409", "rail"],
-    ["alpy", "Альпы", "485:410", "rail"],
-    ["keramicheskaya-metro", "Керамическая", "485:413", "metro"],
-    ["okeaniya-metro", "Океания", "485:414", "metro"],
-    ["beregovaya-metro", "Береговая", "485:415", "metro"],
-    ["zhuzhikovskaya-metro", "Жужиковская", "485:417", "metro"],
-    ["mayakovskaya-metro", "Маяковская", "485:412", "metro"],
-    ["lesotekhnicheskaya-metro", "Лесотехническая", "485:418", "metro"],
-    ["rudnaya-metro", "Рудная", "485:419", "metro"],
-    ["okrainnaya-metro", "Окраинная", "485:420", "metro"],
-    ["letnyaya-metro", "Летняя", "485:411", "metro"],
-    ["ozernaya-metro", "Озерная", "485:435", "metro"],
-    ["kariernaya-metro", "Карьерная", "485:359", "metro"],
-    ["mezhdurechye-metro", "Междуречье", "485:403", "metro"],
-    ["podsolnechnaya-metro", "Подсолнечная", "485:404", "metro"],
-    ["uralskaya-metro", "Уральская", "485:278", "metro"],
-    ["isetskaya-metro", "Исетская", "485:275", "metro"],
-    ["zhuzhmy-metro", "Жюжьмы", "485:405", "metro"]
+    [
+      "vermeer",
+      "Вермеер",
+      "485:433",
+      "rail"
+    ],
+    [
+      "central",
+      "Центральная",
+      "485:432",
+      "rail"
+    ],
+    [
+      "central-metro",
+      "Вермеер / Центральная",
+      "485:312",
+      "metro"
+    ],
+    [
+      "vtorchermet",
+      "Вторчермет",
+      "485:388",
+      "rail"
+    ],
+    [
+      "keramicheskaya",
+      "Керамическая",
+      "485:389",
+      "rail"
+    ],
+    [
+      "okeaniya",
+      "Океания",
+      "521:62",
+      "rail",
+      1031,
+      1061
+    ],
+    [
+      "losiny",
+      "Лосиный Остров",
+      null,
+      "rail",
+      860.5,
+      1082.5
+    ],
+    [
+      "beregovaya",
+      "Береговая",
+      "485:392",
+      "rail"
+    ],
+    [
+      "zhuzhikovskaya",
+      "Жужиковская",
+      "485:747",
+      "rail",
+      1273.5,
+      643.5
+    ],
+    [
+      "karier",
+      "Карьер",
+      "485:393",
+      "rail"
+    ],
+    [
+      "dalekie",
+      "Далёкие земли",
+      "485:394",
+      "rail"
+    ],
+    [
+      "korallovaya",
+      "Коралловая",
+      "485:395",
+      "rail"
+    ],
+    [
+      "gribnaya",
+      "Грибная",
+      "485:396",
+      "rail"
+    ],
+    [
+      "ukhtomskaya",
+      "Ухтомская",
+      "485:426",
+      "rail"
+    ],
+    [
+      "nagorye",
+      "Нагорье",
+      "485:429",
+      "rail"
+    ],
+    [
+      "krasnye-vody",
+      "Красные Воды",
+      "485:431",
+      "rail"
+    ],
+    [
+      "trefy",
+      "Трефы",
+      "485:430",
+      "rail"
+    ],
+    [
+      "trostnikovaya",
+      "Тростниковая",
+      "485:428",
+      "rail"
+    ],
+    [
+      "peski",
+      "Пески",
+      "485:386",
+      "rail",
+      2682.5,
+      460.5
+    ],
+    [
+      "mayakovskaya",
+      "Маяковская",
+      "485:387",
+      "rail"
+    ],
+    [
+      "lesotekhnicheskaya",
+      "Лесотехническая",
+      "485:397",
+      "rail"
+    ],
+    [
+      "rudnaya",
+      "Рудная",
+      "485:440",
+      "rail"
+    ],
+    [
+      "okrainnaya",
+      "Окраинная",
+      "521:72",
+      "rail",
+      462.5,
+      1645.5
+    ],
+    [
+      "novorudnaya",
+      "Новорудная",
+      "521:49",
+      "rail"
+    ],
+    [
+      "ozerki",
+      "Озерки",
+      "521:42",
+      "rail"
+    ],
+    [
+      "chertanovo",
+      "Чертаново",
+      "521:44",
+      "rail"
+    ],
+    [
+      "letnyaya",
+      "Летняя",
+      "485:356",
+      "rail"
+    ],
+    [
+      "ozernaya",
+      "Озерная",
+      "485:358",
+      "rail"
+    ],
+    [
+      "pyshnaya",
+      "Пышная Тайга",
+      "485:361",
+      "rail"
+    ],
+    [
+      "snezhnaya",
+      "Снежная",
+      "485:362",
+      "rail"
+    ],
+    [
+      "kariernaya",
+      "Карьерная",
+      "485:385",
+      "rail"
+    ],
+    [
+      "reliktovy",
+      "Реликтовый Березняк",
+      "485:384",
+      "rail"
+    ],
+    [
+      "mezhdurechye",
+      "Междуречье",
+      "485:380",
+      "rail"
+    ],
+    [
+      "podsolnechnaya",
+      "Подсолнечная",
+      "485:383",
+      "rail"
+    ],
+    [
+      "uralskaya",
+      "Уральская",
+      "521:64",
+      "rail",
+      1967.5,
+      1828.5
+    ],
+    [
+      "isetskaya",
+      "Исетская",
+      "485:377",
+      "rail"
+    ],
+    [
+      "razyezd",
+      "Разъезд",
+      "485:379",
+      "rail"
+    ],
+    [
+      "zhuzhmy",
+      "Жюжьмы",
+      "485:436",
+      "rail"
+    ],
+    [
+      "vishnevaya",
+      "Вишневая",
+      "485:341",
+      "rail",
+      2568.5,
+      1828.5
+    ],
+    [
+      "utes",
+      "Утёс",
+      "485:406",
+      "rail"
+    ],
+    [
+      "drevnegorye",
+      "Древнегорье",
+      "485:407",
+      "rail"
+    ],
+    [
+      "razlom",
+      "Разлом",
+      "485:408",
+      "rail"
+    ],
+    [
+      "provalnaya",
+      "Провальная",
+      "485:409",
+      "rail"
+    ],
+    [
+      "alpy",
+      "Альпы",
+      "485:410",
+      "rail"
+    ],
+    [
+      "keramicheskaya-metro",
+      "Керамическая",
+      "485:413",
+      "metro"
+    ],
+    [
+      "okeaniya-metro",
+      "Океания",
+      "485:414",
+      "metro"
+    ],
+    [
+      "beregovaya-metro",
+      "Береговая",
+      "485:415",
+      "metro"
+    ],
+    [
+      "zhuzhikovskaya-metro",
+      "Жужиковская",
+      "485:417",
+      "metro"
+    ],
+    [
+      "mayakovskaya-metro",
+      "Маяковская",
+      "485:412",
+      "metro"
+    ],
+    [
+      "lesotekhnicheskaya-metro",
+      "Лесотехническая",
+      "485:418",
+      "metro"
+    ],
+    [
+      "rudnaya-metro",
+      "Рудная",
+      "485:419",
+      "metro"
+    ],
+    [
+      "okrainnaya-metro",
+      "Окраинная",
+      "485:420",
+      "metro"
+    ],
+    [
+      "letnyaya-metro",
+      "Летняя",
+      "485:411",
+      "metro"
+    ],
+    [
+      "ozernaya-metro",
+      "Озерная",
+      "485:435",
+      "metro"
+    ],
+    [
+      "kariernaya-metro",
+      "Карьерная",
+      "485:359",
+      "metro"
+    ],
+    [
+      "mezhdurechye-metro",
+      "Междуречье",
+      "485:403",
+      "metro"
+    ],
+    [
+      "podsolnechnaya-metro",
+      "Подсолнечная",
+      "485:404",
+      "metro"
+    ],
+    [
+      "uralskaya-metro",
+      "Уральская",
+      "485:278",
+      "metro"
+    ],
+    [
+      "isetskaya-metro",
+      "Исетская",
+      "485:275",
+      "metro"
+    ],
+    [
+      "zhuzhmy-metro",
+      "Жюжьмы",
+      "485:405",
+      "metro"
+    ],
+    [
+      "oazis",
+      "Оазис",
+      "520:2",
+      "rail"
+    ],
+    [
+      "yogo",
+      "Ёго",
+      "516:449",
+      "rail"
+    ],
+    [
+      "trilesye",
+      "Трилесье",
+      "516:454",
+      "rail"
+    ],
+    [
+      "op-1610",
+      "ОП-1610",
+      "516:453",
+      "rail"
+    ],
+    [
+      "op-1930",
+      "ОП-1930",
+      "516:450",
+      "rail"
+    ],
+    [
+      "pelikan",
+      "Пеликан",
+      "516:452",
+      "rail"
+    ],
+    [
+      "mkl-op",
+      "ОП",
+      "521:47",
+      "rail"
+    ],
+    [
+      "malinki",
+      "Малинки",
+      "521:45",
+      "rail"
+    ],
+    [
+      "losiny-mkl",
+      "Лосиный Остров",
+      "521:48",
+      "rail"
+    ],
+    [
+      "okeaniya-mkl",
+      "Океания",
+      "521:62",
+      "rail",
+      1051,
+      1053
+    ],
+    [
+      "uralskaya-mkl",
+      "Уральская",
+      "521:64",
+      "rail",
+      1968.5,
+      1805.5
+    ],
+    [
+      "pyostraya",
+      "Пёстрая",
+      "521:80",
+      "rail"
+    ],
+    [
+      "okrainnaya-op",
+      "ОП",
+      "521:77",
+      "rail"
+    ],
+    [
+      "letnyaya-op-1",
+      "ОП",
+      "521:109",
+      "rail"
+    ],
+    [
+      "letnyaya-op-2",
+      "ОП",
+      "521:111",
+      "rail"
+    ],
+    [
+      "sady",
+      "Сады",
+      "521:113",
+      "rail"
+    ],
+    [
+      "sady-metro",
+      "Сады",
+      "521:84",
+      "metro"
+    ],
+    [
+      "bkl-op",
+      "ОП",
+      "521:119",
+      "rail"
+    ]
   ],
   "lines": [
     {
@@ -76,8 +507,7 @@
         "485:370",
         "485:373",
         "485:374",
-        "485:375",
-        "485:376"
+        "485:375"
       ],
       "stops": [
         "vermeer",
@@ -88,6 +518,7 @@
         "zhuzhikovskaya",
         "karier",
         "dalekie",
+        "oazis",
         "korallovaya",
         "gribnaya",
         "ukhtomskaya",
@@ -97,20 +528,34 @@
         "trostnikovaya",
         "peski"
       ],
-      "branches": [["okeaniya", "losiny"]]
+      "branches": [
+        [
+          "okeaniya",
+          "losiny"
+        ],
+        [
+          "dalekie",
+          "korallovaya"
+        ]
+      ]
     },
     {
       "id": "rail-purple",
       "name": "Окраинная",
       "mode": "rail",
       "color": "#9b51e6",
-      "geometry": ["485:369"],
+      "geometry": [
+        "485:369",
+        "521:74"
+      ],
       "stops": [
         "central",
         "mayakovskaya",
         "lesotekhnicheskaya",
         "rudnaya",
-        "okrainnaya"
+        "okrainnaya",
+        "pyostraya",
+        "okrainnaya-op"
       ]
     },
     {
@@ -118,15 +563,29 @@
       "name": "Летняя",
       "mode": "rail",
       "color": "#43b4ff",
-      "geometry": ["485:308"],
-      "stops": ["central", "letnyaya", "ozernaya", "pyshnaya", "snezhnaya"]
+      "geometry": [
+        "485:308",
+        "521:107"
+      ],
+      "stops": [
+        "central",
+        "letnyaya",
+        "ozernaya",
+        "pyshnaya",
+        "snezhnaya",
+        "letnyaya-op-1",
+        "letnyaya-op-2",
+        "sady"
+      ]
     },
     {
       "id": "rail-orange",
       "name": "Карьерная",
       "mode": "rail",
       "color": "#fd8851",
-      "geometry": ["485:351"],
+      "geometry": [
+        "485:351"
+      ],
       "stops": [
         "central",
         "kariernaya",
@@ -145,30 +604,63 @@
       "name": "БКЛ",
       "mode": "rail",
       "color": "#ff3e3e",
-      "geometry": ["485:306"],
+      "geometry": [
+        "485:306",
+        "516:448",
+        "521:117"
+      ],
       "stops": [
         "vishnevaya",
         "utes",
         "drevnegorye",
         "razlom",
         "provalnaya",
-        "alpy"
+        "alpy",
+        "yogo",
+        "trilesye",
+        "op-1610",
+        "op-1930",
+        "pelikan",
+        "peski"
+      ],
+      "branches": [
+        [
+          "vishnevaya",
+          "bkl-op"
+        ]
       ]
     },
     {
       "id": "tram-purple",
-      "name": "Окраинная — Чертаново",
-      "mode": "tram",
-      "color": "#9b51e6",
-      "geometry": ["485:381"],
-      "stops": ["okrainnaya", "novorudnaya", "ozerki", "chertanovo"]
+      "name": "МКЛ",
+      "mode": "rail",
+      "color": "#e65199",
+      "geometry": [
+        "521:40",
+        "521:41",
+        "521:60"
+      ],
+      "stops": [
+        "okrainnaya",
+        "novorudnaya",
+        "ozerki",
+        "chertanovo",
+        "mkl-op",
+        "malinki",
+        "losiny-mkl",
+        "okeaniya-mkl",
+        "uralskaya-mkl"
+      ],
+      "geometryJoinDistance": 60
     },
     {
       "id": "metro-green",
       "name": "Далёкие земли",
       "mode": "metro",
       "color": "#42c285",
-      "geometry": ["485:364"],
+      "geometry": [
+        "485:364"
+      ],
       "stops": [
         "central-metro",
         "keramicheskaya-metro",
@@ -182,7 +674,9 @@
       "name": "Окраинная",
       "mode": "metro",
       "color": "#9b51e6",
-      "geometry": ["485:367"],
+      "geometry": [
+        "485:367"
+      ],
       "stops": [
         "central-metro",
         "mayakovskaya-metro",
@@ -196,15 +690,26 @@
       "name": "Летняя",
       "mode": "metro",
       "color": "#43b4ff",
-      "geometry": ["485:292"],
-      "stops": ["central-metro", "letnyaya-metro", "ozernaya-metro"]
+      "geometry": [
+        "485:292",
+        "521:88"
+      ],
+      "stops": [
+        "central-metro",
+        "letnyaya-metro",
+        "ozernaya-metro",
+        "sady-metro"
+      ]
     },
     {
       "id": "metro-orange",
       "name": "Карьерная",
       "mode": "metro",
       "color": "#fd8851",
-      "geometry": ["485:346", "485:272"],
+      "geometry": [
+        "485:346",
+        "485:272"
+      ],
       "stops": [
         "central-metro",
         "kariernaya-metro",
@@ -217,39 +722,138 @@
     }
   ],
   "transferGroups": [
-    ["vermeer", "central", "central-metro"],
-    ["okrainnaya", "okrainnaya-metro"],
-    ["mayakovskaya", "mayakovskaya-metro"],
-    ["lesotekhnicheskaya", "lesotekhnicheskaya-metro"],
-    ["rudnaya", "rudnaya-metro"],
-    ["keramicheskaya", "keramicheskaya-metro"],
-    ["okeaniya", "okeaniya-metro"],
-    ["beregovaya", "beregovaya-metro"],
-    ["zhuzhikovskaya", "zhuzhikovskaya-metro"],
-    ["letnyaya", "letnyaya-metro"],
-    ["ozernaya", "ozernaya-metro"],
-    ["kariernaya", "kariernaya-metro"],
-    ["mezhdurechye", "mezhdurechye-metro"],
-    ["podsolnechnaya", "podsolnechnaya-metro"],
-    ["uralskaya", "uralskaya-metro"],
-    ["isetskaya", "isetskaya-metro"],
-    ["zhuzhmy", "zhuzhmy-metro"]
+    [
+      "vermeer",
+      "central",
+      "central-metro"
+    ],
+    [
+      "okrainnaya",
+      "okrainnaya-metro"
+    ],
+    [
+      "mayakovskaya",
+      "mayakovskaya-metro"
+    ],
+    [
+      "lesotekhnicheskaya",
+      "lesotekhnicheskaya-metro"
+    ],
+    [
+      "rudnaya",
+      "rudnaya-metro"
+    ],
+    [
+      "keramicheskaya",
+      "keramicheskaya-metro"
+    ],
+    [
+      "okeaniya",
+      "okeaniya-metro"
+    ],
+    [
+      "beregovaya",
+      "beregovaya-metro"
+    ],
+    [
+      "zhuzhikovskaya",
+      "zhuzhikovskaya-metro"
+    ],
+    [
+      "letnyaya",
+      "letnyaya-metro"
+    ],
+    [
+      "ozernaya",
+      "ozernaya-metro"
+    ],
+    [
+      "kariernaya",
+      "kariernaya-metro"
+    ],
+    [
+      "mezhdurechye",
+      "mezhdurechye-metro"
+    ],
+    [
+      "podsolnechnaya",
+      "podsolnechnaya-metro"
+    ],
+    [
+      "uralskaya",
+      "uralskaya-metro"
+    ],
+    [
+      "isetskaya",
+      "isetskaya-metro"
+    ],
+    [
+      "zhuzhmy",
+      "zhuzhmy-metro"
+    ],
+    [
+      "sady",
+      "sady-metro"
+    ],
+    [
+      "okeaniya",
+      "okeaniya-mkl"
+    ],
+    [
+      "uralskaya",
+      "uralskaya-mkl"
+    ]
   ],
   "planned": {
     "nodeIds": [
-      "485:371",
-      "485:421",
-      "485:422",
-      "485:423",
-      "485:424",
-      "485:425"
+      "521:47",
+      "521:45",
+      "521:48",
+      "521:62",
+      "521:64",
+      "521:80",
+      "521:77",
+      "521:109",
+      "521:111",
+      "521:113",
+      "521:84",
+      "521:119"
     ],
-    "note": "Северо-восточный участок БКЛ показан как проектируемый; в расчёте не участвует."
+    "note": "Тёмные продолжения — проект. ЖД-участок Вермеер — Вторчермет — Керамическая — Океания закрыт на реконструкцию. Закрытые перегоны и пересадки сохраняют время, но не участвуют в маршрутах."
   },
   "notes": [
-    "Все действующие перегоны считаются двусторонними. Ожидание транспорта не включено.",
-    "Время всех 104 перегонов и пересадок заполнено по предоставленному файлу «время.txt».",
-    "Центральный блок на схеме подписан «Вермеер / Центральная». В выборе разделены ЖД-станции Вермеер и Центральная и общий узел метро.",
-    "При смене линии учитывается время пересадки из таблицы. Пересечение линий само по себе пересадкой не считается."
-  ]
+    "Действующие перегоны считаются двусторонними. Ожидание транспорта не включено.",
+    "Время ранее существовавших перегонов и пересадок сохранено. Время новых действующих участков БКЛ, Оазиса и пересадки в Песках заполнено по предоставленным значениям.",
+    "Для новых проектируемых участков пока используются базовые времена: ЖД — 60 секунд, метро — 20 секунд, пересадка — 30 секунд.",
+    "Центральный блок на схеме подписан «Вермеер / Центральная». ЖД-станция Вермеер закрыта на реконструкцию; Центральная и метро работают.",
+    "При смене линии учитывается время пересадки. Пересечение линий само по себе пересадкой не считается.",
+    "Внутренний идентификатор МКЛ tram-purple сохранён для совместимости с прежней таблицей; тип линии — ЖД.",
+    "Прежние перегоны Океания — Лосиный Остров и Далёкие земли — Коралловая сохранены со статусом superseded; движение по ним не рассчитывается."
+  ],
+  "stationStates": {
+    "vermeer": "reconstruction",
+    "vtorchermet": "reconstruction",
+    "keramicheskaya": "reconstruction",
+    "mkl-op": "project",
+    "malinki": "project",
+    "losiny-mkl": "project",
+    "okeaniya-mkl": "project",
+    "uralskaya-mkl": "project",
+    "pyostraya": "project",
+    "okrainnaya-op": "project",
+    "letnyaya-op-1": "project",
+    "letnyaya-op-2": "project",
+    "sady": "project",
+    "sady-metro": "project",
+    "bkl-op": "project",
+    "losiny": "superseded"
+  },
+  "hiddenStations": [
+    "losiny"
+  ],
+  "edgeStates": {
+    "rail-green:keramicheskaya:okeaniya": "reconstruction",
+    "rail-green:okeaniya:losiny": "superseded",
+    "rail-green:dalekie:korallovaya": "superseded"
+  }
 }
