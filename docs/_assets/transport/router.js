@@ -76,9 +76,11 @@
     if (!stationById.has(from) || !stationById.has(to)) return null;
     if (!isActive(stationById.get(from)) || !isActive(stationById.get(to))) return null;
     const lineById = new Map(network.lines.map((l) => [l.id, l]));
+    // Mode filters apply to rides. Keep active platforms so passengers can
+    // walk through an interchange even when that platform's mode is disabled.
     const usable = network.platforms.filter((p) =>
       isActive(p) && isActive(stationById.get(p.station)) &&
-      isActive(lineById.get(p.line)) && allowed.has(lineById.get(p.line).mode),
+      isActive(lineById.get(p.line)),
     );
     if (from === to && usable.some((p) => p.station === from))
       return {

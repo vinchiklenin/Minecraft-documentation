@@ -419,10 +419,12 @@ const markers = stations
   .filter((s) => !s.hidden)
   .map((s) => {
     const a = s.symbol, selectionStroke = 2, inset = selectionStroke / 2;
+    const scale = Math.min(a.width, a.height) < 35 && (s.mode === "metro" || s.lines.includes("tram-purple")) ? 1.4 : 1;
     const m = [...a.matrix]; m[4] -= s.x; m[5] -= s.y;
     const cx = m[0] * a.width / 2 + m[2] * a.height / 2 + m[4];
     const cy = m[1] * a.width / 2 + m[3] * a.height / 2 + m[5];
-    return `<g class="station-hit${s.status !== "active" ? " is-inactive" : ""}" data-station="${s.id}" tabindex="0" role="button" aria-label="${escape(s.name + " — " + { rail: "ЖД", metro: "метро", tram: "трамвай" }[s.mode])}" transform="translate(${s.x} ${s.y})"><title>${escape(s.name)}</title><circle class="station-target" r="${s.mode === "metro" || s.id.endsWith("-mkl") ? 14 : 26}"/><rect class="station-selection" transform="matrix(${m.join(" ")})" x="${inset}" y="${inset}" width="${a.width - selectionStroke}" height="${a.height - selectionStroke}" rx="${Math.max(0, a.radius - inset)}" style="--station-stroke:${selectionStroke}px"/><text class="station-letter" x="${cx}" y="${cy}" style="font-size:${Math.min(a.width, a.height) * 0.48}px" text-anchor="middle" dominant-baseline="central"></text></g>`;
+    const selectionTransform = `matrix(${m.join(" ")}) translate(${a.width / 2} ${a.height / 2}) scale(${scale}) translate(${-a.width / 2} ${-a.height / 2})`;
+    return `<g class="station-hit${scale > 1 ? " small-endpoint" : ""}${s.status !== "active" ? " is-inactive" : ""}" data-station="${s.id}" tabindex="0" role="button" aria-label="${escape(s.name + " — " + { rail: "ЖД", metro: "метро", tram: "трамвай" }[s.mode])}" transform="translate(${s.x} ${s.y})"><title>${escape(s.name)}</title><circle class="station-target" r="${s.mode === "metro" || s.id.endsWith("-mkl") ? 14 : 26}"/><rect class="station-selection" transform="${selectionTransform}" x="${inset}" y="${inset}" width="${a.width - selectionStroke}" height="${a.height - selectionStroke}" rx="${Math.max(0, a.radius - inset)}" style="--station-stroke:${selectionStroke}px"/><text class="station-letter" x="${cx}" y="${cy}" style="font-size:${Math.min(a.width, a.height) * 0.48 * scale}px" text-anchor="middle" dominant-baseline="central"></text></g>`;
   })
   .join("\n");
 const svg = `<svg id="transport-map" viewBox="${figma.viewBox.join(" ")}" xmlns="http://www.w3.org/2000/svg" aria-label="Транспортная схема сервера" tabindex="0"><g id="map-art" aria-hidden="true">${art}</g><g id="route-overlay" aria-hidden="true"></g><g id="station-markers">${markers}</g></svg>`;

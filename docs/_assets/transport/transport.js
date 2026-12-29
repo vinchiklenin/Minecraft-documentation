@@ -32,7 +32,7 @@
     network;
   try {
     const response = await fetch(
-      new URL("../_assets/transport/network.json?v=2.2.1", document.baseURI),
+      new URL("../_assets/transport/network.json?v=2.2.2", document.baseURI),
       { cache: "no-cache" },
     );
     if (!response.ok) throw new Error(`HTTP ${response.status}`);
@@ -284,8 +284,7 @@
     calculate(fit);
   }
   function showOptions(field) {
-    const query = R.normalize(inputs[field].value),
-      modes = new Set(modeList());
+    const query = R.normalize(inputs[field].value);
     const rank = (station) => {
       const name = R.normalize(station.name);
       return !query || name === query
@@ -300,7 +299,6 @@
       .filter(
         (s) =>
           !s.hidden && R.isActive(s) &&
-          stationModes(s).some((m) => modes.has(m)) &&
           (!query ||
             R.normalize(
               stationLabel(s) +
@@ -397,11 +395,6 @@
       if (Date.now() - recentDrag < 250) return;
       if (!R.isActive(station)) {
         $("#map-instruction").textContent = closureLabel(station);
-        return;
-      }
-      if (!stationModes(station).some((m) => modeList().includes(m))) {
-        $("#map-instruction").textContent =
-          "Этот вид транспорта отключён в фильтрах";
         return;
       }
       selectStation(activeField, id);

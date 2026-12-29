@@ -119,6 +119,24 @@ test("line changes within the central station have a transfer cost", () => {
   assert.equal(route.steps[1].seconds, 30);
 });
 
+test("mode filters exclude rides but preserve walking transfers from and to other modes", () => {
+  const metro = R.findRoute(network, "kariernaya", "zhuzhmy", { modes: ["metro"] });
+  assert(metro);
+  assert.equal(metro.seconds, 160);
+  assert.equal(metro.steps[0].mode, "transfer");
+  assert.equal(metro.steps.at(-1).mode, "transfer");
+  assert(metro.steps.every((e) => ["transfer", "metro"].includes(e.mode)));
+  const rail = R.findRoute(network, "kariernaya-metro", "zhuzhmy-metro", { modes: ["rail"] });
+  assert(rail);
+  assert.equal(rail.seconds, 480);
+  assert(rail.steps.every((e) => ["transfer", "rail"].includes(e.mode)));
+  assert.equal(R.findRoute(network, "karier", "zhuzhmy", { modes: ["metro"] }), null);
+  assert.equal(R.findRoute(network, "chertanovo", "okrainnaya", { modes: ["metro"] }), null);
+  assert.equal(R.findRoute(network, "keramicheskaya", "zhuzhmy", { modes: ["metro"] }), null);
+  const reverse = R.findRoute(network, "zhuzhmy", "kariernaya", { modes: ["metro"] });
+  assert.equal(reverse.seconds, metro.seconds);
+});
+
 test("unavailable modes, unknown stations and identical endpoints", () => {
   assert.equal(
     R.findRoute(network, "chertanovo", "vermeer", { modes: ["rail", "metro"] }),
