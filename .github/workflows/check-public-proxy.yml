@@ -1,0 +1,28 @@
+name: Check public nginx delivery
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    steps:
+      - name: Download complete documents from an independent network
+        shell: bash
+        run: |
+          set +e
+          origin=https://vinchiklenin.ru/Minecraft-documentation/ru/history.html
+          public=https://minecraft.vinchiklenin.ru/info/ru/history.html
+          curl --ipv4 --fail --silent --show-error --max-time 20 --output origin.html --write-out 'origin status=%{http_code} bytes=%{size_download} seconds=%{time_total}\n' "$origin"
+          origin_exit=$?
+          curl --ipv4 --fail --silent --show-error --max-time 20 --output public.html --write-out 'public status=%{http_code} bytes=%{size_download} seconds=%{time_total}\n' "$public"
+          public_exit=$?
+          printf 'curl exit codes: origin=%s public=%s\n' "$origin_exit" "$public_exit"
+          if [ -f origin.html ]; then sha256sum origin.html; fi
+          if [ -f public.html ]; then sha256sum public.html; fi
+          if [ "$origin_exit" -ne 0 ] || [ "$public_exit" -ne 0 ]; then exit 1; fi
+          cmp origin.html public.html
