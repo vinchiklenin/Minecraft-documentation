@@ -2,6 +2,11 @@ name: Check public nginx delivery
 
 on:
   workflow_dispatch:
+    inputs:
+      diagnostic_url:
+        description: Optional public diagnostic endpoint
+        required: false
+        type: string
 
 permissions:
   contents: read
@@ -26,3 +31,18 @@ jobs:
           if [ -f public.html ]; then sha256sum public.html; fi
           if [ "$origin_exit" -ne 0 ] || [ "$public_exit" -ne 0 ]; then exit 1; fi
           cmp origin.html public.html
+      - name: Inspect an optional external diagnostic endpoint
+        if: inputs.diagnostic_url != ''
+        env:
+          DIAGNOSTIC_URL: ${{ inputs.diagnostic_url }}
+        shell: bash
+        run: |
+          curl --ipv4 --silent --show-error --max-time 45 --output diagnostic.txt --write-out 'diagnostic status=%{http_code} bytes=%{size_download} seconds=%{time_total}\n' "$DIAGNOSTIC_URL"
+          python3 - <<'PY'
+          import json, pathlib
+          text = pathlib.Path('diagnostic.txt').read_text()
+          try:
+              print(json.dumps(json.loads(text), ensure_ascii=True))
+          except ValueError:
+              print('Diagnostic response is not JSON; body omitted.')
+          PY
