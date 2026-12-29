@@ -14,6 +14,29 @@ test("route corners remain rounded after collinear sampling and in reverse", () 
   assert.equal(linePath([[0,0],[40,0],[40,40]]), "M 0 0 L 40 0 L 40 40");
 });
 const sourceNetwork = require("../docs/_assets/transport/network.json");
+test("route geometry follows the authored 90-unit green bend rather than a sharp Figma vertex", () => {
+  const edge = sourceNetwork.edges.find((e) => e.id === "rail-green:beregovaya:zhuzhikovskaya");
+  const distanceFromRawCorner = Math.min(...edge.geometry.map(([x, y]) => Math.hypot(x - 1031, y - 643.5)));
+  assert(distanceFromRawCorner > 36 && distanceFromRawCorner < 39);
+  const orange = sourceNetwork.edges.find((e) => e.id === "metro-orange:uralskaya-metro:isetskaya-metro");
+  assert(orange.geometry.every(([x, y]) => x > 1900 && y > 1800), "Reversed SVG exports must keep their actual placement");
+});
+
+test("station symbols retain original sizes, rotated interchange shapes and central circles", () => {
+  const symbol = (id) => sourceNetwork.stations.find((s) => s.id === id).symbol;
+  assert.equal(symbol("okrainnaya").width, 76);
+  assert.equal(symbol("okrainnaya").height, 53);
+  assert(Math.abs(symbol("okrainnaya").matrix[0] + Math.SQRT1_2) < 0.00001);
+  assert.equal(symbol("central").radius, 56.5);
+  assert.equal(symbol("central").width, 113);
+  assert.equal(symbol("chertanovo").width, 27);
+  assert.equal(symbol("zhuzhikovskaya").width, 53);
+  for (const station of sourceNetwork.stations) {
+    const a = station.symbol;
+    assert(a.width > a.strokeWidth && a.height > a.strokeWidth, station.id);
+    assert(a.matrix.every(Number.isFinite), station.id);
+  }
+});
 // Routing fixtures use the requested baseline even if the editable CSV changes.
 const network = {
   ...sourceNetwork,

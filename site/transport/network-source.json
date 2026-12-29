@@ -855,5 +855,35 @@
     "rail-green:keramicheskaya:okeaniya": "reconstruction",
     "rail-green:okeaniya:losiny": "superseded",
     "rail-green:dalekie:korallovaya": "superseded"
+  },
+  "stationSymbols": {
+    "zhuzhikovskaya": {
+      "width": 53,
+      "height": 53,
+      "strokeWidth": 9,
+      "radius": 26.5,
+      "matrix": [
+        1,
+        0,
+        0,
+        1,
+        1247,
+        617
+      ]
+    },
+    "central-metro": {
+      "width": 23,
+      "height": 23,
+      "strokeWidth": 2,
+      "radius": 11.5,
+      "matrix": [
+        1,
+        0,
+        0,
+        1,
+        1148.5,
+        1557
+      ]
+    }
   }
 }

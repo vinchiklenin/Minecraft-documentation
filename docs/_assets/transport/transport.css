@@ -491,17 +491,17 @@
 .station-hit:hover .station-selection,
 .station-hit:focus-visible .station-selection {
   stroke: #f4efd4;
-  stroke-width: 5;
+  stroke-width: var(--station-stroke, 5px);
 }
 .station-hit.is-start .station-selection {
   fill: #afd28f;
   stroke: #0c0c0c;
-  stroke-width: 5;
+  stroke-width: var(--station-stroke, 5px);
 }
 .station-hit.is-end .station-selection {
   fill: #e4d68e;
   stroke: #0c0c0c;
-  stroke-width: 5;
+  stroke-width: var(--station-stroke, 5px);
 }
 .station-letter {
   font-size: 28px;
@@ -539,7 +539,7 @@
 .route-station {
   fill: #11180e;
   stroke: #e7efd8;
-  stroke-width: 5;
+  stroke-width: var(--station-stroke, 5px);
 }
 .station-tooltip {
   position: absolute;

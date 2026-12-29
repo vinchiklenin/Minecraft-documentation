@@ -32,7 +32,7 @@
     network;
   try {
     const response = await fetch(
-      new URL("../_assets/transport/network.json", document.baseURI),
+      new URL("../_assets/transport/network.json?v=2.2.1", document.baseURI),
       { cache: "no-cache" },
     );
     if (!response.ok) throw new Error(`HTTP ${response.status}`);
@@ -443,9 +443,9 @@
         geometry = (
           edge.from === step.from ? edge.geometry : [...edge.geometry].reverse()
         ),
-        d = step.mode === "metro" || step.mode === "transfer"
-          ? TransportGeometry.linePath(geometry)
-          : TransportGeometry.roundedPath(geometry);
+        // The build samples the rendered SVG, including its authored curves.
+        // Applying a second radius here cuts across those curves.
+        d = TransportGeometry.linePath(geometry);
       overlay.append(
         svgElement("path", { d, class: `route-path-halo ${step.mode}` }),
       );
@@ -462,11 +462,16 @@
     const ids = new Set(route.platforms.map((id) => platforms.get(id).station));
     for (const id of ids) {
       const s = stations.get(id);
+      const a = s.symbol, inset = a.strokeWidth / 2;
       overlay.append(
-        svgElement("circle", {
-          cx: s.x,
-          cy: s.y,
-          r: s.mode === "metro" ? 13 : 22,
+        svgElement("rect", {
+          x: inset,
+          y: inset,
+          width: a.width - a.strokeWidth,
+          height: a.height - a.strokeWidth,
+          rx: Math.max(0, a.radius - inset),
+          transform: `matrix(${a.matrix.join(" ")})`,
+          style: `--station-stroke:${a.strokeWidth}px`,
           class: "route-station",
         }),
       );

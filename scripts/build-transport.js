@@ -20,10 +20,38 @@ const escape = (text) =>
     .replaceAll("<", "&lt;")
     .replaceAll(">", "&gt;");
 
+// Export bounds include asymmetric stroke/filter padding. Align the first
+// exported centreline point with its Figma point instead of centring the image.
+const assetCache = new Map();
+function assetInfo(n) {
+  const name = figma.assets[n.id];
+  if (!name) return null;
+  if (assetCache.has(n.id)) return assetCache.get(n.id);
+  const content = fs.readFileSync(path.join(root, "docs/_assets/transport/figma", name), "utf8");
+  const width = Number(content.match(/\bwidth="([\d.]+)"/)[1]);
+  const height = Number(content.match(/\bheight="([\d.]+)"/)[1]);
+  const stroked = (content.match(/<path\b[^>]*>/g) || []).find((tag) => /\bstroke="/.test(tag));
+  const data = n.paths?.length && n.stroke?.length ? stroked?.match(/\bd="([^"]+)"/)?.[1] : null;
+  const first = (d) => d?.match(/M\s*([-\d.e+]+)[ ,]+([-\d.e+]+)/i)?.slice(1).map(Number);
+  const exported = first(data), original = first(n.paths?.[0]?.data);
+  const padding = [width - n.width, height - n.height];
+  const candidate = exported && original ? exported.map((v, i) => v - original[i]) : null;
+  // Some exports reverse the path. Its new starting vertex is then not a
+  // translation of the Figma start; never mistake the full line for padding.
+  const offset = candidate?.every((v, i) => v >= -0.01 && v <= padding[i] + 0.01)
+    ? candidate : padding.map((v) => v / 2);
+  const info = { width, height, offset, data };
+  assetCache.set(n.id, info);
+  return info;
+}
+
 const stations = source.stations.map(([id, name, nodeId, mode, x, y]) => {
   const n = nodeId ? nodes.get(nodeId) : null;
   if (nodeId && !n) throw new Error(`Figma station ${nodeId} is missing`);
   const box = n?.bounds;
+  const t = n?.transform || [[1, 0, x], [0, 1, y]];
+  const width = n?.width || 53, height = n?.height || 53;
+  const weight = n?.strokeWeight || (mode === "metro" ? 1 : 9);
   return {
     id,
     name,
@@ -33,6 +61,11 @@ const stations = source.stations.map(([id, name, nodeId, mode, x, y]) => {
     hidden: source.hiddenStations?.includes(id) || false,
     x: x ?? round(box.x + box.width / 2),
     y: y ?? round(box.y + box.height / 2),
+    symbol: source.stationSymbols?.[id] || {
+      width, height, strokeWidth: weight,
+      radius: n?.type === "ELLIPSE" ? width / 2 : n?.cornerRadius ?? width / 2,
+      matrix: [t[0][0], t[1][0], t[0][1], t[1][1], t[0][2], t[1][2]],
+    },
     lines: [],
   };
 });
@@ -50,17 +83,20 @@ for (const line of lines) {
 }
 const platformById = new Map(platforms.map((p) => [p.id, p]));
 
-// Sample the original Figma curves for the route overlay. The artwork itself
-// uses the downloaded, unmodified SVG assets, not a redrawn map.
+// Sample the rendered SVG curves for the route overlay, including exported
+// corner radii. Keep the artwork and overlay in the same coordinate system.
 function sample(n) {
   const result = [];
+  const asset = assetInfo(n);
+  const vectors = asset?.data ? [{ data: asset.data }] : n.paths || [];
+  const offset = asset?.data ? asset.offset : [0, 0];
   const transform = (p) => [
-    n.transform[0][0] * p[0] + n.transform[0][1] * p[1] + n.transform[0][2],
-    n.transform[1][0] * p[0] + n.transform[1][1] * p[1] + n.transform[1][2],
+    n.transform[0][0] * (p[0] - offset[0]) + n.transform[0][1] * (p[1] - offset[1]) + n.transform[0][2],
+    n.transform[1][0] * (p[0] - offset[0]) + n.transform[1][1] * (p[1] - offset[1]) + n.transform[1][2],
   ];
-  for (const vector of n.paths || []) {
+  for (const vector of vectors) {
     const tokens =
-      vector.data.match(/[MLCZ]|[-+]?(?:\d*\.)?\d+(?:e[-+]?\d+)?/gi) || [];
+      vector.data.match(/[MLCHVZ]|[-+]?(?:\d*\.)?\d+(?:e[-+]?\d+)?/gi) || [];
     let i = 0,
       current = [0, 0];
     const pair = () => [Number(tokens[i++]), Number(tokens[i++])];
@@ -69,8 +105,8 @@ function sample(n) {
       if (command === "M") {
         current = pair();
         result.push(transform(current));
-      } else if (command === "L") {
-        const next = pair(),
+      } else if (["L", "H", "V"].includes(command)) {
+        const next = command === "H" ? [Number(tokens[i++]), current[1]] : command === "V" ? [current[0], Number(tokens[i++])] : pair(),
           count = Math.max(1, Math.ceil(distance(current, next) / 10));
         for (let j = 1; j <= count; j++)
           result.push(
@@ -344,14 +380,11 @@ function renderNode(n) {
   const id = `figma-${n.id.replace(":", "-")}`,
     asset = figma.assets[n.id];
   if (asset) {
-    const file = path.join(target, "figma", asset),
-      content = fs.readFileSync(file, "utf8");
-    const width = Number(content.match(/\bwidth="([\d.]+)"/)[1]),
-      height = Number(content.match(/\bheight="([\d.]+)"/)[1]);
+    const { width, height, offset } = assetInfo(n);
     if (!width || !height) throw new Error(`Empty SVG asset ${asset}`);
     const t = n.transform,
       matrix = `${t[0][0]} ${t[1][0]} ${t[0][1]} ${t[1][1]} ${t[0][2]} ${t[1][2]}`;
-    return `<image id="${id}" data-figma-node="${n.id}" transform="matrix(${matrix})" x="${-(width - n.width) / 2}" y="${-(height - n.height) / 2}" width="${width}" height="${height}" href="../_assets/transport/figma/${asset}"/>`;
+    return `<image id="${id}" data-figma-node="${n.id}" transform="matrix(${matrix})" x="${-offset[0]}" y="${-offset[1]}" width="${width}" height="${height}" href="../_assets/transport/figma/${asset}"/>`;
   }
   if (n.type === "TEXT") {
     const anchor =
@@ -384,10 +417,13 @@ function renderNode(n) {
 const art = figma.nodes.map(renderNode).join("\n");
 const markers = stations
   .filter((s) => !s.hidden)
-  .map(
-    (s) =>
-      `<g class="station-hit${s.status !== "active" ? " is-inactive" : ""}" data-station="${s.id}" tabindex="0" role="button" aria-label="${escape(s.name + " — " + { rail: "ЖД", metro: "метро", tram: "трамвай" }[s.mode])}" transform="translate(${s.x} ${s.y})"><title>${escape(s.name)}</title><circle class="station-target" r="${s.mode === "metro" || s.id.endsWith("-mkl") ? 14 : 26}"/><circle class="station-selection" r="32"/><text class="station-letter" text-anchor="middle" dominant-baseline="central"></text></g>`,
-  )
+  .map((s) => {
+    const a = s.symbol, selectionStroke = 2, inset = selectionStroke / 2;
+    const m = [...a.matrix]; m[4] -= s.x; m[5] -= s.y;
+    const cx = m[0] * a.width / 2 + m[2] * a.height / 2 + m[4];
+    const cy = m[1] * a.width / 2 + m[3] * a.height / 2 + m[5];
+    return `<g class="station-hit${s.status !== "active" ? " is-inactive" : ""}" data-station="${s.id}" tabindex="0" role="button" aria-label="${escape(s.name + " — " + { rail: "ЖД", metro: "метро", tram: "трамвай" }[s.mode])}" transform="translate(${s.x} ${s.y})"><title>${escape(s.name)}</title><circle class="station-target" r="${s.mode === "metro" || s.id.endsWith("-mkl") ? 14 : 26}"/><rect class="station-selection" transform="matrix(${m.join(" ")})" x="${inset}" y="${inset}" width="${a.width - selectionStroke}" height="${a.height - selectionStroke}" rx="${Math.max(0, a.radius - inset)}" style="--station-stroke:${selectionStroke}px"/><text class="station-letter" x="${cx}" y="${cy}" style="font-size:${Math.min(a.width, a.height) * 0.48}px" text-anchor="middle" dominant-baseline="central"></text></g>`;
+  })
   .join("\n");
 const svg = `<svg id="transport-map" viewBox="${figma.viewBox.join(" ")}" xmlns="http://www.w3.org/2000/svg" aria-label="Транспортная схема сервера" tabindex="0"><g id="map-art" aria-hidden="true">${art}</g><g id="route-overlay" aria-hidden="true"></g><g id="station-markers">${markers}</g></svg>`;
 const template = fs.readFileSync(
