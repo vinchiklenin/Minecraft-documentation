@@ -32,7 +32,7 @@ jobs:
           if [ "$origin_exit" -ne 0 ] || [ "$public_exit" -ne 0 ]; then exit 1; fi
           cmp origin.html public.html
       - name: Inspect an optional external diagnostic endpoint
-        if: inputs.diagnostic_url != ''
+        if: always() && inputs.diagnostic_url != ''
         env:
           DIAGNOSTIC_URL: ${{ inputs.diagnostic_url }}
         shell: bash
