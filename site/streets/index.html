@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="theme-color" content="#111510" />
+  <meta name="description" content="Улицы, здания и адреса центральных островов Сервера Кубиков. Названия с игровых табличек, поиск, обзор кварталов и переход в BlueMap." />
+  <title>Центральные острова — карта улиц и зданий</title>
+  <link rel="icon" href="../_assets/favicon.svg?v=2" type="image/svg+xml" />
+  <link rel="stylesheet" href="../_assets/style/landing.css" />
+  <link rel="stylesheet" href="../_assets/streets/map.css?v=1" />
+  <script src="../_assets/streets/model.js?v=1" defer></script>
+  <script src="../_assets/streets/map.js?v=1" defer></script>
+</head>
+<body class="streets-page">
+  <a class="skip-link" href="#city-search">Перейти к поиску объектов</a>
+  <header class="city-header">
+    <a class="city-brand" href="index.html"><img src="../_assets/brand/logo.svg" width="4214" height="906" alt="Утюг весны — главная" /><span>/ ГОРОД</span></a>
+    <nav aria-label="Навигация сайта"><a href="guide.html">Справочник</a><a href="transport-map.html">Транспорт</a><a href="https://minecraft.vinchiklenin.ru/" target="_blank" rel="noopener noreferrer">BlueMap ↗</a></nav>
+  </header>
+  <main class="city-app">
+    <aside class="city-panel" aria-label="Справочник объектов">
+      <div class="city-intro"><p class="eyebrow">УЛИЦЫ / ЗДАНИЯ / АДРЕСА</p><h1>Центральные <br />острова</h1><p class="intro-note">Маленький город посреди океана.</p></div>
+      <div class="search-wrap"><label for="city-search">Найти место</label><input id="city-search" type="search" placeholder="Кудринская, 2 или Vermeer" autocomplete="off" /><span class="search-icon" aria-hidden="true">⌕</span></div>
+      <div class="city-filters" role="group" aria-label="Тип объекта"><button type="button" data-filter="all" aria-pressed="true">Все</button><button type="button" data-filter="building" aria-pressed="false">Здания</button><button type="button" data-filter="street" aria-pressed="false">Улицы</button><button type="button" data-filter="unnamed" aria-pressed="false">Уточнить</button></div>
+      <p id="result-count" class="result-count" role="status" aria-live="polite">Загружаем справочник…</p>
+      <section id="object-detail" class="object-detail" aria-label="Выбранный объект" hidden></section>
+      <div id="object-list" class="object-list" aria-label="Результаты поиска"></div>
+      <div class="panel-footer"><button type="button" id="edit-open" disabled>Уточнить названия <span aria-hidden="true">↗</span></button><p>Названия и номера — с табличек.<br />Контуры зданий и улиц схематичны.</p><span class="survey-date">СЪЁМКА · 01.01.2027</span></div>
+    </aside>
+    <section class="city-viewport" aria-label="Интерактивная карта центральных островов">
+      <div class="map-topbar"><div class="view-buttons" role="group" aria-label="Область карты"><button id="view-all" type="button" aria-pressed="true">Все острова</button><button id="view-center" type="button" aria-pressed="false">Центр</button></div><button id="layers-toggle" type="button" aria-expanded="false" aria-controls="map-layers">Слои</button></div>
+      <fieldset id="map-layers" class="map-layers" hidden><legend>Показать на карте</legend><label><input type="checkbox" id="layer-buildings" checked /> Здания и адреса</label><label><input type="checkbox" id="layer-streets" checked /> Улицы и переулки</label><label><input type="checkbox" id="layer-labels" checked /> Подписи</label><div class="layer-legend"><span><i class="legend-public"></i> Общественные здания</span><span><i class="legend-services"></i> Организации и сервисы</span><span><i class="legend-house"></i> Остальные здания</span><span><i class="legend-unknown"></i> Название уточняется</span></div></fieldset>
+      <svg id="city-map" xmlns="http://www.w3.org/2000/svg" viewBox="-117 -266 290 410" tabindex="0" role="group" aria-label="Карта. Перетаскивайте для перемещения, используйте плюс и минус для масштаба. Клавиши стрелок перемещают карту, Home показывает все острова.">
+        <defs><pattern id="sea-grid" width="25" height="25" patternUnits="userSpaceOnUse"><path d="M25 0H0V25" fill="none" stroke="#60808b" stroke-opacity="0.09" stroke-width="0.3" /></pattern></defs>
+        <rect x="-1500" y="-1500" width="3000" height="3000" fill="#16272d" /><rect x="-1500" y="-1500" width="3000" height="3000" fill="url(#sea-grid)" />
+        <image href="../_assets/streets/terrain.svg" x="-200" y="-360" width="420" height="590" />
+        <g id="streets-layer"></g><g id="buildings-layer"></g><g id="labels-layer" aria-hidden="true"></g><g id="selection-layer" aria-hidden="true"></g>
+      </svg>
+      <div class="map-compass" aria-label="Север сверху"><span>С</span><svg viewBox="0 0 20 36" aria-hidden="true"><path d="M10 2L17 26 10 21 3 26Z" fill="#d5dfc7" /><path d="M10 2V21L3 26Z" fill="#70836b" /></svg></div>
+      <div class="zoom-buttons" role="group" aria-label="Масштаб карты"><button id="zoom-in" type="button" aria-label="Приблизить">+</button><button id="zoom-out" type="button" aria-label="Отдалить">−</button><button id="zoom-reset" type="button" aria-label="Показать все острова">⌂</button></div>
+      <div class="map-bottom"><div class="map-scale"><span id="scale-line"></span><span id="scale-label">50 блоков</span></div><span class="map-credit">ЦЕНТРАЛЬНЫЙ АРХИПЕЛАГ · JAVA EDITION</span></div>
+      <p class="map-hint" id="map-hint">Выберите здание или улицу</p>
+    </section>
+  </main>
+  <dialog id="edit-dialog" class="edit-dialog" aria-labelledby="edit-title">
+    <form id="edit-form"><div class="dialog-heading"><div><p class="eyebrow">СПРАВОЧНИК ГОРОДА</p><h2 id="edit-title">Уточнить объект</h2></div><button type="button" id="edit-close" aria-label="Закрыть форму">×</button></div>
+      <p class="dialog-note">Правки сохраняются в этом браузере. Скачайте заполненный файл и передайте его для обновления сайта.</p>
+      <label>Объект<select id="edit-object" required></select></label>
+      <label>Название<input id="edit-name" required maxlength="160" /></label>
+      <label>Адрес<input id="edit-address" maxlength="200" placeholder="Улица и номер дома, если известны" /></label>
+      <label>Примечание<textarea id="edit-note" maxlength="600" rows="3" placeholder="Что находится внутри, номер корпуса или уточнение контура"></textarea></label>
+      <p id="edit-status" class="edit-status" role="status" aria-live="polite"></p>
+      <div class="form-actions"><button class="primary-button" type="submit">Сохранить уточнение</button><button id="export-edits" type="button">Скачать JSON</button></div>
+      <div class="edit-tools"><label class="import-label">Загрузить заполненный файл<input type="file" id="import-edits" accept="application/json,.json" /></label><button type="button" id="reset-edits">Сбросить местные правки</button></div>
+    </form>
+  </dialog>
+  <noscript><!--STATIC_DIRECTORY--></noscript>
+</body>
+</html>

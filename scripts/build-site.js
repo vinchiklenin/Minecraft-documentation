@@ -64,3 +64,4 @@ fs.copyFileSync(path.join(root, "docs/_assets/favicon.ico"), path.join(output, "
 console.log("Panoramic homepage added to docs-html/ru/index.html");
 require("./build-transport.js");
 require("./build-chronology.js").build();
+require("./build-streets.js");

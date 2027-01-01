@@ -9,6 +9,8 @@ items:
     href: http://minecraft.vinchiklenin.ru/
   - name: Транспортная карта
     href: transport-map.md
+  - name: Улицы и здания
+    href: street-map.md
   - name: Начать играть
     items:
       - name: О сервере

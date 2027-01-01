@@ -1,0 +1,2577 @@
+{
+  "schemaVersion": 1,
+  "surveyedAt": "2027-01-01",
+  "bounds": [
+    -200,
+    -360,
+    220,
+    230
+  ],
+  "initialView": [
+    -117,
+    -266,
+    290,
+    410
+  ],
+  "centerView": [
+    -108,
+    -115,
+    285,
+    250
+  ],
+  "geometryNote": "Береговая линия построена по блокам мира и сверена с BlueMap. Контуры зданий и оси улиц схематичны; точка входа соответствует табличке.",
+  "objects": [
+    {
+      "id": "vermeer",
+      "type": "building",
+      "name": "Vermeer Tower",
+      "address": "ул. Кудринская, 2",
+      "category": "public",
+      "polygon": [
+        [
+          25,
+          -17
+        ],
+        [
+          52,
+          -17
+        ],
+        [
+          52,
+          18
+        ],
+        [
+          25,
+          18
+        ]
+      ],
+      "position": [
+        25,
+        74,
+        2
+      ],
+      "source": {
+        "type": "sign",
+        "position": [
+          25,
+          74,
+          2
+        ],
+        "text": [
+          "ул.",
+          "Кудринская",
+          "2"
+        ]
+      },
+      "needsName": false,
+      "aliases": [
+        "Vermeer Building",
+        "Вермеер",
+        "база"
+      ],
+      "description": "База основателей. Вход отмечен по адресной табличке; помещения описаны в справочнике."
+    },
+    {
+      "id": "k3",
+      "type": "building",
+      "name": "К3",
+      "address": "ул. Кудринская, 3",
+      "category": "public",
+      "polygon": [
+        [
+          28,
+          24
+        ],
+        [
+          52,
+          24
+        ],
+        [
+          52,
+          47
+        ],
+        [
+          28,
+          47
+        ]
+      ],
+      "position": [
+        44,
+        66,
+        22
+      ],
+      "source": {
+        "type": "sign",
+        "position": [
+          44,
+          66,
+          22
+        ],
+        "text": [
+          "ул.",
+          "Кудринская",
+          "3"
+        ]
+      },
+      "needsName": false,
+      "aliases": [
+        "музей",
+        "выставочный комплекс"
+      ],
+      "description": "Музейно-выставочный комплекс. Название и адрес прочитаны на соседних табличках."
+    },
+    {
+      "id": "iset",
+      "type": "building",
+      "name": "Гостиница «ИСеТь»",
+      "address": "ул. Кудринская, 4",
+      "category": "services",
+      "polygon": [
+        [
+          66,
+          -14
+        ],
+        [
+          93,
+          -14
+        ],
+        [
+          93,
+          2
+        ],
+        [
+          66,
+          2
+        ]
+      ],
+      "position": [
+        69,
+        69,
+        0
+      ],
+      "source": {
+        "type": "sign",
+        "position": [
+          69,
+          69,
+          0
+        ],
+        "text": [
+          "ул.",
+          "Кудринская",
+          "4"
+        ]
+      },
+      "needsName": false,
+      "aliases": [],
+      "description": ""
+    },
+    {
+      "id": "vins",
+      "type": "building",
+      "name": "Vins Systems B. V.",
+      "address": "ул. Кудринская, 5",
+      "category": "services",
+      "polygon": [
+        [
+          65,
+          29
+        ],
+        [
+          78,
+          29
+        ],
+        [
+          78,
+          48
+        ],
+        [
+          65,
+          48
+        ]
+      ],
+      "position": [
+        75,
+        66,
+        28
+      ],
+      "source": {
+        "type": "sign",
+        "position": [
+          75,
+          66,
+          28
+        ],
+        "text": [
+          "ул.",
+          "Кудринская",
+          "5"
+        ]
+      },
+      "needsName": false,
+      "aliases": [],
+      "description": "Руководство и проектный отдел — по табличкам у входа."
+    },
+    {
+      "id": "ittc",
+      "type": "building",
+      "name": "ITTC Terra House",
+      "address": "ул. Кудринская, 7",
+      "category": "services",
+      "polygon": [
+        [
+          78,
+          6
+        ],
+        [
+          101,
+          6
+        ],
+        [
+          101,
+          19
+        ],
+        [
+          78,
+          19
+        ]
+      ],
+      "position": [
+        73,
+        67,
+        11
+      ],
+      "source": {
+        "type": "sign",
+        "position": [
+          73,
+          67,
+          11
+        ],
+        "text": [
+          "ул.",
+          "Кудринская",
+          "7"
+        ]
+      },
+      "needsName": false,
+      "aliases": [
+        "айти",
+        "производство"
+      ],
+      "description": ""
+    },
+    {
+      "id": "central-house",
+      "type": "building",
+      "name": "Домик «Центральный»",
+      "address": "ул. Кудринская, 1",
+      "category": "public",
+      "polygon": [
+        [
+          13,
+          21
+        ],
+        [
+          24,
+          21
+        ],
+        [
+          24,
+          28
+        ],
+        [
+          13,
+          28
+        ]
+      ],
+      "position": [
+        14,
+        74,
+        21
+      ],
+      "source": {
+        "type": "sign",
+        "position": [
+          14,
+          74,
+          21
+        ],
+        "text": [
+          "ул.",
+          "Кудринская",
+          "1"
+        ]
+      },
+      "needsName": false,
+      "aliases": [],
+      "description": ""
+    },
+    {
+      "id": "deptrans",
+      "type": "building",
+      "name": "Департамент транспорта",
+      "address": "ул. Фрунзе, 1",
+      "category": "public",
+      "polygon": [
+        [
+          -39,
+          -29
+        ],
+        [
+          -7,
+          -29
+        ],
+        [
+          -7,
+          8
+        ],
+        [
+          -39,
+          8
+        ]
+      ],
+      "position": [
+        -10,
+        74,
+        -13
+      ],
+      "source": {
+        "type": "sign",
+        "position": [
+          -10,
+          74,
+          -13
+        ],
+        "text": [
+          "улица",
+          "Фрунзе"
+        ]
+      },
+      "needsName": false,
+      "aliases": [
+        "дептранс",
+        "Department of Transport"
+      ],
+      "description": ""
+    },
+    {
+      "id": "frunze-3",
+      "type": "building",
+      "name": "Дом — Фрунзе, 3",
+      "address": "ул. Фрунзе, 3",
+      "category": "residential",
+      "polygon": [
+        [
+          4,
+          -8
+        ],
+        [
+          22,
+          -8
+        ],
+        [
+          22,
+          12
+        ],
+        [
+          4,
+          12
+        ]
+      ],
+      "position": [
+        2,
+        74,
+        0
+      ],
+      "source": {
+        "type": "sign",
+        "position": [
+          2,
+          74,
+          0
+        ],
+        "text": [
+          "ул.",
+          "Фрунзе",
+          "3"
+        ]
+      },
+      "needsName": true,
+      "aliases": [],
+      "description": ""
+    },
+    {
+      "id": "frunze-5",
+      "type": "building",
+      "name": "Дом — Фрунзе, 5",
+      "address": "ул. Фрунзе, 5",
+      "category": "residential",
+      "polygon": [
+        [
+          -1,
+          14
+        ],
+        [
+          7,
+          14
+        ],
+        [
+          7,
+          23
+        ],
+        [
+          -1,
+          23
+        ]
+      ],
+      "position": [
+        4,
+        73,
+        22
+      ],
+      "source": {
+        "type": "sign",
+        "position": [
+          4,
+          73,
+          22
+        ],
+        "text": [
+          "ул",
+          "Фрунзе",
+          "5"
+        ]
+      },
+      "needsName": true,
+      "aliases": [],
+      "description": ""
+    },
+    {
+      "id": "cooper-2",
+      "type": "building",
+      "name": "Cooper House · 2",
+      "address": "ул. Константина Эрнста, 2",
+      "category": "residential",
+      "polygon": [
+        [
+          -33,
+          -79
+        ],
+        [
+          -3,
+          -79
+        ],
+        [
+          -3,
+          -64
+        ],
+        [
+          -33,
+          -64
+        ]
+      ],
+      "position": [
+        -7,
+        66,
+        -67
+      ],
+      "source": {
+        "type": "sign",
+        "position": [
+          -7,
+          66,
+          -67
+        ],
+        "text": [
+          "ул. Конс-на",
+          "Эрнста",
+          "2"
+        ]
+      },
+      "needsName": false,
+      "aliases": [
+        "Купер Хаус"
+      ],
+      "description": ""
+    },
+    {
+      "id": "cooper-4",
+      "type": "building",
+      "name": "Cooper House · 4",
+      "address": "ул. Константина Эрнста, 4",
+      "category": "residential",
+      "polygon": [
+        [
+          -52,
+          -92
+        ],
+        [
+          -38,
+          -92
+        ],
+        [
+          -38,
+          -64
+        ],
+        [
+          -52,
+          -64
+        ]
+      ],
+      "position": [
+        -41,
+        66,
+        -87
+      ],
+      "source": {
+        "type": "sign",
+        "position": [
+          -41,
+          66,
+          -87
+        ],
+        "text": [
+          "ул. Конс-на",
+          "Эрнста",
+          "4"
+        ]
+      },
+      "needsName": false,
+      "aliases": [
+        "Купер Хаус"
+      ],
+      "description": ""
+    },
+    {
+      "id": "cooper-6",
+      "type": "building",
+      "name": "Cooper House · 6",
+      "address": "ул. Константина Эрнста, 6",
+      "category": "residential",
+      "polygon": [
+        [
+          -77,
+          -79
+        ],
+        [
+          -57,
+          -79
+        ],
+        [
+          -57,
+          -64
+        ],
+        [
+          -77,
+          -64
+        ]
+      ],
+      "position": [
+        -73,
+        66,
+        -75
+      ],
+      "source": {
+        "type": "sign",
+        "position": [
+          -73,
+          66,
+          -75
+        ],
+        "text": [
+          "ул. Конс-на",
+          "Эрнста",
+          "6"
+        ]
+      },
+      "needsName": false,
+      "aliases": [
+        "Купер Хаус"
+      ],
+      "description": ""
+    },
+    {
+      "id": "excursion",
+      "type": "building",
+      "name": "Экскурсионное бюро",
+      "address": "ул. Вайнера, 1",
+      "category": "public",
+      "polygon": [
+        [
+          -33,
+          -48
+        ],
+        [
+          -1,
+          -48
+        ],
+        [
+          -1,
+          -37
+        ],
+        [
+          -33,
+          -37
+        ]
+      ],
+      "position": [
+        -10,
+        66,
+        -48
+      ],
+      "source": {
+        "type": "sign",
+        "position": [
+          -10,
+          66,
+          -48
+        ],
+        "text": [
+          "ул. Вайнера",
+          "1"
+        ]
+      },
+      "needsName": false,
+      "aliases": [
+        "DNS",
+        "DUO",
+        "магазин техники"
+      ],
+      "description": "Бюро занимает второй и третий этажи. На первом этаже — коммерческие помещения."
+    },
+    {
+      "id": "administration",
+      "type": "building",
+      "name": "Административный комплекс",
+      "address": "пер. Сызрнаский, 1",
+      "category": "public",
+      "polygon": [
+        [
+          99,
+          -126
+        ],
+        [
+          145,
+          -126
+        ],
+        [
+          145,
+          -31
+        ],
+        [
+          99,
+          -31
+        ]
+      ],
+      "position": [
+        96,
+        69,
+        -31
+      ],
+      "source": {
+        "type": "sign",
+        "position": [
+          96,
+          69,
+          -31
+        ],
+        "text": [
+          "пер.",
+          "Сызрнаский",
+          "1"
+        ]
+      },
+      "needsName": false,
+      "aliases": [
+        "Сенат",
+        "департаменты"
+      ],
+      "description": "Написание переулка сохранено с адресной таблички. В комплексе размещены Сенат и департаменты."
+    },
+    {
+      "id": "varvarka-1",
+      "type": "building",
+      "name": "Дом — Варварка, 1",
+      "address": "ул. Варварка, 1",
+      "category": "residential",
+      "polygon": [
+        [
+          14,
+          29
+        ],
+        [
+          22,
+          29
+        ],
+        [
+          22,
+          39
+        ],
+        [
+          14,
+          39
+        ]
+      ],
+      "position": [
+        13,
+        74,
+        27
+      ],
+      "source": {
+        "type": "sign",
+        "position": [
+          13,
+          74,
+          27
+        ],
+        "text": [
+          "ул.",
+          "Варварка",
+          "1"
+        ]
+      },
+      "needsName": true,
+      "aliases": [],
+      "description": ""
+    },
+    {
+      "id": "varvarka-2",
+      "type": "building",
+      "name": "Основной склад",
+      "address": "ул. Варварка, 2",
+      "category": "services",
+      "polygon": [
+        [
+          2,
+          22
+        ],
+        [
+          10,
+          22
+        ],
+        [
+          10,
+          30
+        ],
+        [
+          2,
+          30
+        ]
+      ],
+      "position": [
+        8,
+        74,
+        22
+      ],
+      "source": {
+        "type": "sign",
+        "position": [
+          8,
+          74,
+          22
+        ],
+        "text": [
+          "ул.",
+          "Варварка",
+          "2"
+        ]
+      },
+      "needsName": false,
+      "aliases": [],
+      "description": ""
+    },
+    {
+      "id": "varvarka-3",
+      "type": "building",
+      "name": "Плавильный зал № 1",
+      "address": "ул. Варварка, 3",
+      "category": "services",
+      "polygon": [
+        [
+          15,
+          38
+        ],
+        [
+          23,
+          38
+        ],
+        [
+          23,
+          45
+        ],
+        [
+          15,
+          45
+        ]
+      ],
+      "position": [
+        14,
+        72,
+        38
+      ],
+      "source": {
+        "type": "sign",
+        "position": [
+          14,
+          72,
+          38
+        ],
+        "text": [
+          "ул.",
+          "Варварка",
+          "3"
+        ]
+      },
+      "needsName": false,
+      "aliases": [],
+      "description": ""
+    },
+    {
+      "id": "varvarka-4",
+      "type": "building",
+      "name": "Резервный спуск к лаве",
+      "address": "ул. Варварка, 4",
+      "category": "services",
+      "polygon": [
+        [
+          3,
+          32
+        ],
+        [
+          11,
+          32
+        ],
+        [
+          11,
+          40
+        ],
+        [
+          3,
+          40
+        ]
+      ],
+      "position": [
+        10,
+        73,
+        32
+      ],
+      "source": {
+        "type": "sign",
+        "position": [
+          10,
+          73,
+          32
+        ],
+        "text": [
+          "ул.",
+          "Варварка",
+          "4"
+        ]
+      },
+      "needsName": false,
+      "aliases": [],
+      "description": "На служебных табличках отмечены резервный спуск и ограничение доступа. Карта не подтверждает доступность входа."
+    },
+    {
+      "id": "varvarka-5",
+      "type": "building",
+      "name": "Дом — Варварка, 5",
+      "address": "ул. Варварка, 5",
+      "category": "residential",
+      "polygon": [
+        [
+          17,
+          66
+        ],
+        [
+          27,
+          66
+        ],
+        [
+          27,
+          74
+        ],
+        [
+          17,
+          74
+        ]
+      ],
+      "position": [
+        17,
+        65,
+        72
+      ],
+      "source": {
+        "type": "sign",
+        "position": [
+          17,
+          65,
+          72
+        ],
+        "text": [
+          "ул.",
+          "Варварка",
+          "5"
+        ]
+      },
+      "needsName": true,
+      "aliases": [],
+      "description": ""
+    },
+    {
+      "id": "varvarka-6",
+      "type": "building",
+      "name": "Дом — Варварка, 6",
+      "address": "ул. Варварка, 6",
+      "category": "residential",
+      "polygon": [
+        [
+          5,
+          65
+        ],
+        [
+          12,
+          65
+        ],
+        [
+          12,
+          73
+        ],
+        [
+          5,
+          73
+        ]
+      ],
+      "position": [
+        11,
+        66,
+        66
+      ],
+      "source": {
+        "type": "sign",
+        "position": [
+          11,
+          66,
+          66
+        ],
+        "text": [
+          "ул.",
+          "Варварка",
+          "6"
+        ]
+      },
+      "needsName": true,
+      "aliases": [],
+      "description": ""
+    },
+    {
+      "id": "post",
+      "type": "building",
+      "name": "Почта",
+      "address": "ул. Варварка, 6а",
+      "category": "public",
+      "polygon": [
+        [
+          4,
+          57
+        ],
+        [
+          10,
+          57
+        ],
+        [
+          10,
+          64
+        ],
+        [
+          4,
+          64
+        ]
+      ],
+      "position": [
+        9,
+        65,
+        59
+      ],
+      "source": {
+        "type": "sign",
+        "position": [
+          9,
+          65,
+          59
+        ],
+        "text": [
+          "Варварка",
+          "6а",
+          "- Почта -"
+        ]
+      },
+      "needsName": false,
+      "aliases": [],
+      "description": ""
+    },
+    {
+      "id": "varvarka-7",
+      "type": "building",
+      "name": "Дом — Варварка, 7",
+      "address": "ул. Варварка, 7",
+      "category": "residential",
+      "polygon": [
+        [
+          17,
+          77
+        ],
+        [
+          25,
+          77
+        ],
+        [
+          25,
+          85
+        ],
+        [
+          17,
+          85
+        ]
+      ],
+      "position": [
+        17,
+        66,
+        83
+      ],
+      "source": {
+        "type": "sign",
+        "position": [
+          17,
+          66,
+          83
+        ],
+        "text": [
+          "ул.",
+          "Варварка",
+          "7"
+        ]
+      },
+      "needsName": true,
+      "aliases": [],
+      "description": ""
+    },
+    {
+      "id": "varvarka-8",
+      "type": "building",
+      "name": "Дом — Варварка, 8",
+      "address": "ул. Варварка, 8",
+      "category": "residential",
+      "polygon": [
+        [
+          5,
+          74
+        ],
+        [
+          13,
+          74
+        ],
+        [
+          13,
+          81
+        ],
+        [
+          5,
+          81
+        ]
+      ],
+      "position": [
+        12,
+        65,
+        73
+      ],
+      "source": {
+        "type": "sign",
+        "position": [
+          12,
+          65,
+          73
+        ],
+        "text": [
+          "ул.",
+          "Варварка",
+          "8"
+        ]
+      },
+      "needsName": true,
+      "aliases": [],
+      "description": ""
+    },
+    {
+      "id": "varvarka-10",
+      "type": "building",
+      "name": "Дом — Варварка, 10",
+      "address": "ул. Варварка, 10",
+      "category": "residential",
+      "polygon": [
+        [
+          5,
+          82
+        ],
+        [
+          13,
+          82
+        ],
+        [
+          13,
+          91
+        ],
+        [
+          5,
+          91
+        ]
+      ],
+      "position": [
+        11,
+        65,
+        87
+      ],
+      "source": {
+        "type": "sign",
+        "position": [
+          11,
+          65,
+          87
+        ],
+        "text": [
+          "ул.",
+          "Варварка",
+          "10"
+        ]
+      },
+      "needsName": true,
+      "aliases": [],
+      "description": "Рядом находится табличка «Первая деревня»."
+    },
+    {
+      "id": "kushvinskaya-1А",
+      "type": "building",
+      "name": "Дом — Кушвинская, 1А",
+      "address": "ул. Кушвинская, 1А",
+      "category": "residential",
+      "polygon": [
+        [
+          34,
+          43
+        ],
+        [
+          43,
+          43
+        ],
+        [
+          43,
+          52
+        ],
+        [
+          34,
+          52
+        ]
+      ],
+      "position": [
+        38,
+        66,
+        51
+      ],
+      "source": {
+        "type": "sign",
+        "position": [
+          38,
+          66,
+          51
+        ],
+        "text": [
+          "ул.",
+          "Кушвинская",
+          "1А"
+        ]
+      },
+      "needsName": true,
+      "aliases": [],
+      "description": ""
+    },
+    {
+      "id": "kushvinskaya-1Б",
+      "type": "building",
+      "name": "Дом — Кушвинская, 1Б",
+      "address": "ул. Кушвинская, 1Б",
+      "category": "residential",
+      "polygon": [
+        [
+          29,
+          55
+        ],
+        [
+          39,
+          55
+        ],
+        [
+          39,
+          62
+        ],
+        [
+          29,
+          62
+        ]
+      ],
+      "position": [
+        32,
+        66,
+        56
+      ],
+      "source": {
+        "type": "sign",
+        "position": [
+          32,
+          66,
+          56
+        ],
+        "text": [
+          "ул.",
+          "Кушвинская",
+          "1Б"
+        ]
+      },
+      "needsName": true,
+      "aliases": [],
+      "description": ""
+    },
+    {
+      "id": "kushvinskaya-2",
+      "type": "building",
+      "name": "Дом — Кушвинская, 2",
+      "address": "ул. Кушвинская, 2",
+      "category": "residential",
+      "polygon": [
+        [
+          22,
+          43
+        ],
+        [
+          33,
+          43
+        ],
+        [
+          33,
+          52
+        ],
+        [
+          22,
+          52
+        ]
+      ],
+      "position": [
+        25,
+        65,
+        49
+      ],
+      "source": {
+        "type": "sign",
+        "position": [
+          25,
+          65,
+          49
+        ],
+        "text": [
+          "ул.",
+          "Кушвинская",
+          "2"
+        ]
+      },
+      "needsName": true,
+      "aliases": [],
+      "description": ""
+    },
+    {
+      "id": "kushvinskaya-3",
+      "type": "building",
+      "name": "Дом — Кушвинская, 3",
+      "address": "ул. Кушвинская, 3",
+      "category": "residential",
+      "polygon": [
+        [
+          -9,
+          55
+        ],
+        [
+          2,
+          55
+        ],
+        [
+          2,
+          63
+        ],
+        [
+          -9,
+          63
+        ]
+      ],
+      "position": [
+        1,
+        65,
+        55
+      ],
+      "source": {
+        "type": "sign",
+        "position": [
+          1,
+          65,
+          55
+        ],
+        "text": [
+          "ул.",
+          "Кушвинская",
+          "3"
+        ]
+      },
+      "needsName": true,
+      "aliases": [],
+      "description": ""
+    },
+    {
+      "id": "kushvinskaya-4",
+      "type": "building",
+      "name": "Дом — Кушвинская, 4",
+      "address": "ул. Кушвинская, 4",
+      "category": "residential",
+      "polygon": [
+        [
+          -3,
+          43
+        ],
+        [
+          5,
+          43
+        ],
+        [
+          5,
+          51
+        ],
+        [
+          -3,
+          51
+        ]
+      ],
+      "position": [
+        4,
+        67,
+        50
+      ],
+      "source": {
+        "type": "sign",
+        "position": [
+          4,
+          67,
+          50
+        ],
+        "text": [
+          "ул.",
+          "Кушвинская",
+          "4"
+        ]
+      },
+      "needsName": true,
+      "aliases": [],
+      "description": ""
+    },
+    {
+      "id": "kushvinskaya-5",
+      "type": "building",
+      "name": "Дом — Кушвинская, 5",
+      "address": "ул. Кушвинская, 5",
+      "category": "residential",
+      "polygon": [
+        [
+          -26,
+          54
+        ],
+        [
+          -19,
+          54
+        ],
+        [
+          -19,
+          61
+        ],
+        [
+          -26,
+          61
+        ]
+      ],
+      "position": [
+        -25,
+        71,
+        54
+      ],
+      "source": {
+        "type": "sign",
+        "position": [
+          -25,
+          71,
+          54
+        ],
+        "text": [
+          "ул.",
+          "Кушвинская",
+          "5"
+        ]
+      },
+      "needsName": true,
+      "aliases": [],
+      "description": ""
+    },
+    {
+      "id": "kushvinskaya-6",
+      "type": "building",
+      "name": "Дом — Кушвинская, 6",
+      "address": "ул. Кушвинская, 6",
+      "category": "residential",
+      "polygon": [
+        [
+          -13,
+          43
+        ],
+        [
+          -4,
+          43
+        ],
+        [
+          -4,
+          52
+        ],
+        [
+          -13,
+          52
+        ]
+      ],
+      "position": [
+        -5,
+        70,
+        50
+      ],
+      "source": {
+        "type": "sign",
+        "position": [
+          -5,
+          70,
+          50
+        ],
+        "text": [
+          "ул.",
+          "Кушвинская",
+          "6"
+        ]
+      },
+      "needsName": true,
+      "aliases": [],
+      "description": ""
+    },
+    {
+      "id": "kushvinskaya-8",
+      "type": "building",
+      "name": "Дом — Кушвинская, 8",
+      "address": "ул. Кушвинская, 8",
+      "category": "residential",
+      "polygon": [
+        [
+          -24,
+          43
+        ],
+        [
+          -14,
+          43
+        ],
+        [
+          -14,
+          52
+        ],
+        [
+          -24,
+          52
+        ]
+      ],
+      "position": [
+        -13,
+        70,
+        52
+      ],
+      "source": {
+        "type": "sign",
+        "position": [
+          -13,
+          70,
+          52
+        ],
+        "text": [
+          "ул.",
+          "Кушвинская",
+          "8"
+        ]
+      },
+      "needsName": true,
+      "aliases": [],
+      "description": ""
+    },
+    {
+      "id": "kushvinskaya-10",
+      "type": "building",
+      "name": "Дом — Кушвинская, 10",
+      "address": "ул. Кушвинская, 10",
+      "category": "residential",
+      "polygon": [
+        [
+          -37,
+          41
+        ],
+        [
+          -24,
+          41
+        ],
+        [
+          -24,
+          50
+        ],
+        [
+          -37,
+          50
+        ]
+      ],
+      "position": [
+        -36,
+        71,
+        48
+      ],
+      "source": {
+        "type": "sign",
+        "position": [
+          -36,
+          71,
+          48
+        ],
+        "text": [
+          "ул.",
+          "Кушвинская",
+          "10"
+        ]
+      },
+      "needsName": true,
+      "aliases": [],
+      "description": ""
+    },
+    {
+      "id": "gossips-1",
+      "type": "building",
+      "name": "Дом — Старых Сплетниц, 1",
+      "address": "ул. Старых Сплетниц, 1",
+      "category": "residential",
+      "polygon": [
+        [
+          -37,
+          52
+        ],
+        [
+          -27,
+          52
+        ],
+        [
+          -27,
+          65
+        ],
+        [
+          -37,
+          65
+        ]
+      ],
+      "position": [
+        -27,
+        70,
+        53
+      ],
+      "source": {
+        "type": "sign",
+        "position": [
+          -27,
+          70,
+          53
+        ],
+        "text": [
+          "ул.",
+          "Старых",
+          "Сплетниц",
+          "1"
+        ]
+      },
+      "needsName": true,
+      "aliases": [],
+      "description": ""
+    },
+    {
+      "id": "ligovsky-1",
+      "type": "building",
+      "name": "Дом — Лиговский, 1",
+      "address": "пер. Лиговский, 1",
+      "category": "residential",
+      "polygon": [
+        [
+          -37,
+          30
+        ],
+        [
+          -24,
+          30
+        ],
+        [
+          -24,
+          40
+        ],
+        [
+          -37,
+          40
+        ]
+      ],
+      "position": [
+        -26,
+        70,
+        30
+      ],
+      "source": {
+        "type": "sign",
+        "position": [
+          -26,
+          70,
+          30
+        ],
+        "text": [
+          "пер.",
+          "Лиговский",
+          "1"
+        ]
+      },
+      "needsName": true,
+      "aliases": [],
+      "description": ""
+    },
+    {
+      "id": "rybatsky-1",
+      "type": "building",
+      "name": "Дом — Рыбацкий, 1",
+      "address": "пер. Рыбацкий, 1",
+      "category": "residential",
+      "polygon": [
+        [
+          -24,
+          32
+        ],
+        [
+          -13,
+          32
+        ],
+        [
+          -13,
+          43
+        ],
+        [
+          -24,
+          43
+        ]
+      ],
+      "position": [
+        -26,
+        70,
+        40
+      ],
+      "source": {
+        "type": "sign",
+        "position": [
+          -26,
+          70,
+          40
+        ],
+        "text": [
+          "пер.",
+          "Рыбацкий",
+          "1"
+        ]
+      },
+      "needsName": true,
+      "aliases": [],
+      "description": ""
+    },
+    {
+      "id": "west-house",
+      "type": "building",
+      "name": "Здание Н-01",
+      "address": "",
+      "category": "residential",
+      "polygon": [
+        [
+          -95,
+          -110
+        ],
+        [
+          -63,
+          -110
+        ],
+        [
+          -63,
+          -90
+        ],
+        [
+          -95,
+          -90
+        ]
+      ],
+      "position": [
+        -79,
+        65,
+        -100
+      ],
+      "source": {
+        "type": "survey"
+      },
+      "needsName": true,
+      "aliases": [],
+      "description": "Здание западнее Cooper House. Рабочая подпись до уточнения названия."
+    },
+    {
+      "id": "north-pink",
+      "type": "building",
+      "name": "Павильон Н-02",
+      "address": "",
+      "category": "residential",
+      "polygon": [
+        [
+          101,
+          -202
+        ],
+        [
+          135,
+          -202
+        ],
+        [
+          135,
+          -159
+        ],
+        [
+          101,
+          -159
+        ]
+      ],
+      "position": [
+        118,
+        65,
+        -180
+      ],
+      "source": {
+        "type": "survey"
+      },
+      "needsName": true,
+      "aliases": [],
+      "description": "Здание на небольшом северо-восточном острове. Рабочая подпись."
+    },
+    {
+      "id": "north-pier",
+      "type": "building",
+      "name": "Постройка Н-03",
+      "address": "",
+      "category": "residential",
+      "polygon": [
+        [
+          -5,
+          -249
+        ],
+        [
+          15,
+          -249
+        ],
+        [
+          15,
+          -222
+        ],
+        [
+          -5,
+          -222
+        ]
+      ],
+      "position": [
+        5,
+        65,
+        -236
+      ],
+      "source": {
+        "type": "survey"
+      },
+      "needsName": true,
+      "aliases": [],
+      "description": "Постройка у северной береговой линии. Рабочая подпись."
+    },
+    {
+      "id": "north-4",
+      "type": "building",
+      "name": "Дом Н-04",
+      "address": "",
+      "category": "residential",
+      "polygon": [
+        [
+          50,
+          -181
+        ],
+        [
+          57,
+          -181
+        ],
+        [
+          57,
+          -173
+        ],
+        [
+          50,
+          -173
+        ]
+      ],
+      "position": [
+        54,
+        65,
+        -177
+      ],
+      "source": {
+        "type": "survey"
+      },
+      "needsName": true,
+      "aliases": [],
+      "description": "Контур по видимой крыше в северной части архипелага. Название можно уточнить в форме."
+    },
+    {
+      "id": "north-5",
+      "type": "building",
+      "name": "Дом Н-05",
+      "address": "",
+      "category": "residential",
+      "polygon": [
+        [
+          60,
+          -176
+        ],
+        [
+          67,
+          -176
+        ],
+        [
+          67,
+          -168
+        ],
+        [
+          60,
+          -168
+        ]
+      ],
+      "position": [
+        64,
+        65,
+        -172
+      ],
+      "source": {
+        "type": "survey"
+      },
+      "needsName": true,
+      "aliases": [],
+      "description": "Контур по видимой крыше в северной части архипелага. Название можно уточнить в форме."
+    },
+    {
+      "id": "north-6",
+      "type": "building",
+      "name": "Дом Н-06",
+      "address": "",
+      "category": "residential",
+      "polygon": [
+        [
+          -51,
+          -167
+        ],
+        [
+          -42,
+          -167
+        ],
+        [
+          -42,
+          -160
+        ],
+        [
+          -51,
+          -160
+        ]
+      ],
+      "position": [
+        -46,
+        65,
+        -164
+      ],
+      "source": {
+        "type": "survey"
+      },
+      "needsName": true,
+      "aliases": [],
+      "description": "Контур по видимой крыше в северной части архипелага. Название можно уточнить в форме."
+    },
+    {
+      "id": "north-7",
+      "type": "building",
+      "name": "Дом Н-07",
+      "address": "",
+      "category": "residential",
+      "polygon": [
+        [
+          -5,
+          -165
+        ],
+        [
+          2,
+          -165
+        ],
+        [
+          2,
+          -158
+        ],
+        [
+          -5,
+          -158
+        ]
+      ],
+      "position": [
+        -2,
+        65,
+        -162
+      ],
+      "source": {
+        "type": "survey"
+      },
+      "needsName": true,
+      "aliases": [],
+      "description": "Контур по видимой крыше в северной части архипелага. Название можно уточнить в форме."
+    },
+    {
+      "id": "north-8",
+      "type": "building",
+      "name": "Дом Н-08",
+      "address": "",
+      "category": "residential",
+      "polygon": [
+        [
+          38,
+          -139
+        ],
+        [
+          48,
+          -139
+        ],
+        [
+          48,
+          -131
+        ],
+        [
+          38,
+          -131
+        ]
+      ],
+      "position": [
+        43,
+        65,
+        -135
+      ],
+      "source": {
+        "type": "survey"
+      },
+      "needsName": true,
+      "aliases": [],
+      "description": "Контур по видимой крыше в северной части архипелага. Название можно уточнить в форме."
+    },
+    {
+      "id": "north-9",
+      "type": "building",
+      "name": "Дом Н-09",
+      "address": "",
+      "category": "residential",
+      "polygon": [
+        [
+          30,
+          -138
+        ],
+        [
+          37,
+          -138
+        ],
+        [
+          37,
+          -131
+        ],
+        [
+          30,
+          -131
+        ]
+      ],
+      "position": [
+        34,
+        65,
+        -134
+      ],
+      "source": {
+        "type": "survey"
+      },
+      "needsName": true,
+      "aliases": [],
+      "description": "Контур по видимой крыше в северной части архипелага. Название можно уточнить в форме."
+    },
+    {
+      "id": "north-10",
+      "type": "building",
+      "name": "Дом Н-10",
+      "address": "",
+      "category": "residential",
+      "polygon": [
+        [
+          49,
+          -138
+        ],
+        [
+          56,
+          -138
+        ],
+        [
+          56,
+          -131
+        ],
+        [
+          49,
+          -131
+        ]
+      ],
+      "position": [
+        52,
+        65,
+        -134
+      ],
+      "source": {
+        "type": "survey"
+      },
+      "needsName": true,
+      "aliases": [],
+      "description": "Контур по видимой крыше в северной части архипелага. Название можно уточнить в форме."
+    },
+    {
+      "id": "north-11",
+      "type": "building",
+      "name": "Дом Н-11",
+      "address": "",
+      "category": "residential",
+      "polygon": [
+        [
+          24,
+          -127
+        ],
+        [
+          35,
+          -127
+        ],
+        [
+          35,
+          -118
+        ],
+        [
+          24,
+          -118
+        ]
+      ],
+      "position": [
+        30,
+        65,
+        -122
+      ],
+      "source": {
+        "type": "survey"
+      },
+      "needsName": true,
+      "aliases": [],
+      "description": "Контур по видимой крыше в северной части архипелага. Название можно уточнить в форме."
+    },
+    {
+      "id": "north-12",
+      "type": "building",
+      "name": "Дом Н-12",
+      "address": "",
+      "category": "residential",
+      "polygon": [
+        [
+          60,
+          -125
+        ],
+        [
+          66,
+          -125
+        ],
+        [
+          66,
+          -116
+        ],
+        [
+          60,
+          -116
+        ]
+      ],
+      "position": [
+        63,
+        65,
+        -120
+      ],
+      "source": {
+        "type": "survey"
+      },
+      "needsName": true,
+      "aliases": [],
+      "description": "Контур по видимой крыше в северной части архипелага. Название можно уточнить в форме."
+    },
+    {
+      "id": "street-kudrinskaya",
+      "type": "street",
+      "name": "Кудринская улица",
+      "address": "",
+      "category": "street",
+      "line": [
+        [
+          14,
+          19
+        ],
+        [
+          25,
+          18
+        ],
+        [
+          46,
+          18
+        ],
+        [
+          63,
+          18
+        ],
+        [
+          73,
+          23
+        ],
+        [
+          96,
+          23
+        ]
+      ],
+      "position": [
+        25,
+        74,
+        2
+      ],
+      "source": {
+        "type": "sign",
+        "position": [
+          25,
+          74,
+          2
+        ]
+      },
+      "needsName": false,
+      "aliases": [],
+      "description": "Линия улицы показана схематично. Название и адресная привязка подтверждены табличками."
+    },
+    {
+      "id": "street-frunze",
+      "type": "street",
+      "name": "Улица Фрунзе",
+      "address": "",
+      "category": "street",
+      "line": [
+        [
+          -3,
+          -31
+        ],
+        [
+          -3,
+          -3
+        ],
+        [
+          -3,
+          12
+        ],
+        [
+          3,
+          22
+        ]
+      ],
+      "position": [
+        -10,
+        74,
+        -13
+      ],
+      "source": {
+        "type": "sign",
+        "position": [
+          -10,
+          74,
+          -13
+        ]
+      },
+      "needsName": false,
+      "aliases": [],
+      "description": "Линия улицы показана схематично. Название и адресная привязка подтверждены табличками."
+    },
+    {
+      "id": "street-varvarka",
+      "type": "street",
+      "name": "Улица Варварка",
+      "address": "",
+      "category": "street",
+      "line": [
+        [
+          11,
+          22
+        ],
+        [
+          12,
+          39
+        ],
+        [
+          12,
+          57
+        ],
+        [
+          14,
+          75
+        ],
+        [
+          14,
+          91
+        ]
+      ],
+      "position": [
+        8,
+        74,
+        22
+      ],
+      "source": {
+        "type": "sign",
+        "position": [
+          8,
+          74,
+          22
+        ]
+      },
+      "needsName": false,
+      "aliases": [],
+      "description": "Линия улицы показана схематично. Название и адресная привязка подтверждены табличками."
+    },
+    {
+      "id": "street-kushvinskaya",
+      "type": "street",
+      "name": "Кушвинская улица",
+      "address": "",
+      "category": "street",
+      "line": [
+        [
+          -43,
+          52
+        ],
+        [
+          -24,
+          53
+        ],
+        [
+          -5,
+          53
+        ],
+        [
+          14,
+          53
+        ],
+        [
+          40,
+          53
+        ]
+      ],
+      "position": [
+        -36,
+        71,
+        48
+      ],
+      "source": {
+        "type": "sign",
+        "position": [
+          -36,
+          71,
+          48
+        ]
+      },
+      "needsName": false,
+      "aliases": [],
+      "description": "Линия улицы показана схематично. Название и адресная привязка подтверждены табличками."
+    },
+    {
+      "id": "street-ernst",
+      "type": "street",
+      "name": "Улица Константина Эрнста",
+      "address": "",
+      "category": "street",
+      "line": [
+        [
+          -81,
+          -60
+        ],
+        [
+          -56,
+          -60
+        ],
+        [
+          -36,
+          -59
+        ],
+        [
+          -1,
+          -59
+        ]
+      ],
+      "position": [
+        -41,
+        66,
+        -87
+      ],
+      "source": {
+        "type": "sign",
+        "position": [
+          -41,
+          66,
+          -87
+        ]
+      },
+      "needsName": false,
+      "aliases": [],
+      "description": "Линия улицы показана схематично. Название и адресная привязка подтверждены табличками."
+    },
+    {
+      "id": "street-vaynera",
+      "type": "street",
+      "name": "Улица Вайнера",
+      "address": "",
+      "category": "street",
+      "line": [
+        [
+          -40,
+          -51
+        ],
+        [
+          -4,
+          -51
+        ],
+        [
+          -4,
+          -32
+        ]
+      ],
+      "position": [
+        -10,
+        66,
+        -48
+      ],
+      "source": {
+        "type": "sign",
+        "position": [
+          -10,
+          66,
+          -48
+        ]
+      },
+      "needsName": false,
+      "aliases": [],
+      "description": "Линия улицы показана схематично. Название и адресная привязка подтверждены табличками."
+    },
+    {
+      "id": "street-shchorsa",
+      "type": "street",
+      "name": "Улица Щорса",
+      "address": "",
+      "category": "street",
+      "line": [
+        [
+          -52,
+          -60
+        ],
+        [
+          -52,
+          -39
+        ],
+        [
+          -43,
+          -31
+        ]
+      ],
+      "position": [
+        -49,
+        65,
+        -53
+      ],
+      "source": {
+        "type": "sign",
+        "position": [
+          -49,
+          65,
+          -53
+        ]
+      },
+      "needsName": false,
+      "aliases": [],
+      "description": "Линия улицы показана схематично. Название и адресная привязка подтверждены табличками."
+    },
+    {
+      "id": "street-ligovsky",
+      "type": "street",
+      "name": "Лиговский переулок",
+      "address": "",
+      "category": "street",
+      "line": [
+        [
+          -41,
+          29
+        ],
+        [
+          -25,
+          28
+        ],
+        [
+          -5,
+          28
+        ]
+      ],
+      "position": [
+        -26,
+        70,
+        30
+      ],
+      "source": {
+        "type": "sign",
+        "position": [
+          -26,
+          70,
+          30
+        ]
+      },
+      "needsName": false,
+      "aliases": [],
+      "description": "Линия улицы показана схематично. Название и адресная привязка подтверждены табличками."
+    },
+    {
+      "id": "street-rybatsky",
+      "type": "street",
+      "name": "Рыбацкий переулок",
+      "address": "",
+      "category": "street",
+      "line": [
+        [
+          -42,
+          40
+        ],
+        [
+          -24,
+          40
+        ],
+        [
+          -6,
+          40
+        ]
+      ],
+      "position": [
+        -26,
+        70,
+        40
+      ],
+      "source": {
+        "type": "sign",
+        "position": [
+          -26,
+          70,
+          40
+        ]
+      },
+      "needsName": false,
+      "aliases": [],
+      "description": "Линия улицы показана схематично. Название и адресная привязка подтверждены табличками."
+    },
+    {
+      "id": "street-gossips",
+      "type": "street",
+      "name": "Улица Старых Сплетниц",
+      "address": "",
+      "category": "street",
+      "line": [
+        [
+          -28,
+          54
+        ],
+        [
+          -28,
+          68
+        ]
+      ],
+      "position": [
+        -27,
+        70,
+        53
+      ],
+      "source": {
+        "type": "sign",
+        "position": [
+          -27,
+          70,
+          53
+        ]
+      },
+      "needsName": false,
+      "aliases": [],
+      "description": "Линия улицы показана схематично. Название и адресная привязка подтверждены табличками."
+    },
+    {
+      "id": "street-syzr",
+      "type": "street",
+      "name": "Сызрнаский переулок",
+      "address": "",
+      "category": "street",
+      "line": [
+        [
+          92,
+          -31
+        ],
+        [
+          96,
+          -47
+        ],
+        [
+          97,
+          -66
+        ]
+      ],
+      "position": [
+        96,
+        69,
+        -31
+      ],
+      "source": {
+        "type": "sign",
+        "position": [
+          96,
+          69,
+          -31
+        ]
+      },
+      "needsName": false,
+      "aliases": [],
+      "description": "Линия улицы показана схематично. Название и адресная привязка подтверждены табличками."
+    }
+  ]
+}
