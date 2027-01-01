@@ -1,0 +1,37 @@
+[
+  {
+    "name": "vinchiklenin",
+    "model": "default",
+    "source": "server"
+  },
+  {
+    "name": "4ELOVEK",
+    "model": "slim",
+    "source": "server"
+  },
+  {
+    "name": "never",
+    "model": "slim",
+    "source": "provided"
+  },
+  {
+    "name": "one_monday",
+    "model": "default",
+    "source": "provided"
+  },
+  {
+    "name": "Trickster",
+    "model": "default",
+    "source": "provided"
+  },
+  {
+    "name": "Lizo4ka",
+    "model": "slim",
+    "source": "provided"
+  },
+  {
+    "name": "cherkiz",
+    "model": "default",
+    "source": "provided"
+  }
+]

@@ -4,6 +4,8 @@
 
 ## vinchiklenin
 
+![Скин игрока vinchiklenin](../_assets/images/players/vinchiklenin-render.png =180x240)
+
 {% note tip "" %}
 
 Активный игрок сервера
@@ -13,6 +15,8 @@
 
 ## 4ELOVEK
 
+![Скин игрока 4ELOVEK](../_assets/images/players/4ELOVEK-render.png =180x240)
+
 {% note tip "" %}
 
 Активный игрок сервера
@@ -21,6 +25,8 @@
 
 
 ## never
+
+![Скин игрока never](../_assets/images/players/never-render.png =180x240)
 
 {% note tip "" %}
 
@@ -39,6 +45,8 @@
 
 
 ## one_monday
+
+![Скин игрока one_monday](../_assets/images/players/one_monday-render.png =180x240)
 
 {% note tip "" %}
 
@@ -67,6 +75,8 @@
 {% endnote %}
 
 ## Trickster
+
+![Скин игрока Trickster](../_assets/images/players/Trickster-render.png =180x240)
 
 {% note tip "" %}
 
@@ -121,3 +131,11 @@
 Игрок покинул проект
 
 {% endnote %}
+
+## Lizo4ka
+
+![Скин игрока Lizo4ka](../_assets/images/players/Lizo4ka-render.png =180x240)
+
+## cherkiz
+
+![Скин игрока cherkiz](../_assets/images/players/cherkiz-render.png =180x240)
